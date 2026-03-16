@@ -28,6 +28,9 @@
 ## Pull request agreements
 Everyone is allowed to look at a pull request and approve it. Of course if the pull request is about code one of the developers needs to look at the code and vise versa with art. 
 
+### Code review for developers
+When a developer looks at a pull request they also need to look if the code is writen with the right code conventions. When something is wrong we can use commands or request changes to let the other developer know what you think about rhere code. 
+
 ## Develop
 
 ### Functional design
