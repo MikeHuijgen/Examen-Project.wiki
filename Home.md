@@ -2,7 +2,7 @@
 - [Pipeline](https://github.com/MikeHuijgen/Examen-Project/wiki/Pipeline)
 - [Moodboard](link hier)
 - [Styleguide](link hier)
-- [Scrum conventions](link hier)
+- [Scrum conventions](https://github.com/MikeHuijgen/Examen-Project/wiki/Scrum-conventions)
   - [Stand-Ups & Stand-Downs documentation](link hier)
   - [Sprint planning](lilink hierk)
   - [Sprint reviews](lilink hiernk)
