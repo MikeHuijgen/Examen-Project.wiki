@@ -6,7 +6,7 @@
   - [Stand-Ups & Stand-Downs documentation](https://github.com/MikeHuijgen/Examen-Project/wiki/Stand%E2%80%90ups-&-Stand%E2%80%90downs-doumentation)
   - [Sprint planning](https://github.com/MikeHuijgen/Examen-Project/wiki/Sprint-planning)
   - [Sprint reviews](https://github.com/MikeHuijgen/Examen-Project/wiki/Sprint-reviews)
-  - [Sprint Retrospectives](link hier)
+  - [Sprint Retrospectives](https://github.com/MikeHuijgen/Examen-Project/wiki/Sprint-retrospective)
 - [Version control](link hier)
   - [Github desktop](link hier)
 - [Functional design](link hier)
