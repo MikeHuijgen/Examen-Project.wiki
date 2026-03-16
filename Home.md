@@ -11,6 +11,6 @@
   - [Github desktop](https://github.com/MikeHuijgen/Examen-Project/wiki/Github-desktop)
 - [Functional design](https://github.com/MikeHuijgen/Examen-Project/wiki/Functional-design)
 - [Technical design](https://github.com/MikeHuijgen/Examen-Project/wiki/Technical-design)
-- [Code conventions](link hier)
+- [Code conventions](https://github.com/MikeHuijgen/Examen-Project/wiki/Code-conventions)
 - [Code documentation](link hier)
 
