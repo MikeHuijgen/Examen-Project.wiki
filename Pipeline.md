@@ -33,7 +33,8 @@ When a developer looks at a pull request they also need to look if the code is w
 
 ## Develop
 
-### We start by planning the feature inside the Trello board. We write an userstory and sign the people that will work on it.
+### Trello
+We start by planning the feature inside the Trello board. We write an userstory and sign the people that will work on it.
 
 ### Functional design
 When we start with an mechanics we first write the following in the [functional design](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Functional-design), what and why we make this mechanic, what happens in the mechanic, what is the player feedback while using the mechanic and what happens after this mechanic. 
