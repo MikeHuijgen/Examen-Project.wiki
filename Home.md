@@ -5,7 +5,7 @@
 - [Scrum conventions](https://github.com/MikeHuijgen/Examen-Project/wiki/Scrum-conventions)
   - [Stand-Ups & Stand-Downs documentation](https://github.com/MikeHuijgen/Examen-Project/wiki/Stand%E2%80%90ups-&-Stand%E2%80%90downs-doumentation)
   - [Sprint planning](https://github.com/MikeHuijgen/Examen-Project/wiki/Sprint-planning)
-  - [Sprint reviews](lilink hiernk)
+  - [Sprint reviews](https://github.com/MikeHuijgen/Examen-Project/wiki/Sprint-reviews)
   - [Sprint Retrospectives](link hier)
 - [Version control](link hier)
   - [Github desktop](link hier)
