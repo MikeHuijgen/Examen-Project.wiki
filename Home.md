@@ -7,7 +7,7 @@
   - [Sprint planning](https://github.com/MikeHuijgen/Examen-Project/wiki/Sprint-planning)
   - [Sprint reviews](https://github.com/MikeHuijgen/Examen-Project/wiki/Sprint-reviews)
   - [Sprint Retrospectives](https://github.com/MikeHuijgen/Examen-Project/wiki/Sprint-retrospective)
-- [Version control](link hier)
+- [Version control](https://github.com/MikeHuijgen/Examen-Project/wiki/Version-control)
   - [Github desktop](link hier)
 - [Functional design](link hier)
 - [Technical design](link hier)
