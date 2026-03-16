@@ -105,3 +105,6 @@ After research is done Lin will create the animation cycles using Blender by fol
 
 When the animations are all done, it will be time to export the file to an .fbx and import the file into Unity. After the model is imported, Lin creates a controller that contains all the animations of the asset. To ensure everything stays sorted and easy to find Lin will have to separate the animation controller from the mesh of the model.
 
+## Model to prefab
+We never want to use the model itself as the parent gameobject. Instate we want to have an empty gameobject as the parent. This way the model will serve as the graphics of the prefab. On the empty gameobject we set our scripts and colliders.
+
