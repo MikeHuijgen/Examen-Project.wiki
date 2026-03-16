@@ -1,7 +1,7 @@
 ## Sprint 1
 ### Week 1
 <details>
-  <summary>11/02/2026</summary>
+  <summary>--/--/2026</summary>
 
 #### Stand-up Documentation:
 - Mike: 
