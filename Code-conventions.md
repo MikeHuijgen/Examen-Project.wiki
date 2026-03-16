@@ -78,6 +78,8 @@ private void MyMethod(float myArgument)
 ## Events
 All types of events are always writen with `PascalCase` and always starts with `On`.
 
+The only exception is the `Action` if you dont use the `event` keyword before it. We use the action sometimes for storing an method to call later on in a different script.
+
 ```c#
 public event Action OnAction;
 ```
