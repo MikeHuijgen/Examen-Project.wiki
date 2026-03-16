@@ -3,7 +3,7 @@
 - [Moodboard](link hier)
 - [Styleguide](link hier)
 - [Scrum conventions](https://github.com/MikeHuijgen/Examen-Project/wiki/Scrum-conventions)
-  - [Stand-Ups & Stand-Downs documentation](link hier)
+  - [Stand-Ups & Stand-Downs documentation](https://github.com/MikeHuijgen/Examen-Project/wiki/Stand%E2%80%90ups-&-Stand%E2%80%90downs-doumentation)
   - [Sprint planning](lilink hierk)
   - [Sprint reviews](lilink hiernk)
   - [Sprint Retrospectives](link hier)
