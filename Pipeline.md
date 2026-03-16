@@ -39,6 +39,9 @@ When we have a basic design of what the mechanic needs to be. Now we will design
 ### Making the mechanic
 If we have the functional design and the technical design we can start making the mechanic. Of course we can still change things inside the designs while we make the mechanic. It's just a good baseline to go from. If the mechanic change we rewrite the part of the design in the functional design, technical design or both.
 
+### Code conventions
+To make the code readable and cleaner we use [code conventions](https://github.com/MikeHuijgen/Examen-Project/wiki/Code-conventions). All the developers need to use those rules we made together.  
+
 ## Art
 
 ## Concept art
