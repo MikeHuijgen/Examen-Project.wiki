@@ -25,7 +25,7 @@ The player has the ability to dodge incoming attacks from the enemy.
 - you have a max of 3 dodges and start the game off with 1.
 - Everytime you succesfully attack the enemy you gain 1 dodge back.
 
-## Health Bar
+## Health Bar/UI
 The player and enemy have the ability to hurt eachother with attacks and show it.
 - The player and enemy can attack eachother and show it in the health bar.
 - when the player or enemy attack the health bar wil drop acording to dammage.
