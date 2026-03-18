@@ -29,5 +29,51 @@ The player has the ability to dodge incoming attacks from the enemy.
 The player and enemy have the ability to hurt eachother with attacks and show it.
 - The player and enemy can attack eachother and show it in the health bar.
 
+***
+
+### Grid system
+We will use a 2d grid where we show all the tiles. This will make the basics grid of the 3 match gameplay. In every tile will be a block with a specific color and effect when you match 3 to 5 of them.
+
+Grid properties:
+- The grid is 8x8.
+- The tile is 2 unit wide
+- The player can move a tile up, down, left, right and diagonal by 1 tile
+ 
+### Drag and drop
+
+#### How the player can use it:
+The player can `drag by holding` a tile with there finger and move it to another tile. When the player is above another tile and lets go of the screen it will swap the tile with the tile you hover over.  
+
+#### What will the player see:
+- The tile you grab will be under your finger and will hover above the grid
+- If you move outside our move to an invalid position the background of the tile will turn red
+- When you drag the tile follow your finger  
+
+#### After the player dragged and dropped the tile:
+- When you let go the tile you hold will swap places with the tile you hover over. 
+- It will trigger the system to look if you have a 3 to 5 match. 
+
+### Match color types:
+Within every tile there will be a colored block. The color tells the player what type of action the color will trigger. 
+
+Types:
+- Red: `jab attack`
+- Blue: `uppercut attack` 
+- Yellow: `kick attack`
+- Green: `+10 health`
+
+#### How the player can use it:
+The player can use the drag and drop function to move the  
+
+#### What will the player see and feel:
+- The player hears a sound affect of breaking blocks
+- The phone will vibrate 
+- The blocks break and disappear
+
+#### What happens after the player match 3 to 5:
+- The blocks fall down if there is an empty spot below them
+- On the top there will spawn new blocks
+- It will scan the grid with the `fail safe system` if there is at least `1 possible` match otherwise it will shuffle the board
+
 ### (Mechanic naam)
 ( Over de mechanic. Waarom? hoe het activeer/use? wat de player ziet? wat gebeurt er na de mechanic? )
