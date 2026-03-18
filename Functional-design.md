@@ -1,4 +1,4 @@
-# General game idea #
+# General game idea (Box connect) #
 Box connect is a real time punch out-ish + connect 3 combination game designed for mobile phone. The game will be split in two segments: 
 
 Top Segment:
