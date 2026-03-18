@@ -11,7 +11,7 @@ When you make an instance you need to give the grid size `X` and `Y` to the cons
 We want to calculate the world position from the given grid position. We will get the grid position `GridPosition.X` and `GridPosition.Y` and will multiply with the grid scale to create a new vector 3. The new vector 3 will be returned as the world position.     
 
 ### `GridTile.cs`
-This will just hold the information about the tile. This include: the grid position and holds a reference to a gameobject that will be a color block. 
+This will just hold the information about the tile. This include: the grid position that is cached in a `Vector2` and holds a reference to a `gameobject` that will be a color block. You can ask the grid tile for it's position and the gameobject.  
 
 
 
