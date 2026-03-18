@@ -27,7 +27,7 @@ The player has the ability to dodge incoming attacks from the enemy.
 
 ### Health Bar
 The player and enemy have the ability to hurt eachother with attacks and show it.
-- The player and enemy can attack and show it in the health bar.
+- The player and enemy can attack eachother and show it in the health bar.
 
 ### (Mechanic naam)
 ( Over de mechanic. Waarom? hoe het activeer/use? wat de player ziet? wat gebeurt er na de mechanic? )
