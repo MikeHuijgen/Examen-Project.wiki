@@ -23,8 +23,7 @@ We make our userstories in Trello. When you create a userstory you have to label
 
 ### Lists on Trello
 We use lists on Trello to order all the tasks. We hav five lists called the following:
-- DevBacklog (In this list are all the userstories we made for the entire project for the developers)
-- ArtistBacklog (In this list are all the userstories we made for the entire project for the artists)
+- Backlog (In this list are all the userstories we made for the entire project)
 - Sprint backlog (This is the list were we set the userstories that we will work on this sprint)
 - Working on (In here are the userstoeries we are working on at that moment)
 - On pull reqeust (Here are all the userstories that are on a pull request on Github)
