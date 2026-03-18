@@ -1,5 +1,18 @@
 ## General game idea
-(Hier het game idee uitgelegt)
+
+(_Game_Name_)
+
+(_Game_Name_) is a real time punch out-ish + connect 3 combination game designed for mobile phone. The game will be split in two segments: 
+
+Top Segment:
+The top segment will have the boxing segment where to player will mostly be focussing on dodging attacks from the boxing Opponent. This can be done by swiping left, right or down depending on the attach from the opponent.
+
+Bottom Segment:
+The bottom segment will have the connect 3 segment which is mostly meant for attacking the opponent with different attacks from different angles.
+
+* Main Gameplay Loop: *
+
+The player and the opponent both have a health bar. When you take out the entire health bar of the opponent you win the level, and when the player health bar is depleted you lose. The opponent and the player both have 3 attacks. The player has a jab, kick, and upper cut. The opponent has a left punch, Right Punch and Face punch. The opponent will (most likely) not be able to dodge attacks from the player. but the player will have the opportunity to dodge the player by swiping away from the attacks in the top segment. The player can attack by using the bottom segment to connect 3 cells of the same color. there will be 3 different colors that will represent each player attack.
 
 ## Mechanics
 ### (Mechanic naam)
