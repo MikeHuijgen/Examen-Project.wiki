@@ -28,6 +28,8 @@ The player has the ability to dodge incoming attacks from the enemy.
 ## Health Bar
 The player and enemy have the ability to hurt eachother with attacks and show it.
 - The player and enemy can attack eachother and show it in the health bar.
+- when the player or enemy attack the health bar wil drop acording to dammage.
+- The player and enemy can no longer fight when health bar is empty.
 
 ***
 
