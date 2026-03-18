@@ -1,4 +1,4 @@
-- [Backlog & planning](link hier)
+- [Backlog & planning](https://trello.com/b/YMuOz0pi/game-dev-examen-team-5)
 - [Pipeline](https://github.com/MikeHuijgen/Examen-Project/wiki/Pipeline)
 - [Moodboard](link hier)
 - [Styleguide](link hier)
