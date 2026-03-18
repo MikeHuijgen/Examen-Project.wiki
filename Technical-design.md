@@ -7,6 +7,9 @@ This is were all the logic for the grid system will be. It will make the grid, a
 #### Grid system constructor
 When you make an instance you need to give the grid size `X` and `Y` to the constructor. In the constructor it will make the grid in a nested for loop with the given X and Y size.
 
+#### Grid position to world position
+We want to calculate the world position from the given grid position. We will get the grid position `GridPosition.X` and `GridPosition.Y` and will multiply with the grid scale to create a new vector 3. The new vector 3 will be returned as the world position.     
+
 ### `GridTile.cs`
 This will just hold the information about the tile. This include: the grid position and holds a reference to a gameobject that will be a color block. 
 
