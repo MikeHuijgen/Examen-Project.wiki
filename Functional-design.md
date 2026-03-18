@@ -1,8 +1,5 @@
 # General game idea #
-
-(_Game_Name_)
-
-(_Game_Name_) is a real time punch out-ish + connect 3 combination game designed for mobile phone. The game will be split in two segments: 
+Box connect is a real time punch out-ish + connect 3 combination game designed for mobile phone. The game will be split in two segments: 
 
 Top Segment:
 The top segment will have the boxing segment where to player will mostly be focussing on dodging attacks from the boxing Opponent. This can be done by swiping left, right or down depending on the attach from the opponent.
