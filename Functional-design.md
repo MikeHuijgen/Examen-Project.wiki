@@ -72,7 +72,7 @@ The player can use the drag and drop function to move the
 
 #### What happens after the player match 3 to 5:
 - The blocks fall down if there is an empty spot below them
-- On the top there will spawn new blocks
+- On the top there will spawn new blocks to fill the empty tiles on the top
 - It will scan the grid with the `fail safe system` if there is at least `1 possible` match otherwise it will shuffle the board
 
 ### (Mechanic naam)
