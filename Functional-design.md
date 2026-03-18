@@ -19,19 +19,19 @@ The player can attack by using the bottom segment to connect 3 - 5 cells of the 
 ### Attacking (wip)
 The player has 3 different attacks they can perform; Uppercut, Kick and Jab. These are all blocks on the bottom segment you have to merge, once you have merged 3-5 blocks together the player will perform the corresponding attack to the block youve merged.
 
-### Dodge
+## Dodge
 The player has the ability to dodge incoming attacks from the enemy.
 - The player can perform a dash when they swipe on the top part of the screen.
 - you have a max of 3 dodges and start the game off with 1.
 - Everytime you succesfully attack the enemy you gain 1 dodge back.
 
-### Health Bar
+## Health Bar
 The player and enemy have the ability to hurt eachother with attacks and show it.
 - The player and enemy can attack eachother and show it in the health bar.
 
 ***
 
-### Grid system
+## Grid system
 We will use a 2d grid where we show all the tiles. This will make the basics grid of the 3 match gameplay. In every tile will be a block with a specific color and effect when you match 3 to 5 of them.
 
 Grid properties:
