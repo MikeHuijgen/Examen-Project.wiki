@@ -44,7 +44,7 @@ Grid properties:
 ### Drag and drop
 
 #### How the player can use it:
-The player can `drag by holding` a tile with there finger and move it to another tile. When the player is above another tile and lets go of the screen it will swap the tile with the tile you hover over.  
+The player can `drag by holding` a tile with their finger and move it to another tile. When the player is above another tile and lets go of the screen it will swap the tile with the tile you hover over.  
 
 #### What will the player see:
 - The tile you grab will be under your finger and will hover above the grid
