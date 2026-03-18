@@ -16,5 +16,11 @@ The opponent and the player both have 3 attacks. The player has a jab, kick, and
 The player can attack by using the bottom segment to connect 3 - 5 cells of the same color. there will be 3 different colors/ icons that will represent each player attack.
 
 # Mechanics #
+### Attacking (wip)
+The player has 3 different attacks they can perform; Uppercut, Kick and Jab. These are all blocks on the bottom segment you have to merge, once you have merged 3-5 blocks together the player will perform the corresponding attack to the block youve merged.
+
+### Dodge
+The player has the ability to dodge incoming attacks from the enemy, you have a max of 3 dodges.
+
 ### (Mechanic naam)
 ( Over de mechanic. Waarom? hoe het activeer/use? wat de player ziet? wat gebeurt er na de mechanic? )
