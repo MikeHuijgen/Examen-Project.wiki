@@ -20,7 +20,10 @@ The player can attack by using the bottom segment to connect 3 - 5 cells of the 
 The player has 3 different attacks they can perform; Uppercut, Kick and Jab. These are all blocks on the bottom segment you have to merge, once you have merged 3-5 blocks together the player will perform the corresponding attack to the block youve merged.
 
 ### Dodge
-The player has the ability to dodge incoming attacks from the enemy, you have a max of 3 dodges.
+The player has the ability to dodge incoming attacks from the enemy.
+-The player can perform a dash when they swipe on the top part of the screen.
+-you have a max of 3 dodges and start the game off with 1.
+-Everytime you succesfully attack the enemy you gain 1 dodge back.
 
 ### (Mechanic naam)
 ( Over de mechanic. Waarom? hoe het activeer/use? wat de player ziet? wat gebeurt er na de mechanic? )
