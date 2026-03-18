@@ -1,4 +1,4 @@
-## General game idea
+# General game idea #
 
 (_Game_Name_)
 
@@ -12,8 +12,10 @@ The bottom segment will have the connect 3 segment which is mostly meant for att
 
 ## Main Gameplay Loop: 
 
-The player and the opponent both have a health bar. When you take out the entire health bar of the opponent you win the level, and when the player health bar is depleted you lose. The opponent and the player both have 3 attacks. The player has a jab, kick, and upper cut. The opponent has a left punch, Right Punch and Face punch. The opponent will (most likely) not be able to dodge attacks from the player. but the player will have the opportunity to dodge the player by swiping away from the attacks in the top segment. The player can attack by using the bottom segment to connect 3 cells of the same color. there will be 3 different colors that will represent each player attack.
+The player and the opponent both have a health bar. When you take out the entire health bar of the opponent you win the level, and when the player health bar is depleted you lose. 
+The opponent and the player both have 3 attacks. The player has a jab, kick, and upper cut. The opponent has a left punch, Right Punch and Face punch. The opponent will (most likely) not be able to dodge attacks from the player. but the player will have the opportunity to dodge the player by swiping away from the attacks in the top segment. 
+The player can attack by using the bottom segment to connect 3 cells of the same color. there will be 3 different colors that will represent each player attack.
 
-## Mechanics
+# Mechanics #
 ### (Mechanic naam)
 (Over de mechanic. Waarom? hoe het activeer/use? wat de player ziet? wat gebeurt er na de mechanic? )
