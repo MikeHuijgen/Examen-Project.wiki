@@ -65,7 +65,7 @@ Types:
 - Green: `+10 health`
 
 #### How the player can use it:
-The player can use the drag and drop function to move the  
+The player can use the drag and drop function to move the the tiles to try to match them.  
 
 #### What will the player see and feel:
 - The player hears a sound affect of breaking blocks
