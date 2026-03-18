@@ -13,8 +13,8 @@ The player and the opponent both have a health bar. When you take out the entire
 
 The opponent and the player both have 3 attacks. The player has a jab, kick, and upper cut. The opponent has a left punch, Right Punch and Face punch. The opponent will (most likely) not be able to dodge attacks from the player. but the player will have the opportunity to dodge the player by swiping away from the attacks in the top segment. 
 
-The player can attack by using the bottom segment to connect 3 cells of the same color. there will be 3 different colors that will represent each player attack.
+The player can attack by using the bottom segment to connect 3 - 5 cells of the same color. there will be 3 different colors/ icons that will represent each player attack.
 
 # Mechanics #
 ### (Mechanic naam)
-(Over de mechanic. Waarom? hoe het activeer/use? wat de player ziet? wat gebeurt er na de mechanic? )
+( Over de mechanic. Waarom? hoe het activeer/use? wat de player ziet? wat gebeurt er na de mechanic? )
