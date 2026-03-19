@@ -41,12 +41,12 @@
 
 | Name       | Stand-down Documentation |
 | ---------- | ---------- |
-| Mike   | |
-| Jonas   | |
-| Gerben   | |
-| Keith   | |
-| Lin   | |
-| Nica   | |
-| Raphael   | |
-| Joshua   | |
+| Mike   | Ziek |
+| Jonas   | Changed functional design about player, Started coding a bit on the player character |
+| Gerben   | Worked on preps for school exams, and taked about ideas for combat system with Jonas|
+| Keith   | Worked in technical and functional design, Started working on health system |
+| Lin   | Made color board and moodboard concepts |
+| Nica   | Finished Style guide and made a template for the art sheets|
+| Raphael   | Worked on Style guide, And worked on texture mockup |
+| Joshua   | Worked on style guide, drew background of bar envirement |
 </details>
