@@ -15,7 +15,7 @@ This will just hold the information about the tile. This include: the grid posit
 
 *** 
 
-## HealtSystem
+## Healt System
 the two main scripts of this scripts are 'HP.cs' and 'HealthBar.cs'
 
  
