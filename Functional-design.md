@@ -31,6 +31,10 @@ The player and enemy have the ability to hurt eachother with attacks and show it
 - when the player or enemy attack the health bar wil drop acording to dammage.
 - The player and enemy can no longer fight when health bar is empty.
 
+#### What will the player see:
+The player will see a slider that lose its fill amount corresponding with the amount of dammage taken.
+
+
 ***
 
 ## Grid system
