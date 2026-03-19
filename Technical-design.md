@@ -15,8 +15,19 @@ This will just hold the information about the tile. This include: the grid posit
 
 *** 
 
-## Healt System
-the two main scripts of this scripts are 'HP.cs' and 'HealthBar.cs'
+## Health System
+the two main scripts of this scripts are 'HealthSystem.cs' and 'HealthBar.cs'
+
+### 'HealthSystem.cs'
+This is where the Player and Enemy will get there HP from, this will be shown in the script ass max and current hp.
+
+### 'HealthBar.cs'
+This will show the health of the Player and Enemy in the scene. This is done to get the current health values from the 'HealthSystem',and Display it in the slider.
+
+#### HealthBar Slider
+When you get the current Health value from 'healthSystem.cs' and convert it to 1. Now put that as the slider, now the fill amount will dicrease with the current health of the player.
+
+
 
  
 
