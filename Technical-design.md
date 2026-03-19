@@ -25,7 +25,7 @@ This is where the Player and Enemy will get there HP from, this will be shown in
 This will show the health of the Player and Enemy in the scene. This is done to get the `_currentHP` values from the `HealthSystem` ,and Display it in the slider.
 
 #### HealthBar Slider
-When you get the `_currentHP` value from `healthSystem.cs` and convert it to 1. Now put that as the slider, now the fill amount will dicrease with the `_currentHP` of the player.
+When you get the `_currentHP` value from `healthSystem.cs` and convert it to 1. Now put that as the slider value. Now the fill amount will dicrease with the `_currentHP` value.
 
 
 
