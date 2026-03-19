@@ -19,6 +19,9 @@ The player can attack by using the bottom segment to connect 3 - 5 cells of the 
 ### Attacking (wip)
 The player has 3 different attacks they can perform; Uppercut, Kick and Jab. These are all blocks on the bottom segment you have to merge, once you have merged 3-5 blocks together the player will perform the corresponding attack to the block youve merged.
 
+### Special Attack
+(We want some sort of special attack but need to internally discuss more on how were going to do it)
+
 ## Dodge
 The player has the ability to dodge incoming attacks from the enemy.
 - The player can perform a dash when they swipe on the top part of the screen.
