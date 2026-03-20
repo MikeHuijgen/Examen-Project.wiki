@@ -56,7 +56,7 @@
 #### Stand-up Documentation:
 - Mike: | Ziek |
 - Jonas: | Working on Player Dodge, Discussing more of the code structure with Gerben |
-- Gerben: | Doing school exam, Drawing out combat code base with Jonas, and starting on opponent behavior |
+- Gerben: | Drawing out combat code base with Jonas, and starting on opponent behavior |
 - Keith: | Working on Health System and Health Bar, Working more in the functional design |
 - Lin: | Working on Character design |
 - Nica: | Working on Style Guide, Making Concept art and asset list |
@@ -64,12 +64,12 @@
 - Joshua: | Missed standup because of personal reasons |
 
 #### Stand-down Documentation:
-- Mike: 
-- Jonas:
-- Gerben:
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Mike: | Ziek |
+- Jonas: | Designed Battle System with Gerben and mostly finished dodge system |
+- Gerben: | Designed Battle System with Jonas and Started on Class Diagram |
+- Keith: | Artsen Bezoek |
+- Lin: | Finished Character Thumbnails |
+- Nica: | Made Style boards and mood Boards. Mostly finished on style guide |
+- Raphael: | Ispiration Board, Assets List, Table Thumbnails|
+- Joshua: | Worked on powerpoint. Worked on envirement and worken on the 3 in a row tiles |
 </details>
