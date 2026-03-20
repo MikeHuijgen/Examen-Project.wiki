@@ -50,3 +50,26 @@
 | Raphael   | Worked on Style guide, And worked on texture mockup |
 | Joshua   | Worked on style guide, drew background of bar envirement |
 </details>
+<details>
+  <summary>20/03/2026</summary>
+
+#### Stand-up Documentation:
+- Mike: | Ziek |
+- Jonas: |  |
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+
+#### Stand-down Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+</details>
