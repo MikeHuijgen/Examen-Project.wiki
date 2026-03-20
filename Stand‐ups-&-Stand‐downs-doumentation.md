@@ -1,5 +1,5 @@
 ## Sprint 1
-### Week 1
+### Week 0
 <details>
   <summary>--/--/2026</summary>
 
