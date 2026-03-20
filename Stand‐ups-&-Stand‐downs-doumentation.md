@@ -55,13 +55,13 @@
 
 #### Stand-up Documentation:
 - Mike: | Ziek |
-- Jonas: |  |
-- Gerben:
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Jonas: | Working on Player Dodge, Discussing more of the code structure with Gerben |
+- Gerben: | Doing school exam, Drawing out combat code base with Jonas, and starting on opponent behavior |
+- Keith: | Working on Health System and Health Bar, Working more in the functional design |
+- Lin: | Working on Character design |
+- Nica: | Working on Style Guide, Making Concept art and asset list |
+- Raphael: | Drawing props, And Working on asset list |
+- Joshua: | Missed standup because of personal reasons |
 
 #### Stand-down Documentation:
 - Mike: 
