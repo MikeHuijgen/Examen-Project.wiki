@@ -89,12 +89,12 @@
 - Joshua: | Going to look at the feedback the client gave |
 
 #### Stand-down Documentation:
-- Mike: |  |
-- Jonas: | |
-- Gerben: |  |
-- Keith: |  |
-- Lin: |  |
-- Nica: |  |
-- Raphael: | |
-- Joshua: |  |
+- Mike: | Created the basics of the grid system. It works on the phone it shows the grid and the grid positions. Pair programmed with Keith and helped Jonas and Gerben with some design questions. |
+- Jonas: | Worked on the dodge. Made some animations to test out the dodge. Looks amazing. Adjusted the player structure. |
+- Gerben: | Made the class diagram for the attacking. Started with the scriptable objects in Unity |
+- Keith: | Pair programmed the health component. Made a gradiant. |
+- Lin: | Made some drawings of the player and the enemy. |
+- Nica: | Finished the style guide. Talked with the artists for the assests list. |
+- Raphael: | Made the table thumbnail and put it on a poll on Discrod. |
+- Joshua: | Worked with the feedback the client gave. Worked on the assets list. Begin on the environment lighting and style. |
 </details>
