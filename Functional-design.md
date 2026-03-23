@@ -23,22 +23,31 @@ The player has 3 different attacks they can perform; Uppercut, Kick and Jab. The
 (We want some sort of special attack but need to internally discuss more on how were going to do it)
 
 ## Dodge
-The player has the ability to dodge incoming attacks from the enemy.
-- The player can perform a dash when they swipe on the top part of the screen.
+The player has the ability to dodge incoming attacks from the opponent.
+- The player can perform a dodge when they swipe on the top part of the screen.
 - you have a max of 3 dodges and start the game off with 1.
 - Everytime you succesfully attack the enemy you gain 1 dodge back.
 
 ## Health system
 The player and enemy have the ability to hurt eachother with attacks and show it.
 - The player and enemy can attack eachother and show it in the health bar.
-- when the player or enemy attack the health bar wil drop acording to dammage.
+- when the player or enemy attack the health bar will drop according to damage.
 - The player and enemy can no longer fight when health bar is empty.
 
 #### What will the player see:
 The player will see a slider that lose its fill amount corresponding with the amount of dammage taken.
 
+***
+
+## Opponent Behaviour
+The opponent will be using 3 attacks that can hit the player. When the player gets hit too many times they'll need to retry the level from the start.
+
+### How does it work
+The opponent will attack based on a cool-down system. After this cool-down it will select a random attack. There will be 3 attacks that will focus on specific directions (Left, Up, And Right). These attacks will have a visible charge time which makes it possible for the player to react to the attacks. After this charge the player will get hit if they don't dodge in the opposite direction on time.
+
 
 ***
+
 
 ## Grid system
 We will use a 2d grid where we show all the tiles. This will make the basics grid of the 3 match gameplay. In every tile will be a block with a specific color and effect when you match 3 to 5 of them.
