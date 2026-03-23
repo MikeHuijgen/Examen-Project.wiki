@@ -73,3 +73,28 @@
 - Raphael: | Ispiration Board, Assets List, Table Thumbnails|
 - Joshua: | Worked on powerpoint. Worked on envirement and worken on the 3 in a row tiles |
 </details>
+
+### Week 2
+<details>
+  <summary>23/03/2026</summary>
+
+#### Stand-up Documentation:
+- Mike: | Going to make the basic grid system with debug elements and helping Keith for abit with the health system |
+- Jonas: | Going to work on the planning and working on the player |
+- Gerben: | Creating the class diagram for the upperscreen gameplay and going to work on the randomize attack pattern for the enemy |
+- Keith: | Going to look and work on the health system and bar and going to document it |
+- Lin: | Starting with the character design and the enemy |
+- Nica: | Going to work on the style guide and taliing with the artists about what type of assets are needed |
+- Raphael: | Making thumbnails for the table |
+- Joshua: | Going to look at the feedback the client gave |
+
+#### Stand-down Documentation:
+- Mike: |  |
+- Jonas: | |
+- Gerben: |  |
+- Keith: |  |
+- Lin: |  |
+- Nica: |  |
+- Raphael: | |
+- Joshua: |  |
+</details>
