@@ -54,24 +54,24 @@
   <summary>20/03/2026</summary>
 
 #### Stand-up Documentation:
-- Mike: | Ziek |
-- Jonas: | Working on Player Dodge, Discussing more of the code structure with Gerben |
-- Gerben: | Drawing out combat code base with Jonas, and starting on opponent behavior |
-- Keith: | Working on Health System and Health Bar, Working more in the functional design |
-- Lin: | Working on Character design |
-- Nica: | Working on Style Guide, Making Concept art and asset list |
-- Raphael: | Drawing props, And Working on asset list |
-- Joshua: | Missed standup because of personal reasons |
+- Mike:  Sick
+- Jonas:  Working on Player Dodge, Discussing more of the code structure with Gerben 
+- Gerben:  Drawing out combat code base with Jonas, and starting on opponent behavior 
+- Keith:  Working on Health System and Health Bar, Working more in the functional design 
+- Lin:  Working on Character design 
+- Nica:  Working on Style Guide, Making Concept art and asset list 
+- Raphael:  Drawing props, And Working on asset list 
+- Joshua:  Missed standup because of personal reasons 
 
 #### Stand-down Documentation:
-- Mike: | Ziek |
-- Jonas: | Designed Battle System with Gerben and mostly finished dodge system |
-- Gerben: | Designed Battle System with Jonas and Started on Class Diagram |
-- Keith: | Artsen Bezoek |
-- Lin: | Finished Character Thumbnails |
-- Nica: | Made Style boards and mood Boards. Mostly finished on style guide |
-- Raphael: | Ispiration Board, Assets List, Table Thumbnails|
-- Joshua: | Worked on powerpoint. Worked on envirement and worken on the 3 in a row tiles |
+- Mike:  Sick
+- Jonas:  Designed Battle System with Gerben and mostly finished dodge system 
+- Gerben: Designed Battle System with Jonas and Started on Class Diagram 
+- Keith:  Artsen Bezoek 
+- Lin:  Finished Character Thumbnails 
+- Nica:  Made Style boards and mood Boards. Mostly finished on style guide 
+- Raphael:  Ispiration Board, Assets List, Table Thumbnails
+- Joshua:  Worked on powerpoint. Worked on envirement and worken on the 3 in a row tiles 
 </details>
 
 ### Week 2
@@ -79,22 +79,46 @@
   <summary>23/03/2026</summary>
 
 #### Stand-up Documentation:
-- Mike: | Going to make the basic grid system with debug elements and helping Keith for abit with the health system |
-- Jonas: | Going to work on the planning and working on the player |
-- Gerben: | Creating the class diagram for the upperscreen gameplay and going to work on the randomize attack pattern for the enemy |
-- Keith: | Going to look and work on the health system and bar and going to document it |
-- Lin: | Starting with the character design and the enemy |
-- Nica: | Going to work on the style guide and taliing with the artists about what type of assets are needed |
-- Raphael: | Making thumbnails for the table |
-- Joshua: | Going to look at the feedback the client gave |
+- Mike: Going to make the basic grid system with debug elements and helping Keith for abit with the health system 
+- Jonas:  Going to work on the planning and working on the player 
+- Gerben:  Creating the class diagram for the upperscreen gameplay and going to work on the randomize attack pattern for the enemy 
+- Keith:  Going to look and work on the health system and bar and going to document it 
+- Lin:  Starting with the character design and the enemy 
+- Nica:  Going to work on the style guide and taliing with the artists about what type of assets are needed 
+- Raphael:  Making thumbnails for the table 
+- Joshua:  Going to look at the feedback the client gave 
 
 #### Stand-down Documentation:
-- Mike: | Created the basics of the grid system. It works on the phone it shows the grid and the grid positions. Pair programmed with Keith and helped Jonas and Gerben with some design questions. |
-- Jonas: | Worked on the dodge. Made some animations to test out the dodge. Looks amazing. Adjusted the player structure. |
-- Gerben: | Made the class diagram for the attacking. Started with the scriptable objects in Unity |
-- Keith: | Pair programmed the health component. Made a gradiant. |
-- Lin: | Made some drawings of the player and the enemy. |
-- Nica: | Finished the style guide. Talked with the artists for the assests list. |
-- Raphael: | Made the table thumbnail and put it on a poll on Discrod. |
-- Joshua: | Worked with the feedback the client gave. Worked on the assets list. Begin on the environment lighting and style. |
+- Mike:  Created the basics of the grid system. It works on the phone it shows the grid and the grid positions. Pair programmed with Keith and helped Jonas and Gerben with some design questions. 
+- Jonas:  Worked on the dodge. Made some animations to test out the dodge. Looks amazing. Adjusted the player structure. 
+- Gerben: Made the class diagram for the attacking. Started with the scriptable objects in Unity 
+- Keith: Pair programmed the health component. Made a gradiant. 
+- Lin:  Made some drawings of the player and the enemy. 
+- Nica:  Finished the style guide. Talked with the artists for the assests list. 
+- Raphael:  Made the table thumbnail and put it on a poll on Discrod. 
+- Joshua:  Worked with the feedback the client gave. Worked on the assets list. Begin on the environment lighting and style. 
+</details>
+
+<details>
+  <summary>25/03/2026</summary>
+
+#### Stand-up Documentation:
+- Mike: Going to work on the last features of the basic grid system and working on my dutch exames.
+- Jonas: 
+- Gerben: Sick
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua: I am gonna implement the environment blockout into Unity. I wil start working on the environment trim sheet. And I wil do a paint over of the blockout I made.
+
+#### Stand-down Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
 </details>
