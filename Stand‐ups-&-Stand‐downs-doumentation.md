@@ -120,5 +120,5 @@
 - Lin: Made some drawings for the player character and research the markted
 - Nica: Created some concepts for the layout of the game. Same as Lin and documented some feedback.
 - Raphael: Created the bar thumbnail and the cabin for behind the bar. Researched for the markted.
-- Joshua: Works from home
+- Joshua: I worked on the trimsheet today, i struggeld a lot with getting it right. it took a lot of my time.
 </details>
