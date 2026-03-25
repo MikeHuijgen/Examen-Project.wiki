@@ -103,13 +103,13 @@
   <summary>25/03/2026</summary>
 
 #### Stand-up Documentation:
-- Mike: Going to work on the last features of the basic grid system and working on my dutch exames.
-- Jonas: 
+- Mike: Going to finish on the last features of the basic grid system. Also going to update the technical and functional design for the grid system. 
+- Jonas: Going to finsih the dodge system. Also going to update the techincal and functional design for the dodge.
 - Gerben: Sick
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
+- Keith: Going to work on a dealy for the health slider. Also going to update the techincal and functional design for the health system.
+- Lin: Continue to work on the player character and enemy.
+- Nica: Starting to work on the game layout so we know where everything will be positioned in the game.
+- Raphael: Making thumbnail of the bar.
 - Joshua: I am gonna implement the environment blockout into Unity. I wil start working on the environment trim sheet. And I wil do a paint over of the blockout I made.
 
 #### Stand-down Documentation:
