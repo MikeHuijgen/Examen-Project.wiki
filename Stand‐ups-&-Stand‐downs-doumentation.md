@@ -30,7 +30,7 @@
 
 | Name       | Stand-up Documentation |
 | ---------- | ---------- |
-| Mike   | Ziek |
+| Mike   | Sick |
 | Jonas   | Prep for english exam and updating funcional design|
 | Gerben   | Working on Dutch exam and doing some punch mechanic designing with Jonas |
 | Keith   | updating funcional design |
@@ -41,7 +41,7 @@
 
 | Name       | Stand-down Documentation |
 | ---------- | ---------- |
-| Mike   | Ziek |
+| Mike   | Sick |
 | Jonas   | Changed functional design about player, Started coding a bit on the player character |
 | Gerben   | Worked on preps for school exams, and taked about ideas for combat system with Jonas|
 | Keith   | Worked in technical and functional design, Started working on health system |
@@ -113,12 +113,12 @@
 - Joshua: I am gonna implement the environment blockout into Unity. I wil start working on the environment trim sheet. And I wil do a paint over of the blockout I made.
 
 #### Stand-down Documentation:
-- Mike: 
-- Jonas:
-- Gerben:
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Mike: Finished all the basic functions of the grid system but one and that one is almost done. Also made the grid now work with 3D visuals. Helped Keith with the health system.
+- Jonas: Fixed the temp aniamtions for the player dogde. 
+- Gerben: Sick
+- Keith: Worked on the health system. Also updated trello. Updated the technical design.
+- Lin: Made some drawings for the player character and research the markted
+- Nica: Created some concepts for the layout of the game. Same as Lin and documented some feedback.
+- Raphael: Created the bar thumbnail and the cabin for behind the bar. Researched for the markted.
+- Joshua: Works from home
 </details>
