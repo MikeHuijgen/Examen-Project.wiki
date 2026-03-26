@@ -33,6 +33,15 @@ The player has the ability to dodge incoming attacks from the opponent.
 ### Health Component
 Manages an entity's health using a max and current health value:
 
+#### How the player can use it
+- The player can use it to keep track of their own and their opponent's health.
+
+#### What will the player see
+- The player can see the current health decrease acording with the amount of damage.
+
+#### What happends when current health = 0
+- When the current health = 0, the health will no longer decrease, and the `OnDeath` event will start.
+
 - The player and enemy can both have a health value.
 - When attacked, subtract the damage from the health.
 - The player and enemy can no longer fight when health is equal to zero.
@@ -49,7 +58,7 @@ Visually shows the health using two UI (User Interface) sliders:
 
 #### UI Elements
 - Main slider: Represents the current health and changes color using a gradient color system.
-- Delay slider: Sits on top of the main slider and lags behind when damage is taken.
+- Delay slider: Sits inside the main slider and lags behind when damage is taken.
 
 #### Delay Effect
 - Triggers when health decreases.
