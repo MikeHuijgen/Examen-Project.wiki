@@ -122,3 +122,27 @@
 - Raphael: Created the bar thumbnail and the cabin for behind the bar. Researched for the markted.
 - Joshua: I worked on the trimsheet today, i struggeld a lot with getting it right. it took a lot of my time.
 </details>
+
+<details>
+  <summary>26/03/2026</summary>
+
+#### Stand-up Documentation:
+- Mike: Going to do my English examen and will fix the bug with the click mechanic for swapping grid objects
+- Jonas: Working on documentation and the last features for the dodge
+- Gerben: Sick
+- Keith: Finishing the health component and resolving feebcak I got from Mike
+- Lin: Going to work on the character design and coloring
+- Nica: Wrote documentation for the prototype, the feedback and personal artsheet. Worked with the artist what we need for the whole game.
+- Raphael: Going to do my English examen. Working on the markted research. traget research
+- Joshua: 
+
+#### Stand-down Documentation:
+- Mike: 
+- Jonas: 
+- Gerben: Sick
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+</details>
