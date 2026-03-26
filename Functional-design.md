@@ -31,10 +31,11 @@ The player has the ability to dodge incoming attacks from the opponent.
 ## Health system
 
 ### Health Component
-The player and enemy have the ability to hurt eachother with attacks and show it.
-- The player and enemy can attack eachother and show it in the health bar.
-- when the player or enemy attack the health bar will drop according to damage.
-- The player and enemy can no longer fight when health bar is empty.
+Manages an entity's healty using a max and current health value:
+
+- The player and enemy can both have a health value.
+- when attacked subtract the damage from the health.
+- The player and enemy can no longer fight when health is equal to zero.
 
 #### What will the player see:
 The player will see a the health drop with every attack, and acording to the amount of health it will chanche coller.
@@ -42,7 +43,7 @@ The player will see a the health drop with every attack, and acording to the amo
 ### Health Bar
 Visually shows the health using two UI (User Interface) sliders:
 
-- The player can see how much damage is taken.
+- The player can see the main slider decreas acording to the amount of damage taken.
 - Changes color according to the percentage of health left.
 - The main slider shows the current health, and the delay slider shows the delayed effect.
 
