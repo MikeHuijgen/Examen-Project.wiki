@@ -35,7 +35,28 @@ The player and enemy have the ability to hurt eachother with attacks and show it
 - The player and enemy can no longer fight when health bar is empty.
 
 #### What will the player see:
-The player will see a slider that lose its fill amount corresponding with the amount of dammage taken.
+The player will see a the health drop with every attack, and acording to the amount of health it will chanche coller.
+
+### Health bar
+Visually shows the health using two UI (User intervace) sliders:
+
+- the layer can see how much dammage there has been taken.
+- chanche coller acording to the % of health left.
+- second slider has a delay to show the damage taken, and catch up to the main slider after wards.
+
+#### UI Elements
+- Main slider: Represent the currenth health, and changes color with gradiant color system.
+- Delay slider: Sits on top the main slider, and lags behind when it taken damage.  
+
+#### Delay Effect:
+- triggers when health decreases
+- Waith for delay time to be finished, if caught up get start again.
+- Gradually move the delay slider toward the main slider.
+
+#### Health Thresholds:
+- 0% - 20% → Red 
+- 20% - 50 → Yellow
+- 50% - 100% → Green
 
 ***
 
