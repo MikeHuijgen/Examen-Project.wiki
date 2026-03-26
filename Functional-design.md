@@ -39,26 +39,26 @@ The player and enemy have the ability to hurt eachother with attacks and show it
 #### What will the player see:
 The player will see a the health drop with every attack, and acording to the amount of health it will chanche coller.
 
-### Health bar
-Visually shows the health using two UI (User intervace) sliders:
+### Health Bar
+Visually shows the health using two UI (User Interface) sliders:
 
 - The player can see how much damage is taken.
-- chanche coller acording to the % of health left.
-- Main slider shows the health and the delay slider shows the delay.
+- Changes color according to the percentage of health left.
+- The main slider shows the current health, and the delay slider shows the delayed effect.
 
 #### UI Elements
-- Main slider: Represent the currenth health, and changes color with gradiant color system.
-- Delay slider: Sits on top the main slider, and lags behind when it taken damage.  
+- **Main slider:** Represents the current health and changes color using a gradient color system.
+- **Delay slider:** Sits on top of the main slider and lags behind when damage is taken.
 
-#### Delay Effect:
-- triggers when health decreases
-- Waith for delay time to be finished, if caught up get start again.
-- Gradually move the delay slider toward the main slider.
+#### Delay Effect
+- Triggers when health decreases.
+- Waits for the delay time to finish; if damage occurs again, the delay restarts.
+- Gradually moves the delay slider toward the main slider.
 
-#### Health Thresholds:
-- 0% - 20% → Red 
-- 20% - 50 → Yellow
-- 50% - 100% → Green
+#### Health Thresholds
+- 0% – 20% → Red
+- 20% – 50% → Yellow
+- 50% – 100% → Green
 
 ***
 
