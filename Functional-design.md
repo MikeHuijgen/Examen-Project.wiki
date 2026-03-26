@@ -29,6 +29,8 @@ The player has the ability to dodge incoming attacks from the opponent.
 - Everytime you succesfully attack the enemy you gain 1 dodge back.
 
 ## Health system
+
+### Health Component
 The player and enemy have the ability to hurt eachother with attacks and show it.
 - The player and enemy can attack eachother and show it in the health bar.
 - when the player or enemy attack the health bar will drop according to damage.
