@@ -47,8 +47,8 @@ Visually shows the health using two UI (User Interface) sliders:
 - The main slider shows the current health, and the delay slider shows the delayed effect.
 
 #### UI Elements
-- **Main slider:** Represents the current health and changes color using a gradient color system.
-- **Delay slider:** Sits on top of the main slider and lags behind when damage is taken.
+- Main slider: Represents the current health and changes color using a gradient color system.
+- Delay slider: Sits on top of the main slider and lags behind when damage is taken.
 
 #### Delay Effect
 - Triggers when health decreases.
