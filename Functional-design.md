@@ -47,8 +47,8 @@ Manages an entity's health using a max and current health value:
 - The player and enemy can no longer fight when health is equal to zero.
 
 #### What will the player see:
+-The player will see the health drop with every attack, and according to the amount of health, it will change color.
 
-The player will see the health drop with every attack, and according to the amount of health, it will change color.
 ### Health Bar
 Visually shows the health using two UI (User Interface) sliders:
 
