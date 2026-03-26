@@ -46,9 +46,6 @@ Manages an entity's health using a max and current health value:
 #### What happends when current health = 0
 - When the current health = 0, the health will no longer decrease, and the `OnDeath` event will start.
 
-#### What will the player see:
--The player will see the health drop with every attack, and according to the amount of health, it will change color.
-
 ### Health Bar
 Visually shows the health using two UI (User Interface) sliders:
 
