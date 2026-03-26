@@ -67,6 +67,11 @@ Visually shows the health using two UI (User Interface) sliders:
 - 20% – 50% → Yellow
 - 50% – 100% → Green
 
+#### What will the player see
+- The sliders slowly lose fill amount until they are empty.
+- The main slider changes color according to the fill amount with the gradient.
+- The delay slider is slowly trying to catch up with the main.
+
 ***
 
 ## Opponent Behaviour
