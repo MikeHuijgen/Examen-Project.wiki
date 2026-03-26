@@ -42,9 +42,9 @@ The player will see a the health drop with every attack, and acording to the amo
 ### Health bar
 Visually shows the health using two UI (User intervace) sliders:
 
-- the layer can see how much dammage there has been taken.
+- The player can see how much damage is taken.
 - chanche coller acording to the % of health left.
-- second slider has a delay to show the damage taken, and catch up to the main slider after wards.
+- Main slider shows the health and the delay slider shows the delay.
 
 #### UI Elements
 - Main slider: Represent the currenth health, and changes color with gradiant color system.
