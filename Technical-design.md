@@ -16,7 +16,7 @@ This will just hold the information about the tile. This include: the grid posit
 *** 
 
 ## Health System
-the two main scripts of this scripts are `HealthComponent.cs` and 'HealthBar.cs'
+the two main scripts of this scripts are `HealthComponent.cs` and `HealthBar.cs`
 
 ### `HealthComponent.cs`
 This is where the Player and Enemy will get there HP from, this will be shown in the script ass `_maxHP` and `_currentHP`.
