@@ -132,17 +132,17 @@
 - Gerben: Sick
 - Keith: Finishing the health component and resolving feebcak I got from Mike
 - Lin: Going to work on the character design and coloring
-- Nica: Wrote documentation for the prototype, the feedback and personal artsheet. Worked with the artist what we need for the whole game.
+- Nica: Wroting documentation for the prototype, the feedback and personal artsheet. Working with the artist what we need for the whole game.
 - Raphael: Going to do my English examen. Working on the markted research. traget research
 - Joshua: 
 
 #### Stand-down Documentation:
-- Mike: 
+- Mike: Finished the basic grid system and fixed the click mechanic bug. Made a pull request for this branch. Helped Keith with the last fixes for the health component
 - Jonas: 
 - Gerben: Sick
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
+- Keith: Updated the functional design and finsihed the full health conponent. Merged with develop
+- Lin: Worked on the character design and coloring
+- Nica: Wrote documentation for the prototype, the feedback and personal artsheet. Worked with the artist what we need for the whole game.
+- Raphael: Did my English examen. Worked on the markted research and traget research.
 - Joshua:
 </details>
