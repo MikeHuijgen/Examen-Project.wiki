@@ -51,45 +51,38 @@ To make the code readable and cleaner we use [code conventions](https://github.c
 ## Art
 
 ## Concept art
-De concept artists: Joshua en Nica zijn verantwoordelijk voor het maken van de concept art van de game. Zowel als assets als environments.
+The concept artist: Joshua and Nica are responsible for the concept art of the game. This includes assets and environments.
 
-Eerst researchen wij op het internet voor de assets en environments om het zo accuraat mogelijk te krijgen van de realiteit. Wij maken hier een moodboard en styleboard in Miro, daarna gaan we verder met concepten tekenen. Dit word in de programma's Photoshop en Procreate gemaakt. Nadat dit is goedgekeurd door de art lead gaan we naar de volgende stap.
+First we will research for assets and environments to get our assets so accurate as possible. A mood board and style board will be created after research is done using Miro. In the mood board and style board is indicated what the requirements are for our art, both 2D and 3D After that the artists are going to make concepts using the software Photoshop & Procreate. When the concepts get a go the artists continue to the next phase.
 
-In de styleguide en moodboard staat wat de eisen zijn voor de art. Zowel als 2D en 3D art.
+## 3D Assets
+3D artist: Joshua, Raphael, Nica and Lin are responsible for making the 3D assets in the game.
 
-## 3D props
-De 3D artists: Joshua, Raphael, Nica en Lin zijn verantwoordelijk voor het maken van de props van de planeten/assets in de game.
+The concepts made by the concept artist will be used as reference for our models. To model and UV-unwrap our assets the artists are using Blender. The previously made style guide is used as reference to ensure the assets stay as consistent as possible. After the models are made and UV-unwrapped we texture the assets using Substance painter.
 
-De concepten die zijn gemaakt door de concept artist worden als referentie gebruikt. Wij gaan in het programma: Blender de 3d models maken en UV unwrappen. Hier blijven we aan de styleguide die is gemaakt zodat de assets zo consistent mogelijk blijven. Eerst maken we een blockout en daarna verfijnen we het later. Voor textures gebruiken we Substance Painter.
-
-Als alles is goedgekeurd door de artlead zetten we alle assets en textures in Unity, alle assets hebben een naming convention zodat het overzichtelijk in Unity staat. De artist moeten van al hun assets een prefab maken zodat alle assets gebruikt kunnen worden in de game. 
+When everything is approved by the art lead, the assets can be put in Unity. All assets should follow the naming conventions to make sure our Unity file stays clear and readable. The artists have to make sure all their assets are imported in their own Feature Unity scene as prefabs so the assets can be used in our game. Textures are to be put in the texture folder and meshes are to be put in the model folder. 
 
 ## UI art
-De UI artists: Nica en Joshua zijn verantwoordelijk voor het maken van de UI in de game.
+The UI artists: Joshua & Nica are responsible for the UI in the game
 
-Eerst researchen wij op het internet wat voor UI is gebruikt in andere games zodat het duidelijk word wat voor UI we eigelijk nodig hebben. Na dat is besproken kijken we met de hulp van de styleguide wat voor style de UI past bij de game. De speler moet duidelijk en in één ogenblik zien wat de knoppen zijn en wat ze doen door het visueel alleen. Dus het silhouette moet heel strak en sterk zijn.
+First we research UI made by existing games so it’s clear what kind of UI the game needs. After this we will discuss what style UI fits our game using our style guide. The player needs to understand the UI upon viewing it using visual cues. This means that the artists have to keep in mind the silhouette and colour contrasts of the UI.
 
-Na dat we een idee hebben schetsen wij wat concepten uit en laten we het nakijken door de artlead en andere mensen voor hun feedback. Wanneer het duidelijk is wat de knoppen bedoelen kunnen we verder met de final versie van de UI. 
+Now that we have discussed what we need, we will make concepts and sketches. Said concepts and sketches will be reviewed by our art lead and teammates. When the sketches are finished people should not be confused by the function of the UI. We can continue to the next phase which is finalizing our UI.
 
-Deze versie word in Adobe Illustrator gemaakt, de reden hiervoor is dat de kwaliteit hoog blijft dankzij het vector art is. We moeten hier bij de styleguide blijven, dus de dikte, de kleur, de rondheid van de hoeken en file grootte. 
+The final version will be made using Adobe Illustrator. With the reason being that it’s vector based ensuring the quality of our UI will be high. In this phase we still have to keep our style guide in mind with the width, colour and roundness of our UI. 
 
-Wanneer dit is goedgekeurd zetten wij het in Unity met de juiste naming convention zodat de Developers de UI kan implementen.
+When this is approved we implement the UI into Unity with the correct naming conventions. This is so our developers can implement the UI.
 
 ## 2D art
-De 2D artist: Nica is verantwoordelijk voor het maken van de 2D in de game.
+The 2D artist: Nica is responsible for the 2D cutscenes and particle effects of our game.
 
-2D art zijn de cutscenes, de particle effects en de artsheets.
+Using the style guide, Nica makes the 2D art using Procreate and Photoshop. After the artist is done with the 2D art they will implement it in Unity using the correct naming conventions.
 
-Vanaf de styleguide maakt Nica 2D art. Ze maakt de art in Procreate en Photoshop. Voor de artsheets houdt ze bij 1 specieke style zodat het netjes staat. De Artsheets zijn voor alle 2D art, zoals assets, environments, particle effects etc.
+## Shaders
+The technical artist: Raphael is responsible for making the shaders and Unity based things.
 
-Na dat dit is goedgekeurd worden de textures, particles en cutscenes in Unity gestopt met de juiste naming convention. De artsheets worden netjes in Teams gestopt. 
+First the artist will make a list of all the shaders needed and proceed to make a list from highest to lowest priority. After this the artist will do research and make concepts using Photoshop for how the shaders will end up looking. Using shader graphs the artist will make shaders that are customizable.
 
-## Shader
-De shader artist: Raphaël
-
-De shaders zijn Blackhole shader en een watershader
-
-Eerst maak ik een lijst van alle shaders die we nodig hebben. Dan kijken we welke de hoogste prioriteit heeft om in de game te komen. Daarna onderzoek je op het internet of maak je zelf een conpt in Adobe photoshop hoe je wil dat het er ongeveer eruit gaat zien. Dan maak je een lijst van wat aanpasbaar moet zijn  Dan begin je met de shader in de unity shadergraph te gebruiken. Dan begin je met de bouwblokken die erin zitten de shader langzaam op te bouwen. Dan op de juiste plekjes knoppen zetten, waardoor je de shaders kan aanpassen.
 
 ## Character art
 
