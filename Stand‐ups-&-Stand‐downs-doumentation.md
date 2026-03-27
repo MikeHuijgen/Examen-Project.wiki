@@ -146,3 +146,27 @@
 - Raphael: Did my English examen. Worked on the markted research and traget research.
 - Joshua:
 </details>
+
+<details>
+  <summary>27/03/2026</summary>
+
+#### Stand-up Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+
+#### Stand-down Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+</details>
