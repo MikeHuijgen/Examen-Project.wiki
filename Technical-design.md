@@ -25,8 +25,11 @@ The
 
 #### Function
 -Provide real time health update with the main slider `healthSlider`.
+
 -Improve UX(user experierce) with delayed Damage visualization through the `delaySlider` as a smooth trailing effect.
+
 -Display health numerically and visually with `sliderTextHealth` in the UI(user Interface).
+
 -chanche the coler of the `healthSlider` acording % to indicate health level. This is done with the `gradient`
  
 This will show the health of the Player and Enemy in the scene. This is done by getting the `_currentHP` and `_maxHP` values from the `HealthComponent.cs`, and Display it in the `_SliderTextHP`.
