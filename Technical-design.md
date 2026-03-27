@@ -16,12 +16,19 @@ This will just hold the information about the tile. This include: the grid posit
 *** 
 
 ## Health System
-the two main scripts of this scripts are `HealthComponent.cs` and `HealthBar.cs`
+the two main scripts of this are `HealthComponent.cs` and `HealthBar.cs`
 
 ### `HealthComponent.cs`
 This is where the Player and Enemy will get there HP from, this will be shown in the script ass `_maxHP` and `_currentHP`.
 The 
 ### `HealthBar.cs`
+
+#### Function
+-Provide real time health update with the main slider `healthSlider`.
+-Improve UX(user experierce) with delayed Damage visualization through the `delaySlider` as a smooth trailing effect.
+-Display health numerically and visually with `sliderTextHealth` in the UI(user Interface).
+-chanche the coler of the `healthSlider` acording % to indicate health level. This is done with the `gradient`
+ 
 This will show the health of the Player and Enemy in the scene. This is done by getting the `_currentHP` and `_maxHP` values from the `HealthComponent.cs`, and Display it in the `_SliderTextHP`.
 
 #### HealthBar Slider
