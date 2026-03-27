@@ -161,12 +161,12 @@
 - Joshua:
 
 #### Stand-down Documentation:
-- Mike: 
-- Jonas:
-- Gerben:
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Mike: Worked on the swiping feeling. Usertest together with Raphael and noted feedback.
+- Jonas: Went sick to home
+- Gerben: Sick
+- Keith: Talked with the team about the sprint planning. Worked on the health system functional design
+- Lin: Researched with other students what kind of enemy and player color they like. Wrote documentation for the art.
+- Nica: Worked on the marketing docu and doucmentation. Planned the tasks for the artist and devided the tasks for the props. Wroet some feedback from other students.
+- Raphael: Created the last thumbnails for the environment. Usertest together with Mike with other students for the swiping mechanic how it feels and what feedback they had.
+- Joshua: Wrote documentation for the art examen. Made a little checklist for the artists. 
 </details>
