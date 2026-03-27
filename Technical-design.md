@@ -24,6 +24,7 @@ The
 ### `HealthBar.cs`
 
 #### Function
+descrition of the health
 - Provide real time health update with the main slider `healthSlider`.
 - Improve UX(user experierce) with delayed Damage visualization through the `delaySlider` as a smooth trailing effect.
 - Display health numerically and visually with `sliderTextHealth` in the UI(user Interface).
@@ -32,7 +33,7 @@ The
 This will show the health of the Player and Enemy in the scene. This is done by getting the `_currentHP` and `_maxHP` values from the `HealthComponent.cs`, and Display it in the `_SliderTextHP`.
 
 #### HealthBar Slider
-When you get the `_maxHP` value from `HealthComponent.cs` and convert it to the max value of the slider value. Now the fill amount will dicrease with the `_currentHP` value. 
+When you get the `_maxHealth` value from `HealthComponent.cs` and convert it to the max value of the slider value. Now the fill amount will dicrease with the `_currenthealth` value. 
 
 
 
