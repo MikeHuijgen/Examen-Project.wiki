@@ -23,11 +23,15 @@ This is where the Player and Enemy will get there HP from, this will be shown in
 The 
 ### `HealthBar.cs`
 
-#### Function
+#### Functions
 - Provide real time health update with the main slider `healthSlider`.
 - Improve UX(user experierce) with delayed Damage visualization through the `delaySlider` as a smooth trailing effect.
 - Display health numerically and visually with `sliderTextHealth` in the UI(user Interface).
-- chanche the coler of the `healthSlider` acording % to indicate health level. This is done with the `gradient`
+- chanche the color of the `healthSlider` acording % to indicate health level. This is done with the `gradient` and show in the `fill`.
+
+#### HealthBar class
+- SetSliderMaxValue: Give the `healthSlider`, `delaySlider` their maxValue the `maxHealth`, and also give the `fill` their color from the `gradient`.
+- UpdateHealthUI: Give the `healthSlider`, `delaySlider` their current value the `currentHealth`, and also chanche the normalizedValue of the of `healthSlider` with `fill`. It als chanche the `_currentDelayTime` value with the `delayTimer` value.
  
 This will show the health of the Player and Enemy in the scene. This is done by getting the `_currentHP` and `_maxHP` values from the `HealthComponent.cs`, and Display it in the `_SliderTextHP`.
 
