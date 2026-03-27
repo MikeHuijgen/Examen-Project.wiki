@@ -19,8 +19,11 @@ This will just hold the information about the tile. This include: the grid posit
 the two main scripts of this are `HealthComponent.cs` and `HealthBar.cs`
 
 ### `HealthComponent.cs`
-This is where the Player and Enemy will get there HP from, this will be shown in the script ass `_maxHP` and `_currentHP`.
-The 
+In here entity's get their health ass `maxHealth` and thit get put in the `_currentHealth` when `Awake`. 
+
+The `_currentHealth` gets also substracted in the class `TakeDamage`. It checks if the `_currentHealth` is equal to 0 if so it stops substracting `damage` but if not it keeps substracting damage and calling on the event `OnTakeDamage` and if `_currentHealth` is below 0 it calls the event `OnDeath`
+
+It also update the `healthBar`'s `_currentHealth` and `maxHealth` by giving a caling to `UpdateHealthUI`.
 ### `HealthBar.cs`
 
 #### HealthBar Slider
