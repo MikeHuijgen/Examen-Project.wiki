@@ -19,11 +19,12 @@ This will just hold the information about the tile. This include: the grid posit
 the two main scripts of this are `HealthComponent.cs` and `HealthBar.cs`
 
 ### `HealthComponent.cs`
-In here entity's get their health ass `maxHealth` and thit get put in the `_currentHealth` when `Awake`. 
+In here entities get their health as `maxHealth` and they get put in the `_currentHealth` when `Awake` " 
 
-The `_currentHealth` gets also substracted in the class `TakeDamage`. It checks if the `_currentHealth` is equal to 0 if so it stops substracting `damage` but if not it keeps substracting damage and calling on the event `OnTakeDamage` and if `_currentHealth` is below 0 it calls the event `OnDeath`
+The `_currentHealth` also gets subtracted in the class`TakeDamage`. It checks if the `_currentHealth` is equal to 0 if so, it stops subtracting `damage` but if not, it keeps subtracting damage and calling on the event `OnTakeDamage` and if `_currentHealth` is below 0, it calls the event `OnDeath`
 
-It also update the `healthBar`'s `_currentHealth` and `maxHealth` by giving a caling to `UpdateHealthUI`.
+It also updates the `healthBar`'s `_currentHealth` and `maxHealth` by giving a call to `UpdateHealthUI`.
+
 ### `HealthBar.cs`
 
 #### HealthBar Slider
