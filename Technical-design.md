@@ -24,7 +24,6 @@ The
 ### `HealthBar.cs`
 
 #### Function
-descrition of the health
 - Provide real time health update with the main slider `healthSlider`.
 - Improve UX(user experierce) with delayed Damage visualization through the `delaySlider` as a smooth trailing effect.
 - Display health numerically and visually with `sliderTextHealth` in the UI(user Interface).
