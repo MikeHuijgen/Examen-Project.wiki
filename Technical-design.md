@@ -49,11 +49,10 @@ This will show the health of the Player and Enemy in the scene. This is done by 
 ### Main slider `healthSlider`
 ```mermaid
 graph LR
-SliderMaxValue[MaxValue = maxHealth] --> SliderCurrenthValue[Value = currentHealth]
-SliderCurrenthValue[Value = currentHealth] --> SliderTextHealth[sliderTextHealth to write the value]
-SliderTextHealth[sliderTextHealth to write the value] --> Gradiant[chanche the normalizedValue of the gradiant and put in the color of fill]
-Gradiant[chanche the normalizedValue of the gradiant and put in the color of fill]
-
+Start[Start Game]
+MainSlider[Get max and current value of slider] --> Start[Start Game]
+DelaySlider[Get value of HealthValue] Start[Start Game]
+Gradient[put the color in a image called fill] Start[Start Game]
 
 
 
