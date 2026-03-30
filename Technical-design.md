@@ -29,7 +29,11 @@ It also updates the `healthBar`'s `_currentHealth` and `maxHealth` by giving a c
 
 #### HealthBar Slider
 
-When you get the `_maxHealth` value from `HealthComponent.cs` and convert it to the max value of the slider value. Now the fill amount will dicrease with the `_currenthealth` value. 
+In here the slider consists of 2, the `delaySlider` which  gets its values from the main slider `healthSlider` which gets its values from `HealthComponent.cs`.
+
+The values it gets from there are the `maxHealth` and the `currentHealth` which in turn get put as the max value and the current. What the `delaySlider` does is show the `damage` taken with a stagger. It does so by checking in the `Update` if it is equal to `healthSlider`.
+
+`_currentDelaytime` gets subtracted every second, and if it is 0, the `delaySlider` will catch up to the `healthSlider by multiplying the `Time` times the `delaySpeed`.But if it is done or not going, the `delaySlider` is just equal to the `healthSlider` and the `_currentDelayTime` to the `delayTime`.
 
 #### Functions
 - Provide real time health update with the main slider `healthSlider`.
