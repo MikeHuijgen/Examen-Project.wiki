@@ -187,12 +187,13 @@
 - Everyone: We going to look at Trello and update it.
 
 #### Stand-down Documentation:
-- Mike: 
-- Jonas:
-- Gerben:
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Mike: Worked on the beginning of the check for a match. 
+- Jonas: Finished the swipe input for the dodge. Is on pull request. 
+- Gerben: Worked further on the enemy attack.
+- Keith: Finsihed the technical design. Started on the start, pause and end screen.
+- Lin: Made the art sheet for the enemy character.
+- Nica: Made all the thumbnails for every prop model. Made art sheets for all thumbnails.
+- Raphael: Tried! to help Nica.
+- Joshua: Made the art sheet for the final environment.
+- Everyone: Planned what everyone will do this week at home.
 </details>
