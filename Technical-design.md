@@ -27,8 +27,6 @@ It also updates the `healthBar`'s `_currentHealth` and `maxHealth` by giving a c
 
 ### `HealthBar.cs`
 
-#### HealthBar Slider
-
 In here the slider consists of 2, the `delaySlider` which  gets its values from the main slider `healthSlider` which gets its values from `HealthComponent.cs`.
 
 The values it gets from there are the `maxHealth` and the `currentHealth` which in turn get put as the max value and the current. What the `delaySlider` does is show the `damage` taken with a stagger. It does so by checking in the `Update` if it is equal to `healthSlider`.
