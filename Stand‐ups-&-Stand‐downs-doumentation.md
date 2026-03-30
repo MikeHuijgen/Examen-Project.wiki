@@ -170,3 +170,29 @@
 - Raphael: Created the last thumbnails for the environment. Usertest together with Mike with other students for the swiping mechanic how it feels and what feedback they had.
 - Joshua: Wrote documentation for the art examen. Made a little checklist for the artists. 
 </details>
+
+### Week 3
+<details>
+  <summary>30/03/2026</summary>
+
+#### Stand-up Documentation:
+- Mike: Implementing basics of the match 3 system and working on some updates for the technical design and functional design.
+- Jonas: Implementing the swipe in the dodge. After that looking for what is next to make.
+- Gerben: Making a planning for this week. Going to look at the dodge system and looking how to combine it with the attack system.
+- Keith: Updating the functional design.
+- Lin: Making some sheets for the enemy and player.
+- Nica: Updating the style guide for the player character. Going to work on the match 3 blocks design and the grid tiles design.
+- Raphael: Making some sheets for the props of the bar.
+- Joshua: Blockout for the top side of the game. Maybe going to make some lights to make it look better. 
+- Everyone: We going to look at Trello and update it.
+
+#### Stand-down Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+</details>
