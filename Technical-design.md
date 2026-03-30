@@ -52,7 +52,7 @@ graph LR
 Start[Start Game]
 MainSlider[Get max and current value of slider] --> Start[Start Game]
 DelaySlider[Get value of HealthValue] Start[Start Game]
-Gradient[put the color in a image called fill] Start[Start Game]
+Gradient[put the color in a image called fill] DelaySlider[Get value of HealthValue]
 
 
 
