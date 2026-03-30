@@ -45,6 +45,12 @@ The values it gets from there are the `maxHealth` and the `currentHealth` which 
  
 This will show the health of the Player and Enemy in the scene. This is done by getting the `_currentHP` and `_maxHP` values from the `HealthComponent.cs`, and Display it in the `_SliderTextHP`.
 
+***
+### Main slider `healthSlider`
+```mermaid
+graph LR
+
+
 
 
 
