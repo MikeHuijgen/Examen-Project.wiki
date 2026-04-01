@@ -212,12 +212,12 @@
 - Joshua: Finishing the block out and implementing it in Unity. Also going to make some textures for the wall paper for on the walls.
 
 #### Stand-down Documentation:
-- Mike: 
-- Jonas:
-- Gerben:
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Mike: Made it so that the game starts without an direct match and when you match a block they will be destory.
+- Jonas: Researched the audio system and took notes
+- Gerben: Created the attack system. The enemy does random attacks
+- Keith: ------
+- Lin: Made art sheets and did some documentation
+- Nica: Made documentation and made the made the 3d models for the match 3 blocks and the UI tiles.
+- Raphael: ------
+- Joshua: Created the wallpaper. Updated the blockout and implemented in Unity.
 </details>
