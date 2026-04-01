@@ -197,3 +197,27 @@
 - Joshua: Made the art sheet for the final environment.
 - Everyone: Planned what everyone will do this week at home.
 </details>
+
+<details>
+  <summary>01/04/2026 Working from home</summary>
+
+#### Stand-up Documentation:
+- Mike: Starting with the match 3 system going to make it so you always have 2 possible matches when the game starts.
+- Jonas: Going to research for the audio system and starting to develop it.
+- Gerben: Going to work on the attack system and trying to finish it for the enemy.
+- Keith: Working on the pause scren.
+- Lin: Making the hcharacter sheets.
+- Nica: Going to work on the match 3 blocks in 3D in ilustrator and the tiles.
+- Raphael: Going to work on the models. Going to start with the table.
+- Joshua: Finishing the block out and implementing it in Unity. Also going to make some textures for the wall paper for on the walls.
+
+#### Stand-down Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+</details>
