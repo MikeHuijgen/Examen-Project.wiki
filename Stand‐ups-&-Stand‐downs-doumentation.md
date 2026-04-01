@@ -205,7 +205,7 @@
 - Mike: Starting with the match 3 system going to make it so you always have 2 possible matches when the game starts.
 - Jonas: Going to research for the audio system and starting to develop it.
 - Gerben: Going to work on the attack system and trying to finish it for the enemy.
-- Keith: Working on the pause scren.
+- Keith: Working on the pause screen.
 - Lin: Making the hcharacter sheets.
 - Nica: Going to work on the match 3 blocks in 3D in ilustrator and the tiles.
 - Raphael: Going to work on the models. Going to start with the table.
@@ -215,7 +215,7 @@
 - Mike: Made it so that the game starts without an direct match and when you match a block they will be destory.
 - Jonas: Researched the audio system and took notes
 - Gerben: Created the attack system. The enemy does random attacks
-- Keith: ------
+- Keith: Started working on the pause screen, still in progress
 - Lin: Made art sheets and did some documentation
 - Nica: Made documentation and made the made the 3d models for the match 3 blocks and the UI tiles.
 - Raphael: ------
