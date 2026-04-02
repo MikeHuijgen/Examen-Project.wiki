@@ -221,3 +221,27 @@
 - Raphael: ------
 - Joshua: Created the wallpaper. Updated the blockout and implemented in Unity.
 </details>
+
+<details>
+  <summary>02/03/2026</summary>
+
+#### Stand-up Documentation:
+- Mike: Going to make the gravity work after you made a match and also try to make it so it checks the whole board for matches and destory them as well because we have a full game loop after that.
+- Jonas: 
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+
+#### Stand-down Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+</details>
