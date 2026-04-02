@@ -12,5 +12,6 @@
 - [Functional design](https://github.com/MikeHuijgen/Examen-Project/wiki/Functional-design)
 - [Technical design](https://github.com/MikeHuijgen/Examen-Project/wiki/Technical-design)
 - [Code conventions](https://github.com/MikeHuijgen/Examen-Project/wiki/Code-conventions)
+- [Naming conventions](https://github.com/MikeHuijgen/Examen-Project/wiki/Naming-conventions)
 - [Code documentation](https://github.com/MikeHuijgen/Examen-Project/wiki/Code-documentation)
 
