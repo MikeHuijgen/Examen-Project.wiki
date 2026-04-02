@@ -223,7 +223,7 @@
 </details>
 
 <details>
-  <summary>02/03/2026</summary>
+  <summary>02/04/2026 Working from home</summary>
 
 #### Stand-up Documentation:
 - Mike: Going to make the gravity work after you made a match and also try to make it so it checks the whole board for matches and destory them as well because we have a full game loop after that.
@@ -236,12 +236,12 @@
 - Joshua: changing the walpaper. Going to test out lighting as it not works that well.
 
 #### Stand-down Documentation:
-- Mike: 
-- Jonas:
-- Gerben:
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Mike: Fixed some issues I saw with the grid system now it works again.
+- Jonas: Started with the audio system. Its going to work with scriptable objects.
+- Gerben: Used the health system with the attack. It brakes so he was busy fixing it.
+- Keith: Researched the input action. Almost working.
+- Lin: Made the 3D model and made some screenshots and put them in the discord chat.
+- Nica: Implemented all the tiles in Unity. Made a layout of the game looks sick.
+- Raphael: Made the cabinet model.
+- Joshua: Changed the UV so the lighting works. Also made it work in Unity.
 </details>
