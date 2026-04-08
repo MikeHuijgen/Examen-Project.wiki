@@ -261,12 +261,12 @@
 - Joshua: Fixing the naming conventions. Working on the lights and camera. Updating Trello and working on the presentation.
 
 #### Stand-down Documentation:
-- Mike: 
-- Jonas:
-- Gerben:
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Mike: Made the match 3 work with an object pool. Made the game work on 120 fps on my phone. Put all the right models as graphics for the blocks. Added the tiles and made the click work again with a highlight. Fixed some bugs with Github. Optimized my code.
+- Jonas: Finished the audio system and merged it with develop. Also started with teh presentation for friday.
+- Gerben: Made the attack system work with the opponent and the player. Also optimatized the script.
+- Keith: Worked on the pause screen and fixed some input bugs.
+- Lin: Finished the player character and the enemy is almost done only the hands are missing.
+- Nica: Fixed some naming conventions. Put the tiles in Unity. Made 5 mock ups for the start screen.
+- Raphael: Made four bottles and wanted picture. 
+- Joshua: Updated Trello. Reworked the lighting now it works how we want it to work. Made some mock ups with the characters inside the saloon to see how it will loks like.
 </details>
