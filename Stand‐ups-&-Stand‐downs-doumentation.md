@@ -245,3 +245,28 @@
 - Raphael: Made the cabinet model.
 - Joshua: Changed the UV so the lighting works. Also made it work in Unity.
 </details>
+
+### Week 4
+<details>
+  <summary>08/04/2026</summary>
+
+#### Stand-up Documentation:
+- Mike: Going to implement the blocks Nica made. Making the blocks work with a object pool and not destroy them. 
+- Jonas: Going to work on the audio system and working on the powerpoint.
+- Gerben: Trying to finish the attack system today. Fixing the player attacks.
+- Keith: Finishing the pause screen and working on the end screen.
+- Lin: Making the 3D model of the enemy character.
+- Nica: Making the mockup for the start screen and the pause screen.
+- Raphael: Implementing the props that are done. Going to work on the last props. Some bottles. Also going to work on the presentation
+- Joshua: Fixing the naming conventions. Working on the lights and camera. Updating Trello and working on the presentation.
+
+#### Stand-down Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+</details>
