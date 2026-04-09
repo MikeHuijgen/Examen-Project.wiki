@@ -270,3 +270,27 @@
 - Raphael: Made four bottles and wanted picture. 
 - Joshua: Updated Trello. Reworked the lighting now it works how we want it to work. Made some mock ups with the characters inside the saloon to see how it will loks like.
 </details>
+
+<details>
+  <summary>09/04/2026</summary>
+
+#### Stand-up Documentation:
+- Mike: Making a user test with Raphael. Making a GIF for Nica's documentation. If there is time I start with my documenattion.
+- Jonas: Working on the powerpoint for the sprint 1 presentation.
+- Gerben: Sick
+- Keith: Working on some issues he had with Github and working on the merge and test with the grid system.
+- Lin: Finishing the modeling of the enemy en player, after that she will make texutres. 
+- Nica: Making 2 more start screen mock ups and working on the mock up for the pause screen.
+- Raphael: User test with Mike for the grid system. Making last props (Horse shoe).
+- Joshua: Helping Jonas with the powerpoint. If there is time looking at composition with the blockout and the camera.
+
+#### Stand-down Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+</details>
