@@ -35,6 +35,6 @@ We devided the task among our team:
 - Gerben:
 - Keith:
 - Jonas:
-- Nica:The grid, assets, tiles, UI and Stones. 
+- Nica:The grid, assets, tiles, UI and Stones. [US#010](https://trello.com/c/Dx7976li/13-us-010-as-a-player-i-want-to-be-able-to-match-3-to-5-of-the-same-color-so-i-can-trigger-an-attack-that-is-corresponded-with-the)
 - Joshua:
 - Raphael:
