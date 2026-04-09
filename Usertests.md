@@ -1,4 +1,4 @@
-## Usertest Robin | #1 09/04/2026 
+## Usertest Robin | 09/04/2026 
 ### feedback 
 - Missing effects for when you create a match and when you have a chain match
 - The yellow block icon is hard to see
@@ -11,3 +11,6 @@
 
 #### User video:
 
+***
+## Usertest Fenix | 09/04/2026
+### Feedback
