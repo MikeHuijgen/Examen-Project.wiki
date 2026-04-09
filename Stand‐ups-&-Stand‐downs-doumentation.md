@@ -283,12 +283,12 @@
 - Joshua: Helping Jonas with the powerpoint. If there is time looking at composition with the blockout and the camera.
 
 #### Stand-down Documentation:
-- Mike: 
-- Jonas:
-- Gerben:
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Mike: Fixed the last things like some name conventions. Did some usertest with Raphael by three people. Helped Keith a little and did some documentation for myself what I still need to do.
+- Jonas: Made the whole presentation for the sprint review.
+- Gerben: Sick.
+- Keith: Fixed the issue's from the Github branch and finsihed the logic behind the pause screen.
+- Lin: Busy with the character model and the textures.
+- Nica: Made a mock up for the pause screen, death screen and three variant of the start screen. Implemented some feedback from the usertest.
+- Raphael: Made the spit bucket and horse shoe. Also made some textures for the table and the chair. Did some usertest with Mike and filmed the people that played. 
+- Joshua: Worked on the powerpoint with Jonas. Worked on a script for the powerpoint.
 </details>
