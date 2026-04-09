@@ -35,6 +35,6 @@ We devided the task among our team:
 - Gerben:
 - Keith:
 - Jonas:
-- Nica:The grid, assets, tiles, UI and Stones. [US#010](https://trello.com/c/Dx7976li/13-us-010-as-a-player-i-want-to-be-able-to-match-3-to-5-of-the-same-color-so-i-can-trigger-an-attack-that-is-corresponded-with-the) and [US#005](https://trello.com/c/TDHHtsl3/8-us-005-as-an-artists-i-want-to-know-how-the-environment-style-and-location-will-look-like-so-we-know-what-type-of-style-we-want) and [US#019] (https://trello.com/c/ft7S6lGs/80-us-019-as-a-player-i-want-to-be-able-to-pause-the-game-at-any-moment-during-gameplay-so-that-i-can-temporarily-stop-the-action-w) and [US#20] (https://trello.com/c/NJZjZnK0/82-us-020-as-a-player-i-want-to-see-a-game-over-screen-when-i-lose-so-that-i-clearly-understand-that-the-run-has-ended-and-can-choo)
+- Nica:The grid, assets, tiles, UI and Stones. [US#010](https://trello.com/c/Dx7976li/13-us-010-as-a-player-i-want-to-be-able-to-match-3-to-5-of-the-same-color-so-i-can-trigger-an-attack-that-is-corresponded-with-the) and [US#005](https://trello.com/c/TDHHtsl3/8-us-005-as-an-artists-i-want-to-know-how-the-environment-style-and-location-will-look-like-so-we-know-what-type-of-style-we-want) and [US#019] (https://trello.com/c/ft7S6lGs/80-us-019-as-a-player-i-want-to-be-able-to-pause-the-game-at-any-moment-during-gameplay-so-that-i-can-temporarily-stop-the-action-w) 
 - Joshua:
 - Raphael:
