@@ -14,12 +14,19 @@ We wanted to focus on the following:
   - When there is a gap in the grid it will let the grid collapse and spawns in new blocks to fill the gaps on top
   - If there is a match created because of the collapse or fill the grid it will trigger a chain match and the cycle repeats itself till there is no current matches in the board
   - While the whole cycle is busy the plyer can't make a move on the grid 
-- Basic Health system
+- Basic health system
   - Basic UI so we can test the system
   - Needs to work for the player and the enemy 
   - When a method is called the health takes damage
   - If the enemy or player has no heakth left it triggers an event
-
+- Basics dodge
+  - You can activate the dodge with a swipe to the left, right and down
+  - It plays some temporary debug animation when you dodge
+  - It knows when its in a dodge so later the attack will not give damage
+- Basic attack system
+  - The system is usable for the player and the oponnent 
+  - For the player and the enemy it plays temporary debug animation when attacking
+  - When the attack hit it will give damage
 
 
 We devided the task among our team:
