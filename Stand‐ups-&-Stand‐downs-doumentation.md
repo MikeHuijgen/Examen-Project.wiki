@@ -28,27 +28,25 @@
 <details>
   <summary>19/03/2026</summary>
 
-| Name       | Stand-up Documentation |
-| ---------- | ---------- |
-| Mike   | Sick |
-| Jonas   | Prep for english exam and updating funcional design|
-| Gerben   | Working on Dutch exam and doing some punch mechanic designing with Jonas |
-| Keith   | updating funcional design |
-| Lin   | Making Art concepts and moodboards |
-| Nica   | Making Art concepts and moodboards |
-| Raphael   | Making Art concepts and moodboards |
-| Joshua   | Making Art concepts and moodboards |
+#### Stand-up Documentation:
+- Mike: Sick 
+- Jonas: Prep for english exam and updating funcional design
+- Gerben: Working on Dutch exam and doing some punch mechanic designing with Jonas 
+- Keith: updating funcional design 
+- Lin: Making Art concepts and moodboards 
+- Nica: Making Art concepts and moodboards 
+- Raphael: Making Art concepts and moodboards 
+- Joshua: Making Art concepts and moodboards 
 
-| Name       | Stand-down Documentation |
-| ---------- | ---------- |
-| Mike   | Sick |
-| Jonas   | Changed functional design about player, Started coding a bit on the player character |
-| Gerben   | Worked on preps for school exams, and taked about ideas for combat system with Jonas|
-| Keith   | Worked in technical and functional design, Started working on health system |
-| Lin   | Made color board and moodboard concepts |
-| Nica   | Finished Style guide and made a template for the art sheets|
-| Raphael   | Worked on Style guide, And worked on texture mockup |
-| Joshua   | Worked on style guide, drew background of bar envirement |
+#### Stand-down Documentation:
+- Mike: Sick 
+- Jonas: Changed functional design about player, Started coding a bit on the player character 
+- Gerben: Worked on preps for school exams, and taked about ideas for combat system with Jonas
+- Keith: Worked in technical and functional design, Started working on health system 
+- Lin: Made color board and moodboard concepts 
+- Nica: Finished Style guide and made a template for the art sheets
+- Raphael: Worked on Style guide, And worked on texture mockup 
+- Joshua: Worked on style guide, drew background of bar envirement 
 </details>
 <details>
   <summary>20/03/2026</summary>
