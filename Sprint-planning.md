@@ -17,6 +17,9 @@ We wanted to focus on the following:
 - Basic Health system
   - Basic UI so we can test the system
   - Needs to work for the player and the enemy 
+  - When a method is called the health takes damage
+  - If the enemy or player has no heakth left it triggers an event
+
 
 
 We devided the task among our team:
