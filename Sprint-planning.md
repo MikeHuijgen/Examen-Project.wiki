@@ -35,6 +35,6 @@ We devided the task among our team:
 - Gerben:
 - Keith:
 - Jonas:
-- Nica:
+- Nica:The grid, assets, tiles, UI and Stones. 
 - Joshua:
 - Raphael:
