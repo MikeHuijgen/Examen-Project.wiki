@@ -1,5 +1,23 @@
-## Sprint 1 
-For the first sprint we want to work on the basics of the game. We then can test the game and see if it's fun before we polish it.
+## Sprint 1 planning
+Because this is the beginning of the game we first discuss what we wanted to make and wrote some idea's down on paper. When we had our game idea we had a meeting about our thoughts of all the mechanics and art we need to make and on what we want to focus first. We wrote this down on paper and used it to make our first planning.
+
+We wanted to focus on the following:
+- Creating the basics of the grid system
+  - You can swap tiles by clicking or swiping
+  - Can have 3D objects and UI on the grid
+  - We have a background for the tiles in the style of the game
+  - There are debug elements so we can see information about the grid and we use debug objects for the 3D part
+- Basics of the match 3 system
+  - We have blocks that replace the debug objects to represent the attacks for in the game
+  - You can match three or more of the same color by swiping or clicking on a tile to create a match
+  - When the match is make the blocks diseappear
+  - When there is a gap in the grid it will let the grid collapse and spawns in new blocks to fill the gaps on top
+  - If there is a match created because of the collapse or fill the grid it will trigger a chain match and the cycle repeats itself till there is no current matches in the board
+  - While the whole cycle is busy the plyer can't make a move on the grid 
+- Basic Health system
+  - Basic UI so we can test the system
+  - Needs to work for the player and the enemy 
+
 
 We devided the task among our team:
 - Mike: The basic grid system and the match 3 system [US#003](https://trello.com/c/Nwoxig1Q/4-us-003-as-a-player-i-want-to-have-a-basic-grid-system-where-you-can-drag-and-drop-tiles-so-you-can-swap-tiles-with-each-other), [US#010](https://trello.com/c/Dx7976li/13-us-010-as-player-i-want-to-be-able-to-match-3-till-5-of-the-same-colors-so-i-can) and [US# 004](https://trello.com/c/lr4DCMcn/7-us-004-as-a-player-i-always-want-to-have-a-possible-match-3-solution-because-of-a-fail-safe-system-so-i-always-can-continue-play)
