@@ -216,7 +216,7 @@
 - Keith: Started working on the pause screen, still in progress
 - Lin: Made art sheets and did some documentation
 - Nica: Made documentation and made the made the 3d models for the match 3 blocks and the UI tiles.
-- Raphael: ------
+- Raphael: Made the table, chair and stool models.
 - Joshua: Created the wallpaper. Updated the blockout and implemented in Unity.
 </details>
 
