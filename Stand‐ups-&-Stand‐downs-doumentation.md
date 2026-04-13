@@ -327,12 +327,12 @@
 - Joshua: Finishing the lighting. Implementing the models that joshua made. Also going to work on some documentation.
 
 #### Stand-down Documentation:
-- Mike: 
-- Jonas:
-- Gerben:
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Mike: DId my dutch exames and fixed the select tile bug. Changed some logic and made it work. This is now in a pull request.
+- Jonas: Made some preporation for the dutch exames. Made it so you can now only swipe for the dogde on the top side of the screen. 
+- Gerben: Made the input work to debug with the attacks before we merge it with the grid.
+- Keith: Sick
+- Lin: Finsihed the rigs for both characters
+- Nica: Made a mock up for the victory screen. Made the last two blocks design. 
+- Raphael: Made the bar and textured the bottles and also implemented them. 
+- Joshua: Made some UI elements. Updated Trello and the lighting. Also is dressing the scene with the props Raphael made. 
 </details>
