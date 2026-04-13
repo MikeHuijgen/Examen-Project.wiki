@@ -310,3 +310,29 @@
 - Joshua: Made the compisation work with the scene on the phone. Made some post processing.
 - Everyone: We had the sprint review and collected all the feedback. After we did the sprint review we discuss all the feedback and made a new planning for spint 2. We talked with our Client and talked with him about the porject.
 </details>
+
+## Sprint 2
+### Week 1
+<details>
+  <summary>13/04/2026</summary>
+
+#### Stand-up Documentation:
+- Mike: Working on my dutch presentation that I have today. After that I want to fix the weird bug with the simulator.
+- Jonas: Working on Dutch exames preperations. Starting with combining the two scenes. 
+- Gerben: Finishing the attack system. Refactoring the script.
+- Keith: Sick.
+- Lin: Rigging the character.
+- Nica: Later beacuse of the dentis.
+- Raphael: Texturing the models.
+- Joshua: Finishing the lighting. Implementing the models that joshua made. Also going to work on some documentation.
+
+#### Stand-down Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+</details>
