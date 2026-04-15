@@ -351,12 +351,12 @@
 - Joshua: Creating Set dressing with props from Raphael.
 
 #### Stand-down Documentation:
-- Mike: 
-- Jonas:
-- Gerben:
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Mike: Sick.
+- Jonas: Created main scene and got core gameplay somewhat working.
+- Gerben: Made attack system work (in beta).
+- Keith: Made Game Over screen UI and updated Wiki documentation.
+- Lin: Made rough animation for uppercut, jab, and idle.
+- Nica: Made victory screen UI, and created new grid tiles.
+- Raphael: Finished all the textures and implemented every model/prefab to unity.
+- Joshua: Created the whole set dressing, and made entire environment prefab.
 </details>
