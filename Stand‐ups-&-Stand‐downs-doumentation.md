@@ -336,3 +336,27 @@
 - Raphael: Made the bar and textured the bottles and also implemented them. 
 - Joshua: Made some UI elements. Updated Trello and the lighting. Also is dressing the scene with the props Raphael made. 
 </details>
+
+<details>
+  <summary>15/04/2026</summary>
+
+#### Stand-up Documentation:
+- Mike: Sick.
+- Jonas: Merging dodge and attack system with Gerben.
+- Gerben: Working on Merging attack and dodge system.
+- Keith: Working on game over screen. And documentation work.
+- Lin: Starting with idle animation.
+- Nica: Creating final 2 tiles, and working on game over screen (possibly working on grid art).
+- Raphael: Finishing up textures.
+- Joshua: Creating Set dressing with props from Raphael.
+
+#### Stand-down Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+</details>
