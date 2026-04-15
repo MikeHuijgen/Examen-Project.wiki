@@ -47,9 +47,7 @@ Manages an entity's health using a max and current health value:
 - When the current health = 0, the health will no longer decrease, and the `OnDeath` event will start.
 
 ### Health Bar
-***
 Visually shows the health using two UI (User Interface) sliders:
-
 - The player can see the main slider decreas acording to the amount of damage taken.
 - Changes color according to the percentage of health left.
 - The main slider shows the current health, and the delay slider shows the delayed effect.
