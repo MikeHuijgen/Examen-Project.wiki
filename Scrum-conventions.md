@@ -29,3 +29,15 @@ We use lists on Trello to order all the tasks. We hav five lists called the foll
 - On pull reqeust (Here are all the userstories that are on a pull request on Github)
 - Done (All the userstories that are done)
 
+### Creating userstories
+When you want to create an userstory you have to add a number before the userstory itself. As example `US#001 | text`. 
+
+### Creating tasks for the userstory
+When you created a task for your userstory you need to name it with the same number of the userstory, but the only difference is that after the number you need to add task. As Example `US#001 task |` 
+
+### Linking userstories with tasks
+You need to link the userstory and the tasks with each other. To do this hover over the userstory and press `Control + C` and now hover over the task and press `Control + V`. You need to do this to but thgen from the task to the userstory.
+
+### Done userstory
+When you are done with the userstory you first put it in the `On pull request` list to let others know that we can look at that in Github. If you are done and the userstory is merged with develop you can set the userstory in the `Done` list with all the tasks underneath the userstory.
+
