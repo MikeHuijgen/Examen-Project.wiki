@@ -375,12 +375,12 @@
 - Joshua: Updating Trello. Starting to work on some research for visual effects. Implementing a model of wanted poster.
 
 #### Stand-down Documentation:
-- Mike: 
-- Jonas:
-- Gerben:
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Mike: Updated some documentation in the Wiki and helped Gerben with the attack system.
+- Jonas: Made the combo system and worked on dutch exames. Also updated the trello.
+- Gerben: Implemented the attack with the grid together with Mike. Wrote some idea's for the combo stone.
+- Keith: Worked on the game over screen and the system. Also started with some game manager to manage the game state.
+- Lin: Made documentation and animations for the player and enemy.
+- Nica: Finished the game over screen. Tumble weed texture for Raphael. Made the logo for the main screen.
+- Raphael: Made the partical for the broken blocks
+- Joshua: Added some props for the main scene. Updated Trello with a new userstory. Working on particals
 </details>
