@@ -360,3 +360,27 @@
 - Raphael: Finished all the textures and implemented every model/prefab to unity.
 - Joshua: Created the whole set dressing, and made entire environment prefab.
 </details>
+
+<details>
+  <summary>16/04/2026</summary>
+
+#### Stand-up Documentation:
+- Mike: Helping Gerben with the attack and grid implementation. Also going to put the new models into the grid system.
+- Jonas: Working on the dutch exames. Updating Trello. Beginning with the combo system.
+- Gerben: Pair programming with Mike to make the attack work with the grid.
+- Keith: Working on the end screen and will testing it. Also going to work on some documentation.
+- Lin: Going to do the dutch exames. Working on the rough animations for the player and character.
+- Nica: Implementing the new stones in Unity and going to work on the grid visuals.
+- Raphael: Starting on the partical effects for the breaking blocks effects. Updating Trello
+- Joshua: Updating Trello. Starting to work on some research for visual effects. Implementing a model of wanted poster.
+
+#### Stand-down Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+</details>
