@@ -1,26 +1,38 @@
 ## Sprint 1 - 16-04-2026 review
 
-### comments during the presentation Ramses:
-
+### Comments during the presentation Ramses:
 - He loves the style
-- Make that there is a more visual feature like a bounce when you make a Match in the game
-- He loves the art of the grid and tiles
 - "Works like a charm."
+- The brightness pops out of the tiles and the stones
+- The characters look amazing
+- The technical aspects are also good
+- He loves the art of the grid and tiles
+
+### Feedback after (Ramses)
+- Make that there is a more visual feature like a bounce when you make a Match in the game
 - An Idea to show the enemy is attacking by using the grid.
 - Minimal of 4 stones in the game and the maximum of 6
 - If there are less colours of the stones, the more chaos it creates.
-
-### Feedback after (Ramses)
-
-- The brightness pops out of the tiles and the stones
-- the characters look amazing
-- the technical aspects are also good
-- there should be more tiles to make the gameplay more thorough
-- make sure that the two screens work well together and not against each other. Play test a lot and don't be afraid to drop things
+- Make sure that the two screens work well together and not against each other. Play test a lot and don't be afraid to drop things
 
 ### Feedback of the teachers and others
-
-- Change the logo of the saloon so it fits the theme more
-- however they liked the start screen we showed.
-- make sure that during Sprint 2 we have blockout/rough animations so we can see if it works or not into Unity
+- Change the logo of the saloon so it fits the theme more however they liked the start screen we showed.
+- Make sure that during Sprint 2 we have blockout/rough animations so we can see if it works or not into Unity
 - Make the contrast of the red stone a bit higher so it pops out more.
+
+### Conclusion
+We discused the feedback with the team and make a new planning with the given feeback.
+
+We want to work on the following feedback:
+- Visual feedback of the stones
+  - We going to look if we can add a bounce or any other visual feedback to make it look more responsive
+- Adding more attack stones
+  - We had three attack stones with the feedback we saw it was not enough so we will make at least two more stones. We have to brainstorm what the stones will do.
+- Show an indicator when the enemy will attacking soon
+  - Now it is kinda hard to see when the enemy is attacking or not. With the indicator it will gives the player much more time to respond.
+- Merging and testing the two gameplay elements in the game
+  - We want to merge and test the game with the grid and the bar fight elements. We only need to make sure the attack works and then test if its fun or that we need to change how the game works
+- We want block out and rough animations
+  - To test teh attack we need animations. Lin is busy however we got the tip to make some rough animations to test with.
+- Changing the contrast of the stones
+  - Some stones like the yellow one are hard to see so Nica is going to change the contrast to make them more visable.
