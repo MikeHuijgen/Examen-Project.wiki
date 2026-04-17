@@ -384,3 +384,27 @@
 - Raphael: Made the partical for the broken blocks
 - Joshua: Added some props for the main scene. Updated Trello with a new userstory. Working on particals
 </details>
+
+<details>
+  <summary>17/04/2026</summary>
+
+#### Stand-up Documentation:
+- Mike: Goimng to discuss with the dev team my idea on the action system for the match 3 blocks to make it more flexible. If its good then I will start developing it. 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+
+#### Stand-down Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+</details>
