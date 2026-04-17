@@ -392,13 +392,13 @@
 
 #### Stand-up Documentation:
 - Mike: Goimng to discuss with the dev team my idea on the action system for the match 3 blocks to make it more flexible. If its good then I will start developing it. 
-- Jonas:
-- Gerben:
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Jonas: Going to do his dutch exames so he is going to prepare for that. After that finsihinhg the combo counter
+- Gerben: Making some documentation for the attack system.
+- Keith: Going to work on th event system for the pause menu.
+- Lin: Working on the animations and making some documentation.
+- Nica: Finishing the logo of the start screen. 
+- Raphael: Finishing the block break VFX. Going to work on the indencation of the enemy attack VFX.
+- Joshua: To an event.
 
 #### Stand-down Documentation:
 - Mike: 
