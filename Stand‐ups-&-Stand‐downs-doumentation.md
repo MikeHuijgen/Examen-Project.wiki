@@ -311,6 +311,8 @@
 - Everyone: We had the sprint review and collected all the feedback. After we did the sprint review we discuss all the feedback and made a new planning for spint 2. We talked with our Client and talked with him about the porject.
 </details>
 
+***
+
 ## Sprint 2
 ### Week 1
 <details>
