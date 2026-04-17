@@ -401,12 +401,12 @@
 - Joshua: To an event.
 
 #### Stand-down Documentation:
-- Mike: 
-- Jonas:
-- Gerben:
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Mike: Made a design for how I want to create the action system. Also started working on the action system.
+- Jonas: Worked on the combo system and focused on his dutch exames.
+- Gerben: Merged the attack system with develop. Started working on the attack pool.
+- Keith: Worked on the game over system and the game states.
+- Lin: Made the down attack animations, the stun animation and fixed some old documentations.
+- Nica: Game logo is done. Almost finished the start screen.
+- Raphael: Finished the parctical effect and set up a pull rewuest. Updated the Trello for everyone as we had some problems with filtering. Also started to work on the VFX for the enemy attack indication.
+- Joshua: To an event
 </details>
