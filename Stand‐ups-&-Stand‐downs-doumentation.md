@@ -410,3 +410,28 @@
 - Raphael: Finished the parctical effect and set up a pull rewuest. Updated the Trello for everyone as we had some problems with filtering. Also started to work on the VFX for the enemy attack indication.
 - Joshua: To an event
 </details>
+
+### Week 2
+<details>
+  <summary>20/04/2026</summary>
+
+#### Stand-up Documentation:
+- Mike: Working on the action system. 
+- Jonas: Prepairing for the usertest and later today testing. Finishing the combo counter.
+- Gerben: Making documentation for the attack system.
+- Keith: Fixing the state machine for the game state manager.
+- Lin: Continue with the animations.
+- Nica: Finishing the start screen. Also documentate feedback.
+- Raphael: Making the attack indencation art. Helping Jonas with the usertest.
+- Joshua: Continue with the VFX. Updating Trello and working on some documenation.
+
+#### Stand-down Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+</details>
