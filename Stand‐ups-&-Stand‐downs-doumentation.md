@@ -426,12 +426,12 @@
 - Joshua: Continue with the VFX. Updating Trello and working on some documenation.
 
 #### Stand-down Documentation:
-- Mike: 
-- Jonas:
+- Mike: Made the match 3 system work with the actions. Now only had to link some sub actions and make the match action and fall action.
+- Jonas: Did some usertest with Raphael. Finished and merged the combo counter with develop. 
 - Gerben:
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Keith: Finished the UI. Updated the documentation.
+- Lin: Did animations and made some documentations. Implemented the player character in the Unity.
+- Nica: Finished the start screen and pause screen. Worked on the dutch exame presenation. 
+- Raphael: Talked with teh team about the warning for the enemy attack. Helped Jonas with teh usertest.
+- Joshua: Tested with vfx. 
 </details>
