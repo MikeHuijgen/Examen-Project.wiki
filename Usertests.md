@@ -19,11 +19,12 @@
 
 #### Gameplay video:
 
-***
 
 #### User video:
 
-##sprint 2
+***
+
+## Sprint 2
 ### Usertest Merijn| 20/04/2026
 #### Feedback
 
