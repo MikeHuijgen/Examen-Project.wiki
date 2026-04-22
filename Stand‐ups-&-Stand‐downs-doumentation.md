@@ -435,3 +435,27 @@
 - Raphael: Talked with teh team about the warning for the enemy attack. Helped Jonas with teh usertest.
 - Joshua: Tested with vfx. 
 </details>
+
+<details>
+  <summary>22/04/2026</summary>
+
+#### Stand-up Documentation:
+- Mike: Sick.
+- Jonas: Added animations, discussing concept for dodge indicator and working on power-point.
+- Gerben: Attack System documentation.
+- Keith: Changing Health-bar to not be intractable, working on school exams.
+- Lin: Working on opponent animations.
+- Nica: Fixing purple stone, creating info screen.
+- Raphael: Documenting user-test. Working on presentation with Jonas, and discussing dodge indicator.
+- Joshua: Sick.
+
+#### Stand-down Documentation:
+- Mike: Sick
+- Jonas: 
+- Gerben: 
+- Keith: 
+- Lin: 
+- Nica: 
+- Raphael: 
+- Joshua: Sick
+</details>
