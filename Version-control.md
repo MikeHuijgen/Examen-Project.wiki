@@ -19,5 +19,5 @@ For small changes we use `hotfix/` branches. These branches are allowed to be me
 ### pull requests
 Because the develop is holy you need to make a pull request. When we create a pull request we'll select the right branch and ask reviewers to review your code, art or anything you changed. If one person reviewed it they can give permission to merge the branch with develop. 
 
-NOTE: we will merge develop to our own feature branches as much as possible. This way our branches will be staying up to date and will be causing less merging issues.
+NOTE: We will merge develop to our own feature branches as much as possible. This way our branches will be staying up to date and will be causing less merging issues.
 
