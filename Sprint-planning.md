@@ -1,5 +1,5 @@
 ## Sprint 1 planning
-Because this is the beginning of the game we first discuss what we wanted to make and wrote some idea's down on paper. When we had our game idea we had a meeting about our thoughts of all the mechanics and art we need to make and on what we want to focus first. We wrote this down on paper and used it to make our first planning.
+Because this is the beginning of the game we first discussed what we wanted to make and wrote some idea's down on paper. When we had our game idea we had a meeting about our thoughts of all the mechanics and art we need to make and on what we want to focus first. We wrote this down on paper and used it to make our first planning.
 
 We wanted to focus on the following:
 - Creating the basics of the grid system
@@ -10,7 +10,7 @@ We wanted to focus on the following:
 - Basics of the match 3 system
   - We have blocks that replace the debug objects to represent the attacks for in the game
   - You can match three or more of the same color by swiping or clicking on a tile to create a match
-  - When the match is make the blocks diseappear
+  - When the match is make the blocks disappear
   - When there is a gap in the grid it will let the grid collapse and spawns in new blocks to fill the gaps on top
   - If there is a match created because of the collapse or fill the grid it will trigger a chain match and the cycle repeats itself till there is no current matches in the board
   - While the whole cycle is busy the plyer can't make a move on the grid 
