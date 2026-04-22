@@ -12,7 +12,7 @@
 - Make that there is a more visual feature like a bounce when you make a Match in the game
 - An Idea to show the enemy is attacking by using the grid.
 - Minimal of 4 stones in the game and the maximum of 6
-- If there are less colours of the stones, the more chaos it creates.
+- If there are less colors of the stones, the more chaos it creates.
 - Make sure that the two screens work well together and not against each other. Play test a lot and don't be afraid to drop things
 
 ### Feedback of the teachers and others
@@ -21,18 +21,18 @@
 - Make the contrast of the red stone a bit higher so it pops out more.
 
 ### Conclusion
-We discused the feedback with the team and make a new planning with the given feeback.
+We discussed the feedback with the team and made a new planning with the given feedback.
 
 We want to work on the following feedback:
 - Visual feedback of the stones
   - We going to look if we can add a bounce or any other visual feedback to make it look more responsive
 - Adding more attack stones
   - We had three attack stones with the feedback we saw it was not enough so we will make at least two more stones. We have to brainstorm what the stones will do.
-- Show an indicator when the enemy will attacking soon
+- Show an indicator when the enemy will be attacking soon
   - Now it is kinda hard to see when the enemy is attacking or not. With the indicator it will gives the player much more time to respond.
 - Merging and testing the two gameplay elements in the game
-  - We want to merge and test the game with the grid and the bar fight elements. We only need to make sure the attack works and then test if its fun or that we need to change how the game works
+  - We want to merge and test the game with the grid and the bar fight elements. We only need to make sure the attack works. We'll do this by testing and tweaking. This way we know how to change the game to have a fun combat + connect 3 system.
 - We want block out and rough animations
-  - To test teh attack we need animations. Lin is busy however we got the tip to make some rough animations to test with.
+  - To test the attack we need animations. Lin is busy however we got the advice to make some rough animations to test with.
 - Changing the contrast of the stones
-  - Some stones like the yellow one are hard to see so Nica is going to change the contrast to make them more visable.
+  - Some stones like the yellow one are hard to see so Nica is going to change the contrast to make them more visible.
