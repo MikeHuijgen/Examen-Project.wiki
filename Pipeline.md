@@ -26,10 +26,10 @@
 - polishing
 
 ## Pull request agreements
-Everyone is allowed to look at a pull request and approve it. Of course if the pull request is about code one of the developers needs to look at the code and vise versa with art. 
+Everyone is allowed to look at a pull request and is allowed to approve them. All team members will look through file changes before approving/ not approving pull requests. 
 
 ### Code review for developers
-When a developer looks at a pull request they also need to look if the code is writen with the right code conventions. When something is wrong we can use commands or request changes to let the other developer know what you think about rhere code. 
+When a developer looks at a pull request they'll look for code conventions as well. When something is wrong we can use commands or request changes to let the other developer know what you think about their code. 
 
 ## Develop
 
