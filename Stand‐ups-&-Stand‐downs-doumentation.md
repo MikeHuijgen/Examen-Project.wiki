@@ -451,11 +451,11 @@
 
 #### Stand-down Documentation:
 - Mike: Sick
-- Jonas: 
-- Gerben: 
-- Keith: 
-- Lin: 
-- Nica: 
-- Raphael: 
-- Joshua: Sick
+- Jonas: Added animations to player character, talked about concept for the attack indicators, and Worked on presentation.
+- Gerben: Rewrote a lot of documentation on the github to fix grammar and spelling mistakes.
+- Keith: Made health bar no longer interactable, and worked on school exams.
+- Lin: Finished the rough opponent animation, and worked on some documentation.
+- Nica: Fixed purple stone and implemented it into unity, worked on tutorial art, and made attack direction indicator art.
+- Raphael: Documented user test, helped Jonas with presentation, and looked into sound effects.
+- Joshua: Sick.
 </details>
