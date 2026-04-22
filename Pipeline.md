@@ -34,19 +34,19 @@ When a developer looks at a pull request they'll look for code conventions as we
 ## Develop
 
 ### Trello
-We start by planning the feature inside the Trello board. We write an userstory and sign the people that will work on it.
+We start by planning features inside our Trello board. We will all write user-stories and assign the people that will work on them.
 
 ### Functional design
-When we start with an mechanics we first write the following in the [functional design](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Functional-design), what and why we make this mechanic, what happens in the mechanic, what is the player feedback while using the mechanic and what happens after this mechanic. 
+When we start on a new mechanic we first write the following in the [functional design](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Functional-design): what and why we make this mechanic, what happens in the mechanic, what is the player feedback while using the mechanic and what happens after this mechanic. 
 
 ### Techincal design
-When we have a basic design of what the mechanic needs to be. Now we will design how the mechanic will work. We write this design inside the [technical design](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Technical-design). 
+When we have a basic design of what a mechanic needs to be we'll design how the mechanic will work. We write this design inside the [technical design](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Technical-design). 
 
 ### Making the mechanic
-If we have the functional design and the technical design we can start making the mechanic. Of course we can still change things inside the designs while we make the mechanic. It's just a good baseline to go from. If the mechanic change we rewrite the part of the design in the functional design, technical design or both.
+when the functional design and the technical design are well worked out we can start working on our mechanics. Of course we can still change things inside the designs while we make the mechanic (It's just a good baseline). If the mechanic change we rewrite the part of the design in the functional design, technical design or both.
 
 ### Code conventions
-To make the code readable and cleaner we use [code conventions](https://github.com/MikeHuijgen/Examen-Project/wiki/Code-conventions). All the developers need to use those rules we made together.  
+To make the code readable and cleaner we use [code conventions](https://github.com/MikeHuijgen/Examen-Project/wiki/Code-conventions). All the developers need to use the rules we made together.  
 
 ## Art
 
