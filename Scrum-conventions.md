@@ -39,5 +39,5 @@ When you created a task for your userstory you need to name it with the same num
 We link the userstory and the tasks with each other. We do this by hovering over the userstory and pressing `Control + C`, and pasting it when hovering over to connected task (`Control + V`). We all do this to connect our tasks to our userstories.
 
 ### Done userstory
-When we are done with a userstory we'll first put it in the `On pull request` list to let others know that we can look at that in Github. If you are done and the userstory is merged with develop you can set the userstory in the `Done` list with all the tasks underneath the userstory.
+When we are done with a userstory we'll first put it in the `On pull request` list to let others know that we can look at that in Github. When we are done and the userstory is merged with develop we will set the userstory in the `Done` list with all the connected tasks underneath.
 
