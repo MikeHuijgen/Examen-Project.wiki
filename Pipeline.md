@@ -42,7 +42,7 @@ When we start on a new mechanic we first write the following in the [functional 
 ### Techincal design
 When we have a basic design of what a mechanic needs to be we'll design how the mechanic will work. We write this design inside the [technical design](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Technical-design). 
 
-### Making the mechanic
+### Making mechanics
 when the functional design and the technical design are well worked out we can start working on our mechanics. Of course we can still change things inside the designs while we make the mechanic (It's just a good baseline). If the mechanic change we rewrite the part of the design in the functional design, technical design or both.
 
 ### Code conventions
