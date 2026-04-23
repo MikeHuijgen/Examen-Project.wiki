@@ -25,32 +25,11 @@
 ***
 
 ## Sprint 2
-### Usertest Merijn| 20/04/2026
+### Usertest
 #### Feedback
+Is it clear what the dodge indicator needs to show?
 
 #### Gameplay video:
 
 
 #### User video:
-
-***
-
-### Usertest Gui| 20/04/2026
-#### Feedback
-
-#### Gameplay video:
-
-
-#### User video:
-
-***
-
-### Usertest Fenix| 20/04/2026
-#### Feedback
-
-#### Gameplay video:
-
-
-#### User video:
-
-***
