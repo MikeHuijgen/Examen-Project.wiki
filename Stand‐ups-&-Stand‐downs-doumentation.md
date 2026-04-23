@@ -474,12 +474,12 @@
 - Joshua: Working on the flame VFX for the dubble damage. Documention and making the bar more messy.
 
 #### Stand-down Documentation:
-- Mike: 
-- Jonas:
-- Gerben:
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Mike: Put the action system to the side for the next sprint as we dont have time for it now. Fixed a lot of the UI including the start screen and the game over screen. 
+- Jonas: Walibi
+- Gerben: Walibi
+- Keith: Walibi
+- Lin: Made documentation and made the bartender with the rig.
+- Nica: Made all the tutorial png. Updated the style guide. Made some documentations for herself and checked the presentation for gramer. 
+- Raphael: Made the presentation for tomorrow. Made the warning shader.
+- Joshua: Made the fire FVX for the fist. Made the bar more messy. Made some documenation. Made a script for the presenation.
 </details>
