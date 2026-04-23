@@ -459,3 +459,27 @@
 - Raphael: Documented user test, helped Jonas with presentation, and looked into sound effects.
 - Joshua: Sick.
 </details>
+
+<details>
+  <summary>23/04/2026</summary>
+
+#### Stand-up Documentation:
+- Mike: Going to finish the basics of the action system. Take a step back as I make it to deep at this moment. Also starting with the updated documentation.
+- Jonas: Walibi
+- Gerben: Walibi
+- Keith: Walibi
+- Lin: Working on documentation. Finished the enemy and player animations and implemented them in Unity
+- Nica: Creating the tutorial pgn. Making the star partical for the enemy attack. Updating the sytle guide and working on documentation.
+- Raphael: Making the gradient for the attack indicator. Working on the presentation for tomorrow. Updating Trello. Looking for some sound effects. 
+- Joshua: Working on the flame VFX for the dubble damage. Documention and making the bar more messy.
+
+#### Stand-down Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+</details>
