@@ -1,4 +1,4 @@
-## Sprint 1 - 16-04-2026 review
+## Sprint 1 - 16-03-2026 review
 
 ### Comments during the presentation Ramses:
 - He loves the style
@@ -36,3 +36,13 @@ We want to work on the following feedback:
   - To test the attack we need animations. Lin is busy however we got the advice to make some rough animations to test with.
 - Changing the contrast of the stones
   - Some stones like the yellow one are hard to see so Nica is going to change the contrast to make them more visible.
+
+***
+
+## Sprint 2 - 24-04-2026 review
+
+### Comments during the presentation Ramses:
+- Bounce feels over te top and to strong
+- The tutorial should not be one image. Extra tip from him use slice 9 
+- Dodge still feel to lose from the grid. Maybe try to combine it in the grid.
+- 
