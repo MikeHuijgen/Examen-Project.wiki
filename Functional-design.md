@@ -87,9 +87,9 @@ The opponent will attack based on a cool-down system. After this cool-down it wi
 We will use a 2d grid where we show all the tiles. This will make the basics grid of the 3 match gameplay. In every tile will be a block with a specific color and effect when you match 3 to 5 of them.
 
 Grid properties:
-- The grid is 8x8.
+- The grid is 7x8.
 - The tile is 2 unit wide
-- The player can move a tile up, down, left, right and diagonal by 1 tile
+- The player can move a tile up, down, left and right by 1 tile. They are not allowed to go diagonal.
  
 ### Drag and drop
 
