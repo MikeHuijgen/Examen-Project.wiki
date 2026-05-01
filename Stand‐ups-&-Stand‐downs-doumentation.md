@@ -149,14 +149,14 @@
   <summary>27/03/2026</summary>
 
 #### Stand-up Documentation:
-- Mike: 
-- Jonas:
-- Gerben:
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Mike: Want to do some user test after I fixed the swipe feeling as now it's to precise
+- Jonas: Try to fix some bugs with the dodge.
+- Gerben: Sick
+- Keith: Started to work on the functional design of the health system.
+- Lin: Researched what colors will feel the best for the enemy and player character.
+- Nica: Going to work on the marketing research document. Starting to plan all the props
+- Raphael: Starting with the last thumbnails for the environment. Also going to help Mike with usertest.
+- Joshua: Going to work on a checklist for the artist to know what they need to make. 
 
 #### Stand-down Documentation:
 - Mike: Worked on the swiping feeling. Usertest together with Raphael and noted feedback.
@@ -164,7 +164,7 @@
 - Gerben: Sick
 - Keith: Talked with the team about the sprint planning. Worked on the health system functional design
 - Lin: Researched with other students what kind of enemy and player color they like. Wrote documentation for the art.
-- Nica: Worked on the marketing docu and doucmentation. Planned the tasks for the artist and devided the tasks for the props. Wroet some feedback from other students.
+- Nica: Worked on the marketing docu and doucmentation. Planned the tasks for the artist and devided the tasks for the props. Wote some feedback from other students.
 - Raphael: Created the last thumbnails for the environment. Usertest together with Mike with other students for the swiping mechanic how it feels and what feedback they had.
 - Joshua: Wrote documentation for the art examen. Made a little checklist for the artists. 
 </details>
@@ -482,4 +482,14 @@
 - Nica: Made all the tutorial png. Updated the style guide. Made some documentations for herself and checked the presentation for gramer. 
 - Raphael: Made the presentation for tomorrow. Made the warning shader.
 - Joshua: Made the fire FVX for the fist. Made the bar more messy. Made some documenation. Made a script for the presenation.
+</details>
+
+<details>
+  <summary>24/04/2026</summary>
+
+#### Stand-up Documentation:
+- Everyone: Fixing last small bugs and making builds for the sprint review. Joshua and Jonas are going to look at the presentation. 
+
+#### Stand-down Documentation:
+- Everyone: We had the sprint review, sprint retrospective and the sprint planning.  
 </details>
