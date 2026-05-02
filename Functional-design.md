@@ -222,3 +222,78 @@ Types:
 - The blocks fall down if there is an empty spot below them
 - On the top there will spawn new blocks to fill the empty tiles on the top
 - It will scan the grid with the `fail safe system` if there is at least `1 possible` match otherwise it will shuffle the board
+
+# UI
+
+### Screen Structure Overview
+
+### The game screen is divided into two main sections:
+
+- Top Section: Combat Display
+- Bottom Section: Match-3 Grid
+
+These sections are always visible and update in real time.
+
+## Combat Section (Top Screen)
+
+### Purpose:
+Displays the active fight between the player and the enemy.
+
+### Elements:
+- Player character (left side)
+- Enemy character (right side)
+- Health bars for both characters 
+
+### Behaviour:
+- Characters animate when attacking or taking damage
+- Visual effects and sound indicate successful hits
+- Health bars decrease when damage is taken
+
+## Match-3 Grid (Bottom Screen)
+
+### Purpose:
+Primary interaction area where the player performs actions.
+
+### Elements:
+- Grid of stones/tiles
+- Each stone represents a colour and attack type
+
+### Behaviour:
+- Player can swipe to match stones
+- Matches trigger attacks in the combat section
+- Grid updates dynamically (new stones fall in after matches)
+
+## Warning Indicator (Enemy Attack UI)
+
+### Purpose:
+Alerts the player of incoming enemy attacks.
+
+### Elements:
+- Visual warning sign
+- Red gradient overlay on the grid
+
+### Behaviour:
+- Appears shortly before an enemy attack
+- Gradient direction indicates where the attack is coming from
+- Accompanied by a sound cue
+
+## Dodge Input Feedback
+
+### Purpose:
+Supports player reaction to enemy attacks.
+
+### Behaviour:
+- Player swipes away from the gradient direction
+- Successful dodge results in no damage
+- Failed dodge triggers penalty (grid shuffle)
+
+## Level Outcome UI
+
+### Purpose:
+Communicates win or loss state.
+
+### Behaviour:
+- Win: Triggered when enemy health reaches zero
+- Lose: Triggered when player health reaches zero
+- Screen transitions to next level or restart
+
