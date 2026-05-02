@@ -46,23 +46,23 @@ Lose: Player health reaches zero or too many failed dodges
 # Game Systems #
 
 
-###Combat System
+### Combat System
 
 The player has five attacks, jab, uppercut, kick, down smash and a multiplier. 
 
-#Purpose:
+# Purpose:
 Handles the fight between the player and the enemy.
 
-##Input/Trigger:
+## Input/Trigger:
 - Player matches stones in the grid
 - Enemy attack events
 
-#Behaviour:
+# Behaviour:
 - Player attacks are triggered by successful matches
 - Enemy attacks occur at timed intervals
 - Visuals and sound effects communicate hits and impact
 
-#Outcome:
+# Outcome:
 - Enemy loses health when hit
 - Player loses health when hit
 - Combat continues until one health bar reaches zero
