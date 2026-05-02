@@ -44,11 +44,28 @@ Lose: Player health reaches zero or too many failed dodges
 
 
 # Game Systems #
-### Attacking (wip)
-The player has 3 different attacks they can perform; Uppercut, Kick and Jab. These are all blocks on the bottom segment you have to merge, once you have merged 3-5 blocks together the player will perform the corresponding attack to the block youve merged.
 
-### Special Attack
-(We want some sort of special attack but need to internally discuss more on how were going to do it)
+
+###Combat System
+
+The player has five attacks, jab, uppercut, kick, down smash and a multiplier. 
+
+#Purpose:
+Handles the fight between the player and the enemy.
+
+##Input/Trigger:
+- Player matches stones in the grid
+- Enemy attack events
+
+#Behaviour:
+- Player attacks are triggered by successful matches
+- Enemy attacks occur at timed intervals
+- Visuals and sound effects communicate hits and impact
+
+#Outcome:
+- Enemy loses health when hit
+- Player loses health when hit
+- Combat continues until one health bar reaches zero
 
 ## Dodge
 The player has the ability to dodge incoming attacks from the opponent.
