@@ -67,11 +67,74 @@ Handles the fight between the player and the enemy.
 - Player loses health when hit
 - Combat continues until one health bar reaches zero
 
-## Dodge
-The player has the ability to dodge incoming attacks from the opponent.
-- The player can perform a dodge when they swipe on the top part of the screen.
-- you have a max of 3 dodges and start the game off with 1.
-- Everytime you succesfully attack the enemy you gain 1 dodge back.
+## Match-3 System
+
+### Purpose:
+Primary player interaction system used to generate attacks.
+
+### Input / Trigger:
+Player swaps/matches stones on the grid
+
+### Behaviour:
+- Stones are matched by colour and attack type
+- Each match triggers a specific attack
+- Larger or faster matches may result in stronger damage (optional scaling)
+
+### Outcome:
+- Damage is dealt to the enemy
+- Grid updates after matches (new stones fall in)
+
+## Enemy Attack System
+
+### Purpose:
+Creates pressure and interrupts the player’s flow.
+
+### Input / Trigger:
+Timed intervals or enemy behaviour patterns
+
+### Behaviour:
+- Warning indicator appears before attack
+- Red gradient shows direction of incoming attack
+- Audio cue signals danger
+
+### Outcome:
+- Forces player to react (dodge)
+- If ignored → triggers penalty
+
+
+## Dodge Mechanic
+
+### Purpose:
+Gives the player a defensive action during enemy attacks.
+
+### Input / Trigger:
+Player swipes on the screen
+
+### Behaviour:
+- Player must swipe away from the direction of the red gradient
+- Timing window determines success
+
+### Outcome:
+- Success: No damage taken
+- Failure: Player is hit and penalized
+
+
+## Health System
+
+### Purpose:
+Tracks survival state of player and enemy.
+
+### Input / Trigger:
+Damage from attacks
+
+### Behaviour:
+- Both player and enemy have health bars (top of screen)
+- Health decreases when damage is taken
+
+### Outcome:
+- Enemy health = 0 → Player wins
+- Player health = 0 → Player loses
+
 
 ## Health system
 
