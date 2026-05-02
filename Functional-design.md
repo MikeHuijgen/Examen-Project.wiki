@@ -297,3 +297,41 @@ Communicates win or loss state.
 - Lose: Triggered when player health reaches zero
 - Screen transitions to next level or restart
 
+# Feedback Systems
+
+### Purpose:
+Communicates game events and player actions through visual and audio cues.
+
+### Visual Feedback:
+- Character animations for attacks and damage
+- Health bars decreasing when damage is taken
+- Red gradient and warning indicator for incoming enemy attacks
+- Grid shuffle animation when the player is hit
+- Screen effects (e.g. shake, flashes) to emphasize impact
+
+### Audio Feedback:
+- Attack sound effects for both player and enemy
+- Warning sound cue before enemy attacks
+- Hit and damage sounds
+- Reward or victory sounds upon level completion
+
+### Behaviour:
+- Feedback is immediate and clearly tied to player actions or game events
+- Visual and audio cues work together to reinforce clarity and responsiveness
+
+# Game States
+
+### Purpose:
+Defines the different states the game can be in during play.
+
+### States:
+- Main Menu: Player starts or navigates the game
+- In-Game: Core gameplay (combat + match-3 active)
+- Victory State: Triggered when the enemy’s health reaches zero
+- Defeat State: Triggered when the player’s health reaches zero
+
+### Behaviour:
+- The game transitions smoothly between states
+- Victory leads to the next level
+- Defeat allows the player to restart the level
+
