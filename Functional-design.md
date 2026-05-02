@@ -46,7 +46,7 @@ Lose: Player health reaches zero or too many failed dodges
 # Game Systems #
 
 
-### Combat System
+## Combat System
 
 The player has five attacks, jab, uppercut, kick, down smash and a multiplier. 
 
