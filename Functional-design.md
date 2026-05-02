@@ -4,11 +4,44 @@ Brawl Saloon is a real-time combat and match-3 hybrid game designed for mobile d
 
 ## Core Gameplay Loop: 
 
-The opponent and the player both have 3 attacks. The player has a jab, kick, and upper cut. The opponent has a left punch, Right Punch and Face punch. The opponent will (most likely) not be able to dodge attacks from the player. but the player will have the opportunity to dodge the player by swiping away from the attacks in the top segment. 
+Start Encounter
+- Player enters a level
+- Player and enemy appear in the combat section (top screen)
+- Both characters have full health
 
-The player can attack by using the bottom segment to connect 3 - 5 cells of the same color. there will be 3 different colors/ icons that will represent each player attack.
+Match Stones (Player Action)
+- Player interacts with the match-3 grid (bottom screen)
+- Matches stones based on colour and attack type
+- Successful matches trigger attacks on the enemy
 
-The player and the opponent both have a health bar. When you take out the entire health bar by attacking of the opponent you win the level, and when the player health bar is depleted you lose.
+Deal Damage
+- Matched stones convert into attacks
+- Enemy takes damage based on match quality/quantity
+- Visual and audio feedback confirms hits
+
+Enemy Behaviour / Pressure
+- Enemy prepares attacks at intervals
+- Warning indicator appears (visual + sound)
+- Red gradient shows attack direction on the grid
+
+Player Reaction (Dodge Mechanic)
+- Player must swipe away from the incoming direction
+- Successful dodge avoids damage
+
+Failure State (Hit Penalty)
+If player fails to dodge:
+   - Grid is shuffled
+   - Player loses positioning/progress
+   - Player takes damage (if applicable)
+
+Loop Continuation
+- Player continues matching stones while reacting to enemy attacks
+- Loop repeats: Match → Attack → Enemy Threat → Dodge → Repeat
+
+End Condition
+Win: Enemy health reaches zero
+Lose: Player health reaches zero or too many failed dodges
+
 
 # Mechanics #
 ### Attacking (wip)
