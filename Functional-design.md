@@ -43,7 +43,7 @@ Win: Enemy health reaches zero
 Lose: Player health reaches zero or too many failed dodges
 
 
-# Mechanics #
+# Game Systems #
 ### Attacking (wip)
 The player has 3 different attacks they can perform; Uppercut, Kick and Jab. These are all blocks on the bottom segment you have to merge, once you have merged 3-5 blocks together the player will perform the corresponding attack to the block youve merged.
 
