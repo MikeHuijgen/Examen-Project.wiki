@@ -2,7 +2,7 @@
 
 Brawl Saloon is a real-time combat and match-3 hybrid game designed for mobile devices. The gameplay is divided into two connected sections: a combat display and a match-3 interaction grid.
 
-## Main Gameplay Loop: 
+## Core Gameplay Loop: 
 
 The opponent and the player both have 3 attacks. The player has a jab, kick, and upper cut. The opponent has a left punch, Right Punch and Face punch. The opponent will (most likely) not be able to dodge attacks from the player. but the player will have the opportunity to dodge the player by swiping away from the attacks in the top segment. 
 
