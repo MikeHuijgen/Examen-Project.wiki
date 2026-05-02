@@ -1,11 +1,6 @@
-# General game idea (Box connect) #
-Box connect is a real time punch out-ish + connect 3 combination game designed for mobile phone. The game will be split in two segments: 
+# Game overview #
 
-Top Segment:
-The top segment will have the boxing segment where to player will mostly be focussing on dodging attacks from the boxing Opponent. This can be done by swiping left, right or down depending on the attach from the opponent.
-
-Bottom Segment:
-The bottom segment will have the connect 3 segment which is mostly meant for attacking the opponent with different attacks from different angles.
+Brawl Saloon is a real-time combat and match-3 hybrid game designed for mobile devices. The gameplay is divided into two connected sections: a combat display and a match-3 interaction grid.
 
 ## Main Gameplay Loop: 
 
