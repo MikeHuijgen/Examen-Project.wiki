@@ -135,9 +135,6 @@ Damage from attacks
 - Enemy health = 0 → Player wins
 - Player health = 0 → Player loses
 
-
-## Health system
-
 ### Health Component
 Manages an entity's health using a max and current health value:
 
