@@ -287,6 +287,25 @@ Supports player reaction to enemy attacks.
 - Successful dodge results in no damage
 - Failed dodge triggers penalty (grid shuffle)
 
+## Pause Screen (Middle Screen)
+
+### Purpose: Give the Player the option to navigate while the game is ongoing.
+
+### Input/Trigger
+Pause Button
+
+### UI Elements
+- Pause Button: when this button gets press the pause menu can be put active and inactive.
+- Pause screen: Navigator for the player.
+
+### States:
+- Freeze Time: Pause the GamePlay with exeption of audio.
+- Active Game: Normal state when not paused.
+
+### What will the player see
+- Button in the top screen
+- While pause screen is active it will see all other UI stop.
+
 ## Level Outcome UI
 
 ### Purpose:
