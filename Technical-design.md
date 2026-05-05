@@ -46,7 +46,7 @@ The values it gets from there are the `maxHealth` and the `currentHealth` which 
 This will show the health of the Player and Enemy in the scene. This is done by getting the `_currentHP` and `_maxHP` values from the `HealthComponent.cs`, and Display it in the `_SliderTextHP`.
 
 ***
-##`PauseMenu.cs`
+## `PauseMenu.cs`
  In here the `PauseMenu.cs` get put active and incative. This get don by checking if the Game `IsPaused` with a button. 
 
 If the game is `IsPaused` than a event `OnPauseStart` is invoked witch in turn call for a state in the `GameManager.cs` called `FreezeGame`. This state sets the `_playerInput` Inactive and the timeScale = 0 while the `musicScource` gets ignored, other than that the `pauzeMenu` gets setActive.
