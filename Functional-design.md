@@ -289,14 +289,15 @@ Supports player reaction to enemy attacks.
 
 ## Pause Screen (Middle Screen)
 
-### Purpose: Give the Player the option to navigate while the game is ongoing.
+### Purpose: 
+Give the Player the option to navigate while the game is ongoing.
 
 ### Input/Trigger
 Pause Button
 
 ### UI Elements
 - Pause Button: when this button gets press the pause menu can be put active and inactive.
-- Pause screen: Navigator for the player.
+- Pause screen: Navigator for the player .
 
 ### States:
 - Freeze Time: Pause the GamePlay with exeption of audio.
@@ -305,6 +306,8 @@ Pause Button
 ### What will the player see
 - Button in the top screen
 - While pause screen is active it will see all other UI stop.
+- Pause Screen in the middle of screen.
+- Navigations buttons in the Pause screen, that can Stop, Restart, Close the game.
 
 ## Level Outcome UI
 
