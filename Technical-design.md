@@ -46,13 +46,16 @@ The values it gets from there are the `maxHealth` and the `currentHealth` which 
 This will show the health of the Player and Enemy in the scene. This is done by getting the `_currentHP` and `_maxHP` values from the `HealthComponent.cs`, and Display it in the `_SliderTextHP`.
 
 ***
-### Main slider `healthSlider`
-```mermaid
-graph LR
-MainSlider[Get max and current value of slider] --> Start[Start Game]
-DelaySlider[Get value of HealthValue] --> Start[Start Game]
-Gradient[put the color in a image called fill] --> Start[Start Game]
-Start[Start Game]
+##`PauseMenu.cs`
+ In here the `PauseMenu.cs` get put active and incative. This get don by checking if the Game `IsPaused` with a button. 
+
+If the game is `IsPaused` than a event `OnPauseStart` is invoked witch in turn call for a state in the `GameManager.cs` called `FreezeGame`. This state sets the `_playerInput` Inactive and the timeScale = 0 while the `musicScource` gets ignored, other than that the `pauzeMenu` gets setActive.
+
+But if it is not `IsPaused` the `pauzeMenu` is not active, while the event `OnPauseFinished` is called witch in turn calls again for a state from the `GameManager.cs`. The state that gets called is `ActiveGame` witch is the normal state for `PauseMenu.cs`. What this state do is put the timeScale = 1, sets the `_playerInput` active and set the `musicScource` ignore on false. 
+
+
+
+
 
 
 
