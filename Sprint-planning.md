@@ -1,5 +1,5 @@
 ## Sprint 1 planning
-Because this is the beginning of the game we first discussed what we wanted to make and wrote some idea's down on paper. When we had our game idea we had a meeting about our thoughts of all the mechanics and art we need to make and on what we want to focus first. We wrote this down on paper and used it to make our first planning.
+We discussed what we wanted to make and wrote some idea's down on paper because this is the beginning of our project. We had a meeting about our thoughts of mechanics and art we needed to make when the game idea was figured out. This way we knew what to work on and how we could organize our planning.
 
 We wanted to focus on the following:
 - Creating the basics of the grid system
@@ -24,7 +24,7 @@ We wanted to focus on the following:
   - It plays some temporary debug animation when you dodge
   - It knows when its in a dodge so later the attack will not give damage
 - Basic attack system
-  - The system is usable for the player and the oponnent 
+  - The system is usable for the player and the opponent 
   - For the player and the enemy it plays temporary debug animation when attacking
   - When the attack hit it will give damage
 
