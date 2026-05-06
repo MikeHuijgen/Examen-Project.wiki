@@ -54,7 +54,7 @@ If the game is `IsPaused` than an event `OnPauseStart` is invoked, which in turn
 
 But if it is not `IsPaused` the `pauzeMenu` is not active, while the event `OnPauseFinished` is called, which in turn calls again for a state from the `GameManager.cs`. The state that gets called is `ActiveGame` which is the normal state for `PauseMenu.cs`. What this state does is put the timeScale = 1, set the `_playerInput` active, and set the `musicScource` ignore to false.
 
-### `SceneLoader`
+### `SceneLoader.cs`
 
 This script is mostly used by buttons as a navigator to change scenes, with an example being the `PauseScreen` prefab.
 
