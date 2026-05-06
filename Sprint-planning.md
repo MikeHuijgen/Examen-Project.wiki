@@ -48,7 +48,9 @@ After a great first sprint and sprint review we sat down with the team to discus
 - We wanted to implement all the Ui screens. 
   - Implementing pause screen and the logic underwater 
   - Implementing start screen and making so when you start the game this is the first screen you see. 
-  - Implementing defeat and win screen and making sure it activated the right screen when a certain gameplay event is going off
+  - Implementing defeat and win screen and making sure it activated the right screen 
+  - Implementing a small tutorial screen, so the player can see what they need to do
+when a certain gameplay event is going off
   - Impementing the health UI. The logic is already done so only swapping the UI
 - We want all the props and the bar scene into the playable prototype
   - Impementing the bar scene into Unity
@@ -71,6 +73,9 @@ After a great first sprint and sprint review we sat down with the team to discus
 - Making some VFX for the block breaking feedback
 - Looking for some sound effects for the game
 
+We took the following userstories from the last sprint as they were not quite done:
+- 
+
 ### We devided the task among our team:
 - Mike: Work on combining the top and bottom screen. Going to rework the gridposition from UI to world position. Working on the action/rule system for the grid [US#022](https://trello.com/c/a4wo9JXW/144-us022-as-player-i-want-the-grid-work-and-is-fully-visable-on-all-possible-devices-so-i-can-play-the-game-on-any-device-without-g?filter=member%3Amike41592374) and [US#027](https://trello.com/c/fLYu8heN/179-us027-as-developer-i-want-to-refactor-the-way-how-the-match-3-block-work-and-make-it-work-with-actions-so-we-have-more-freedom-a)
 - Lin: 
@@ -82,4 +87,37 @@ After a great first sprint and sprint review we sat down with the team to discus
 - Joshua:
 
 ## Sprint 3 planning
+After the second sprint review we had great feedback on our game. One of the problems that we have is that the dodge does not work that great with the current swipe system. We going to discuss and make a new system as wecan't make this system work. 
 
+This sprint is also our last sprint, so we want to polish the game and make sure the documentation is up to date on the wiki together with the Trello.  
+
+### We had the following sprint goals:
+- The dodge somehow needs to be implemented in the bottom side if the screen
+  - Thinking about a way how we could do this
+  - Implementing the idea and doing user test to test the new system
+- Add all the art that still needs to be included in the game
+- Add all the sound effects that we have to make the game more polished
+- Changing how the opponents attack
+  - Increasing the attack speed and interval overtime depending on the game time
+- Updating the tutorial as the Ui elements are scaled wrong
+- Creating an attack bar
+  - Now attacks stack on a bar when the bar is full the attack will activate
+  - The bar is slowly depleting when you did not match that specific attack
+- Finishing the action system for the grid
+  - Looking at the feedback that Ramsas gave and implementing the feedback
+- Polishing the game with VFX, SFX and gameplay polish
+- Do the last usertests
+
+We took the following userstories from the last sprint as they were not quite done:
+- Grid action system [US#027](https://trello.com/c/fLYu8heN/179-us027-as-developer-i-want-to-refactor-the-way-how-the-match-3-block-work-and-make-it-work-with-actions-so-we-have-more-freedom-a)
+
+### We devided the task among our team: 
+- Mike: Work on combining the top and bottom screen. Going to rework the gridposition from UI to world position. Working on the action/rule system for the grid [US#022](https://trello.com/c/a4wo9JXW/144-us022-as-player-i-want-the-grid-work-and-is-fully-visable-on-all-possible-devices-so-i-can-play-the-game-on-any-device-without-g?filter=member%3Amike41592374) and [US#027](https://trello.com/c/fLYu8heN/179-us027-as-developer-i-want-to-refactor-the-way-how-the-match-3-block-work-and-make-it-work-with-actions-so-we-have-more-freedom-a)
+- Lin: 
+- Gerben:
+- Keith: 
+- Jonas:
+- Nica:
+- Raphael:
+- Joshua:
+ 
