@@ -42,9 +42,9 @@ End Condition
 Win: Enemy health reaches zero
 Lose: Player health reaches zero or too many failed dodges
 
+***
 
 # Game Systems #
-
 
 ## Combat System
 
@@ -67,22 +67,66 @@ Handles the fight between the player and the enemy.
 - Player loses health when hit
 - Combat continues until one health bar reaches zero
 
+***
+
+## Grid system
+We will use a 2d grid that will hold tiles that makes the basics grid of the match 3 gameplay. In every tile will be a block with a specific color and effect. The player can interact with the grid and try to make matches and preform attacks or other effects. 
+
+Grid properties:
+- The grid is 7x8.
+- The tile is 2.5 units wide
+- The player can move a tile up, down, left and right by 1 tile. They are not allowed to go diagonal.
+ 
+### How can the player interact:
+The main way the player can interact is to swap tile with eachother to create an match. The player has the following two ways to swap tiles.
+
+- The first way is that the player holds one tile and swipes to the direction that he wants to swap towards. The tile automatically swaps with the neighbour tile in the given direction.
+- The second way is that the player can select by clicking on a tile. The player can now click on a neighbour tile to swap the selected tile with this neighbour tile.
+
+### What kind of feedback the player receive when interacting with the grid:    
+#### When selecting a tile:
+- When the player select a tile the border on the tile turns green. This will highlight the selected tile giving visual feedback to the player
+
+#### Swapping tiles:
+- The tiles swap position with some animation
+- A swap sound effect is played
+- If the swap does not make a match the tiles swap back with the same animation and sound effect
+
+### What happends after the player interacted with the grid:
+- When the swap creates a match the system behind the match 3 system will be activated.  
+
+***
+
 ## Match-3 System
+The match 3 system is one of the two core mechanics that the player can use to play the game. This system is used to let the player attack the enemy by matching 3 or more of the same blocks. When the player match the blocks it will trigger the given effect that is connected with that specific block type. 
 
-### Purpose:
-Primary player interaction system used to generate attacks.
+The player can match the following 5 different blocks:
+- Kick (green block)
+- Jab (yellow block)
+- Uppercut (red block)
+- Slam (purple block)
+- Damage multiplier on next attack (orange block)
 
-### Input / Trigger:
-Player swaps/matches stones on the grid
+### How can the player use the match 3 system:
+- The player can interact with the system by matching 3 or more of the same block type using the grid
 
-### Behaviour:
-- Stones are matched by colour and attack type
-- Each match triggers a specific attack
-- Larger or faster matches may result in stronger damage (optional scaling)
+### What kind of feedback the player receive when matching 3 or more blocks:
+There are a couple steps that will take place after the player has matched blocks. First it will destroy the matched blocks. Secondly it will make the board collapse and spawns in new blocks on top. As last it will check if the fall or the refill created a new chainged match, if so then it repeats the steps till there are no mathes left. While the steps are processing the player `can't` interact with the board to prevent the player interacting while the system is busy.
 
-### Outcome:
-- Damage is dealt to the enemy
-- Grid updates after matches (new stones fall in)
+#### When destroying the match:
+- The matches blocks will disappear
+- A block break SFX will play
+- A VFX will play to let the player know the blocks are destroyed
+- The player character will preform the attack that is coresponding with the block type
+
+#### When the system will collapse and refill the grid:
+- The player sess the tiles above the empty holes fall down. On top of the board the player will see that the system will let fall new random blocks from offscreen to fill the gaps on the top of the board
+- A fall SFX will play 
+
+### What happends after the system is done:
+- It will check if the board still has at least one possible move left. If this is not the case the board will reshuffle
+- If there are no matches left and there are still possible matches the player can interact again with the board
+
 
 ## Enemy Attack System
 
@@ -176,33 +220,7 @@ Visually shows the health using two UI (User Interface) sliders:
 - The main slider changes color according to the fill amount with the gradient.
 - The delay slider is slowly trying to catch up with the main.
 
-***
-
-## Grid system
-We will use a 2d grid that will hold tiles that makes the basics grid of the match 3 gameplay. In every tile will be a block with a specific color and effect. The player can interact with the grid and try to make matches and preform attacks or other effects. 
-
-Grid properties:
-- The grid is 7x8.
-- The tile is 2.5 units wide
-- The player can move a tile up, down, left and right by 1 tile. They are not allowed to go diagonal.
- 
-### How can the player interact:
-The main way the player can interact is to swap tile with eachother to create an match. The player has the following two ways to swap tiles.
-
-- The first way is that the player holds one tile and swipes to the direction that he wants to swap towards. The tile automatically swaps with the neighbour tile in the given direction.
-- The second way is that the player can select by clicking on a tile. The player can now click on a neighbour tile to swap the selected tile with this neighbour tile.
-
-### What does the player sees when they interact with the grid:    
-#### When selecting a tile:
-- When the player select a tile the border on the tile turns green. This will highlight the selected tile giving visual feedback to the player
-
-#### swapping tiles:
-- The tiles swap position with some animation
-- A swap sound effect is played
-- If the swap does not make a match the tiles swap back with the same animation and sound effect
-
-### What happends after the player interacted with the grid:
-- When the swap creates a match the system behind the match 3 system will be activated.    
+***  
 
 # UI
 
