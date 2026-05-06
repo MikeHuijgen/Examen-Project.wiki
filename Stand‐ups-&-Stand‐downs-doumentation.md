@@ -511,11 +511,11 @@
 
 #### Stand-down Documentation:
 - Mike: Helped Keith with the pause menu and the channel design pattern for the game over system. Also made the sprint planning, retro and the review documentation in the wiki. Also updated the functional design for the grid system and the match 3 system.
-- Jonas:
-- Gerben:
-- Keith:
+- Jonas: Implemented the new dodge input. Updated the scene environment and updated the warning indencation.
+- Gerben: Fixed some of the github documentation. Worked on the attack system.
+- Keith: Fixed the scale with the pause screen and merged it with develop. Started with the game over channel design for the game over system.
 - Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Nica: Exported UI for the tutorial screen. Finished the style guide and worked on documentation. 
+- Raphael: Learned adome addistion. Helped Jonas with the UI shader.
+- Joshua: Made VFX. Updated the main scene and fixed the lighting. Worked on the documentation.
 </details>
