@@ -60,6 +60,9 @@ We had the following sprint goals:
 - Creating the player and enemy character animations
 - Reworking the grid placement
   - It now works with UI positions and we want world positions
+- Make the grid work with an action/rule system
+  - Every block has a rule and can trigger an action
+  - The levelgrid can now handle rules and when a block does not havet he rule it just ignores that block
 - Finishing the combat system and making it work fully with the grid match system
   - When a match is made the combat system needs to get a sign so it can register a attack
 - Design and create two more stones
@@ -69,7 +72,7 @@ We had the following sprint goals:
 - Looking for some sound effects for the game
 
 We devided the task among our team:
-- Mike: 
+- Mike: Work on combining the top and bottom screen. Going to rework the gridposition from UI to world position. Working on the action/rule system for the grid [US#022](https://trello.com/c/a4wo9JXW/144-us022-as-player-i-want-the-grid-work-and-is-fully-visable-on-all-possible-devices-so-i-can-play-the-game-on-any-device-without-g?filter=member%3Amike41592374) and [US#027](https://trello.com/c/fLYu8heN/179-us027-as-developer-i-want-to-refactor-the-way-how-the-match-3-block-work-and-make-it-work-with-actions-so-we-have-more-freedom-a)
 - Lin: 
 - Gerben:
 - Keith: 
