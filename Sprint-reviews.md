@@ -41,8 +41,20 @@ We want to work on the following feedback:
 
 ## Sprint 2 - 24-04-2026 review
 
-### Comments during the presentation Ramses:
-- Bounce feels over te top and to strong
+### Feedback during the presentation:
+- Bounce feels over the top and to strong
 - The tutorial should not be one image. Extra tip from him use slice 9 
-- Dodge still feel to lose from the grid. Maybe try to combine it in the grid.
-- 
+- Dodge still feel to lose from the grid. Maybe try to combine it in the grid
+- Finish all the mechanics first then polish them
+- The art is missing. Try to implement this ASAP
+- The game is missing Time pressure this also can help with the dodge feeling combined with the grid
+- More visual feedback
+- See if there is time for the bartender
+
+### Conclusion
+We discussed the feedback with the team and made a new planning with the given feedback.
+
+- We going to change the design of how the dodge will work
+- With the redesign of the dodge we want to also add some time pressure to make the game a bit more challenging 
+- The artist going to implement all the art that is still missing
+- We going to polsih the game in sprint 3
