@@ -73,7 +73,7 @@ when a certain gameplay event is going off
 - Making some VFX for the block breaking feedback
 - Looking for some sound effects for the game
 
-We took the following userstories from the last sprint as they were not quite done:
+### We took the following userstories from the last sprint as they were not quite done:
 - 
 
 ### We devided the task among our team:
@@ -108,7 +108,7 @@ This sprint is also our last sprint, so we want to polish the game and make sure
 - Polishing the game with VFX, SFX and gameplay polish
 - Do the last usertests
 
-We took the following userstories from the last sprint as they were not quite done:
+### We took the following userstories from the last sprint as they were not quite done:
 - Grid action system [US#027](https://trello.com/c/fLYu8heN/179-us027-as-developer-i-want-to-refactor-the-way-how-the-match-3-block-work-and-make-it-work-with-actions-so-we-have-more-freedom-a)
 
 ### We devided the task among our team: 
