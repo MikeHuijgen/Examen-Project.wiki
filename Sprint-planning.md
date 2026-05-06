@@ -42,3 +42,40 @@ We devided the task among our team:
 - Raphael:The environment assets. [US#16](https://trello.com/c/iauE7u9O/65-us-016-as-player-i-want-the-bar-environment-to-contain-a-variety-of-detailed-noninteractive-props-so-that-the-bar-feels-immersiv)
 
 ## Sprint 2 planning
+After a great first sprint and sprint review we sat down with the team to discuss what we wanted to do in the next sprint. 
+
+We had the following sprint goals:
+- We wanted to implement all the Ui screens. 
+  - Implementing pause screen and the logic underwater 
+  - Implementing start screen and making so when you start the game this is the first screen you see. 
+  - Implementing defeat and win screen and making sure it activated the right screen when a certain gameplay event is going off
+  - Impementing the health UI. The logic is already done so only swapping the UI
+- We want all the props and the bar scene into the playable prototype
+  - Impementing the bar scene into Unity
+  - Set dressing of the bar scene with all the made props for the bar
+  - Making a prefab so we can easily add it to the main scene
+- Making the bottom and top screen work with eachother.
+  - On the bottom the screen should be working and it needs to not give errors when you swipe on the top
+  - The top has to contain the bar scene and the basics of the dodge system. When you swipe on the grid the dodge should not be activated
+- Creating the player and enemy character animations
+- Reworking the grid placement
+  - It now works with UI positions and we want world positions
+- Finishing the combat system and making it work fully with the grid match system
+  - When a match is made the combat system needs to get a sign so it can register a attack
+- Design and create two more stones
+  - Discussing what the stones should do
+  - Implementing them in Unity and in the grid 
+- Making some VFX for the block breaking feedback
+- Looking for some sound effects for the game
+
+We devided the task among our team:
+- Mike: 
+- Lin: 
+- Gerben:
+- Keith: 
+- Jonas:
+- Nica:
+- Raphael:
+- Joshua:
+
+
