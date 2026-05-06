@@ -25,7 +25,7 @@ We discussed the feedback with the team and made a new planning with the given f
 
 We want to work on the following feedback:
 - Visual feedback of the stones
-  - We going to look if we can add a bounce or any other visual feedback to make it look more responsive
+  - We are going to look if we can add a bounce or any other visual feedback to make it look more responsive
 - Adding more attack stones
   - We had three attack stones with the feedback we saw it was not enough so we will make at least two more stones. We have to brainstorm what the stones will do.
 - Show an indicator when the enemy will be attacking soon
