@@ -510,7 +510,7 @@
 - Joshua: Working on documentation. Finishing the main scene. Working on the last fvx.
 
 #### Stand-down Documentation:
-- Mike: 
+- Mike: Helped Keith with the pause menu and the channel design pattern for the game over system. Also made the sprint planning, retro and the review documentation in the wiki. Also updated the functional design for the grid system and the match 3 system.
 - Jonas:
 - Gerben:
 - Keith:
