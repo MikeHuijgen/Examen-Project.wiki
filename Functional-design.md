@@ -101,11 +101,11 @@ The main way the player can interact is to swap tile with eachother to create an
 The match 3 system is one of the two core mechanics that the player can use to play the game. This system is used to let the player attack the enemy by matching 3 or more of the same blocks. When the player match the blocks it will trigger the given effect that is connected with that specific block type. 
 
 The player can match the following 5 different blocks:
-- Kick (green block)
-- Jab (yellow block)
-- Uppercut (red block)
-- Slam (purple block)
-- Damage multiplier on next attack (orange block)
+- Kick `(green block)`
+- Jab `(yellow block)`
+- Uppercut `(red block)`
+- Slam `(purple block)`
+- Damage multiplier on next attack `(orange block)`
 
 ### How can the player use the match 3 system:
 - The player can interact with the system by matching 3 or more of the same block type using the grid
@@ -117,7 +117,7 @@ There are a couple steps that will take place after the player has matched block
 - The matches blocks will disappear
 - A block break SFX will play
 - A VFX will play to let the player know the blocks are destroyed
-- The player character will preform the attack that is coresponding with the block type
+- the system activates the coresponding match effect. This can include an attack or the damage multiplier. If it is an attack the player chacacter will preform the given attack
 
 #### When the system will collapse and refill the grid:
 - The player sess the tiles above the empty holes fall down. On top of the board the player will see that the system will let fall new random blocks from offscreen to fill the gaps on the top of the board
@@ -126,7 +126,6 @@ There are a couple steps that will take place after the player has matched block
 ### What happends after the system is done:
 - It will check if the board still has at least one possible move left. If this is not the case the board will reshuffle
 - If there are no matches left and there are still possible matches the player can interact again with the board
-
 
 ## Enemy Attack System
 
