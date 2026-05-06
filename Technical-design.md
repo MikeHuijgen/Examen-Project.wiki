@@ -46,12 +46,23 @@ The values it gets from there are the `maxHealth` and the `currentHealth` which 
 This will show the health of the Player and Enemy in the scene. This is done by getting the `_currentHP` and `_maxHP` values from the `HealthComponent.cs`, and Display it in the `_SliderTextHP`.
 
 ***
-## `PauseMenu.cs`
- In here the `PauseMenu.cs` get put active and incative. This get don by checking if the Game `IsPaused` with a button. 
+### `PauseMenu.cs`
 
-If the game is `IsPaused` than a event `OnPauseStart` is invoked witch in turn call for a state in the `GameManager.cs` called `FreezeGame`. This state sets the `_playerInput` Inactive and the timeScale = 0 while the `musicScource` gets ignored, other than that the `pauzeMenu` gets setActive.
+In here the `PauseMenu.cs` gets put active and inactive. This gets done by checking the game `IsPaused` with a button. 
 
-But if it is not `IsPaused` the `pauzeMenu` is not active, while the event `OnPauseFinished` is called witch in turn calls again for a state from the `GameManager.cs`. The state that gets called is `ActiveGame` witch is the normal state for `PauseMenu.cs`. What this state do is put the timeScale = 1, sets the `_playerInput` active and set the `musicScource` ignore on false. 
+If the game is `IsPaused` than an event `OnPauseStart` is invoked, which in turn calls for a state in the `GameManager.cs` called `FreezeGame`. This state sets the `_playerInput` Inactive and the timeScale = 0 while the `musicScource` gets ignored, other than that, the `pauzeMenu` gets setActive.
+
+But if it is not `IsPaused` the `pauzeMenu` is not active, while the event `OnPauseFinished` is called, which in turn calls again for a state from the `GameManager.cs`. The state that gets called is `ActiveGame` which is the normal state for `PauseMenu.cs`. What this state does is put the timeScale = 1, set the `_playerInput` active, and set the `musicScource` ignore to false.
+
+### `SceneLoader`
+
+This script is mostly used by buttons as a navigator to change scenes, with an example being the `PauseScreen` prefab.
+
+It works by calling the `SceneManager` and give it the number of the build. To make it easier to navigate, we made an int `sceneNumber` which is serializeField so we can change the number in the scene.
+
+#### Functions
+
+- Easy navigator to transition scenes
 
 
 
