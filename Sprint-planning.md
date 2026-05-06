@@ -1,7 +1,7 @@
 ## Sprint 1 planning
 We discussed what we wanted to make and wrote some idea's down on paper because this is the beginning of our project. We had a meeting about our thoughts of mechanics and art we needed to make when the game idea was figured out. This way we knew what to work on and how we could organize our planning.
 
-We wanted to focus on the following:
+### We wanted to focus on the following:
 - Creating the basics of the grid system
   - You can swap tiles by clicking or swiping
   - Can have 3D objects and UI on the grid
@@ -29,7 +29,7 @@ We wanted to focus on the following:
   - When the attack hit it will give damage
 
 
-We devided the task among our team:
+### We devided the task among our team:
 - Mike: The basic grid system and the match 3 system [US#003](https://trello.com/c/Nwoxig1Q/4-us-003-as-a-player-i-want-to-have-a-basic-grid-system-where-you-can-drag-and-drop-tiles-so-you-can-swap-tiles-with-each-other), [US#010](https://trello.com/c/Dx7976li/13-us-010-as-player-i-want-to-be-able-to-match-3-till-5-of-the-same-colors-so-i-can) and [US# 004](https://trello.com/c/lr4DCMcn/7-us-004-as-a-player-i-always-want-to-have-a-possible-match-3-solution-because-of-a-fail-safe-system-so-i-always-can-continue-play)
 - Lin: The player and enemy characters [US#005](https://trello.com/c/TDHHtsl3/8-us005-as-an-artists-i-want-to-know-how-the-environment-style-and-location-will-look-like-so-we-know-what-type-of-style-we-want-a), [US#008](https://trello.com/c/VeRqpEQz/11-us-008-as-artist-i-want-to-research-styles-for-the-player-character-so-we-know-how-the-player-character-will-look-like), [US#015](https://trello.com/c/VWMZOyeF/43-us015-as-a-player-i-want-to-play-as-a-character-that-has-a-complete-3d-model-and-rig-so-that-the-gameplay-feels-visually-polishe), [US#016](https://trello.com/c/I5XWrrrV/50-us016-as-a-player-i-want-to-face-an-opponent-that-has-a-complete-3d-model-and-rig-so-that-the-gameplay-feels-visually-polished-a), [US#023](https://trello.com/c/4oJlgC6c/162-us023-as-player-i-want-to-play-as-a-character-that-has-an-idle-and-fighting-animations-so-the-game-feels-dynamic-and-alive) And [US#030](https://trello.com/c/SHhR1Qnl/208-us030-as-a-player-i-want-to-face-an-opponent-that-has-animations-so-the-gameplay-feels-fluid-alive-and-polished)
 - Gerben: Basic Attack System [US#02](https://trello.com/c/S5BVk6tZ/3-us002-opponent-behaviour-as-the-player-i-want-to-have-an-opponent-that-fights-back-so-i-have-to-dodge-the-attacks-in-the-top-seg)
@@ -44,7 +44,7 @@ We devided the task among our team:
 ## Sprint 2 planning
 After a great first sprint and sprint review we sat down with the team to discuss what we wanted to do in the next sprint. 
 
-We had the following sprint goals:
+### We had the following sprint goals:
 - We wanted to implement all the Ui screens. 
   - Implementing pause screen and the logic underwater 
   - Implementing start screen and making so when you start the game this is the first screen you see. 
@@ -71,7 +71,7 @@ We had the following sprint goals:
 - Making some VFX for the block breaking feedback
 - Looking for some sound effects for the game
 
-We devided the task among our team:
+### We devided the task among our team:
 - Mike: Work on combining the top and bottom screen. Going to rework the gridposition from UI to world position. Working on the action/rule system for the grid [US#022](https://trello.com/c/a4wo9JXW/144-us022-as-player-i-want-the-grid-work-and-is-fully-visable-on-all-possible-devices-so-i-can-play-the-game-on-any-device-without-g?filter=member%3Amike41592374) and [US#027](https://trello.com/c/fLYu8heN/179-us027-as-developer-i-want-to-refactor-the-way-how-the-match-3-block-work-and-make-it-work-with-actions-so-we-have-more-freedom-a)
 - Lin: 
 - Gerben:
@@ -81,4 +81,5 @@ We devided the task among our team:
 - Raphael:
 - Joshua:
 
+## Sprint 3 planning
 
