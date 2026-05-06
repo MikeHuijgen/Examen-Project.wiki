@@ -15,6 +15,7 @@
 ### Textures
 - Substance painter
 - Photoshop 
+- Illustrator
 
 ### Workflow
 - Concepting
