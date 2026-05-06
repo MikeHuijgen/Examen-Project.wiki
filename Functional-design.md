@@ -179,49 +179,30 @@ Visually shows the health using two UI (User Interface) sliders:
 ***
 
 ## Grid system
-We will use a 2d grid where we show all the tiles. This will make the basics grid of the 3 match gameplay. In every tile will be a block with a specific color and effect when you match 3 to 5 of them.
+We will use a 2d grid that will hold tiles that makes the basics grid of the match 3 gameplay. In every tile will be a block with a specific color and effect. The player can interact with the grid and try to make matches and preform attacks or other effects. 
 
 Grid properties:
 - The grid is 7x8.
-- The tile is 2 unit wide
+- The tile is 2.5 units wide
 - The player can move a tile up, down, left and right by 1 tile. They are not allowed to go diagonal.
  
-### Drag and drop
+### How can the player interact:
+The main way the player can interact is to swap tile with eachother to create an match. The player has the following two ways to swap tiles.
 
-#### How the player can use it:
-The player can `drag by holding` a tile with their finger and move it to another tile. When the player is above another tile and lets go of the screen it will swap the tile with the tile you hover over.  
+- The first way is that the player holds one tile and swipes to the direction that he wants to swap towards. The tile automatically swaps with the neighbour tile in the given direction.
+- The second way is that the player can select by clicking on a tile. The player can now click on a neighbour tile to swap the selected tile with this neighbour tile.
 
-#### What will the player see:
-- The tile you grab will be under your finger and will hover above the grid
-- If you move outside our move to an invalid position the background of the tile will turn red
-- When you drag the tile follow your finger  
+### What does the player sees when they interact with the grid:    
+#### When selecting a tile:
+- When the player select a tile the border on the tile turns green. This will highlight the selected tile giving visual feedback to the player
 
-#### After the player dragged and dropped the tile:
-- When you let go the tile you hold will swap places with the tile you hover over. 
-- It will trigger the system to look if you have a 3 to 5 match. 
+#### swapping tiles:
+- The tiles swap position with some animation
+- A swap sound effect is played
+- If the swap does not make a match the tiles swap back with the same animation and sound effect
 
-### Match color types:
-Within every tile there will be a colored block. The color tells the player what type of action the color will trigger. 
-
-Types:
-- Red Diamond – Uppercut
-- Green Square – Kick
-- Yellow Circle – Jab
-- Purple Upside down triangle – Down smash
-- Orange star - Multiplier
-
-#### How the player can use it:
-- The player can use the drag and drop function to move the the tiles to try to match them.  
-
-#### What will the player see and feel:
-- The player hears a sound affect of breaking blocks
-- The phone will vibrate 
-- The blocks break and disappear
-
-#### What happens after the player match 3 to 5:
-- The blocks fall down if there is an empty spot below them
-- On the top there will spawn new blocks to fill the empty tiles on the top
-- It will scan the grid with the `fail safe system` if there is at least `1 possible` match otherwise it will shuffle the board
+### What happends after the player interacted with the grid:
+- When the swap creates a match the system behind the match 3 system will be activated.    
 
 # UI
 
