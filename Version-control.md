@@ -17,7 +17,7 @@ When we want to develop a mechanic or import assets we follow the version contro
 For small changes we use `hotfix/` branches. These branches are allowed to be merge with develop without a pull request. If develop breaks because of this we will need to fix develop as soon as possible.
 
 ### pull requests
-Because the develop is holy you need to make a pull request. When we create a pull request we'll select the right branch and ask reviewers to review your code, art or anything you changed. If one person reviewed it they can give permission to merge the branch with develop. 
+We use pull requests to prevent breaking the Develop branch. When we create a pull request we'll select the right branch and ask reviewers to review your code, art or anything you changed. If one person reviewed it they can give permission to merge the branch with develop. 
 
 NOTE: We will merge develop to our own feature branches as much as possible. This way our branches will be staying up to date and will be causing less merging issues.
 
