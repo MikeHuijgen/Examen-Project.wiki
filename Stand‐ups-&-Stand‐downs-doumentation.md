@@ -493,3 +493,29 @@
 #### Stand-down Documentation:
 - Everyone: We had the sprint review, sprint retrospective and the sprint planning.  
 </details>
+
+## Sprint 3
+### Week 1
+<details>
+  <summary>06/05/2026</summary>
+
+#### Stand-up Documentation:
+- Mike: Working on documentaion for the wiki (Sprint review, planning and retro). Helping Keith with the UI scaling and explaining how the attack work with the grid system.
+- Jonas: Working on the attack bar system. To make more time pressure. 
+- Gerben: Going to look through the github wiki and working with Jonas on the attack system.
+- Keith: Working on the pause menu and the game over logic for the animations. Mike is going to help with the scaling
+- Lin: 
+- Nica: Working on the UI. 9 slice the start screen and the tutorial. Working on the style guide and some other documentation on the wiki.
+- Raphael: Checking the naming convention and looking for sounds.
+- Joshua: Working on documentation. Finishing the main scene. Working on the last fvx.
+
+#### Stand-down Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+</details>
