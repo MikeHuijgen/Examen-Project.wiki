@@ -27,3 +27,10 @@ We going to work on our home communication. We going to make and update the pres
 
 ### What we could improve on:
 - More documentation on Github. We have a lot, but we sometimes forget 
+- Update Trello more often. It's already better then last sprint, however we can do it more
+- Keep the same structure with the UI. All the scaling and size needs to be the same to keep it more consistent
+- We did amazing at planning but the same with the Gihub and Trello note we need to document it earlier in those two
+- Work more on the presentation for the sprint review
+
+### Conclusion:
+Just like last time we need to work more often on the presentation. We also need to update the Github wiki and the Trello a bit more often. We agreed to write all the missing documentation in the beginning of sprint 3. We also going to look at the UI and what we need to change as it where just a couple UI elements.
