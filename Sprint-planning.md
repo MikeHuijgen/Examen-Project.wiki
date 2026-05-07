@@ -82,7 +82,7 @@ when a certain gameplay event is going off
 - Gerben:
 - Keith: 
 - Jonas:
-- Nica:
+- Nica: Making the new final versions of the stones [US#010](https://trello.com/c/Dx7976li/13-us-010-as-a-player-i-want-to-be-able-to-match-3-to-5-of-the-same-color-so-i-can-trigger-an-attack-that-is-corresponded-with-the) , Make UI for tutorial screens [US#32](https://trello.com/c/PtsK8UeT/222-us032-as-the-player-i-want-a-small-tutorial-so-i-can-have-intructions-on-how-i-can-play-the-game) , Make UI buttons [US#009](https://trello.com/c/TVzGSgnZ/12-us009-as-the-player-i-want-to-have-a-main-menu-so-i-can-decide-when-the-game-starts) , [US#020](https://trello.com/c/ft7S6lGs/80-us020-as-a-player-i-want-to-be-able-to-pause-the-game-at-any-moment-during-gameplay-so-that-i-can-temporarily-stop-the-action-wi) , game over UI [US#021](https://trello.com/c/NJZjZnK0/82-us021-as-a-player-i-want-to-see-a-game-over-screen-when-i-lose-so-that-i-clearly-understand-that-the-run-has-ended-and-can-choos) , [us#028](https://trello.com/c/48nAxvx3/191-us028-as-a-artist-i-want-to-create-a-distinctive-and-memorable-logo-for-my-game-so-that-players-can-instantly-recognize-the-game) finished all of the UI. 
 - Raphael:
 - Joshua:
 
