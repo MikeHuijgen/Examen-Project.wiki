@@ -519,3 +519,27 @@
 - Raphael: Learned adome addistion. Helped Jonas with the UI shader.
 - Joshua: Made VFX. Updated the main scene and fixed the lighting. Worked on the documentation.
 </details>
+
+<details>
+  <summary>07/05/2026</summary>
+
+#### Stand-up Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+
+#### Stand-down Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+</details>
