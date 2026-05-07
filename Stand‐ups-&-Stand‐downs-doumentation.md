@@ -524,14 +524,14 @@
   <summary>07/05/2026</summary>
 
 #### Stand-up Documentation:
-- Mike: 
-- Jonas:
-- Gerben:
-- Keith:
+- Mike: Going to work on the technical documentation for the grid system and match 3 system.
+- Jonas: Working on the attack bar system and working on the polishing main scene.
+- Gerben: Working on the attack system. Creating documentation for the attack system.
+- Keith: Working on the game over channel system with the scriptable object.
 - Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Nica: Helping Raphael with finding SFX
+- Raphael: Looking for SFX
+- Joshua: Working on Dutch exames. Checking for if the characters are done.
 
 #### Stand-down Documentation:
 - Mike: 
