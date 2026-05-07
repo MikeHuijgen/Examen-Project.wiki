@@ -534,12 +534,12 @@
 - Joshua: Working on Dutch exames. Checking for if the characters are done.
 
 #### Stand-down Documentation:
-- Mike: 
-- Jonas:
-- Gerben:
-- Keith:
+- Mike: Worked on the technical design of the grid and match 3 system.
+- Jonas: Worked on the attack bar system. 
+- Gerben: Made the queue system for the attack system.
+- Keith: Worked on the game over screen and the system that makes the other scripts know that they need to stop with there logic.
 - Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Nica: Made the UI for the dogde buttons and created a readme for Github.
+- Raphael: Looked and found sound effects.
+- Joshua: Practice Dutch exam and worked on the scene.
 </details>
