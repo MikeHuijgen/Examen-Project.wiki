@@ -1,6 +1,8 @@
 ## Grid system
+### Design
+We had a little discussion with the dev team on how we wanted to tackle the grid sytsem, as this will be the underlying system that we use for the match 3 system later. Normaly we 
 
-We designed the grid with performance  
+We designed the grid with performance in mind. This is why we chose to use data-oriented design approach better referred as DOD. This is better in performance and is very flexible. 
 
 The two main componets of this system will be the `GridSystem.cs` and `GridTile.cs`. 
 
