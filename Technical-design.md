@@ -53,7 +53,35 @@ In the `Awake method` it will make a new grid system and gives all the grid info
 
 At last it will reshuffle the grid to fill the grid with random chosen block profiles.
 
-(Foto van de stappen die de level grid doorgaat)
+### Flow of the `LevelGrid` gameplay
+```mermaid
+flowchart TD
+
+    A[Player Input] --> B[Convert Screen Position To GridHit]
+    B --> C[Validate Swap]
+
+    C --> D{Valid Swap?}
+
+    D -- No --> E[Reset Selection]
+    D -- Yes --> F[Execute SwapAction]
+
+    F --> G[Run Match Detection]
+
+    G --> H{Match Found?}
+
+    H -- No --> I[Undo Swap]
+    I --> J[Wait For Input]
+
+    H -- Yes --> K[Execute MatchAction]
+    K --> L[Execute CollapseAndFillAction]
+
+    L --> M[Check For New Matches]
+
+    M --> N{More Matches?}
+
+    N -- Yes --> K
+    N -- No --> J
+```
 
 #### Swapping grid positions
 
