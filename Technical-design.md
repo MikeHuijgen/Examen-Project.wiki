@@ -47,6 +47,31 @@ The `GridSystem` is a normal C# class that holds all the logic and truth for the
 - `IsDiagonalMove`
 - `CheckGridBounds`
 
+### Flow of how the grid is set up:
+```mermaid
+flowchart TD
+
+    A[LevelGrid] --> B[Create new grid system]
+    B --> C[Generate grid]
+
+    C --> D[Generate new grid positions and grid objects and store them in a 2D array]
+    D --> E[Create the grid tile visuals]
+
+    E --> F[Reshuffle grid]
+
+    F --> G[Loop over the grid array and Get a random block profile from the match detector per gridobject]
+    G --> H[Match detector checks if a profile created a direct match]
+
+    H -- Direct match --> I[Remove from list of possible profiles]
+
+    H -- No direct match --> J[Enable a visual block that correspond with the random profile]
+    J --> K[Set the profile block to the gridobject]
+    K --> L[Check if the board has any possible moves]
+    L -- No --> F
+    L -- Yes --> M[Grid is game ready]
+
+```
+
 The `LevelGrid` is more of a grid controller. It controls the flow of the match 3 system using the grid system.
 
 In the `Awake method` it will make a new grid system and gives all the grid information from the `LevelGridData`. In the `Start` it will let the grid system generate the grid and the grid visuals. 
