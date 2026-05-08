@@ -558,8 +558,8 @@
 - Joshua: Working on documentation and helping other artist.
 
 #### Stand-down Documentation:
-- Mike: 
-- Jonas:
+- Mike: Worked on the technical design and almost done. Just need to add some more visuals to make it easier to read.
+- Jonas: Worked on the attack bar. Almost done just some small polish issues.
 - Gerben:
 - Keith:
 - Lin:
