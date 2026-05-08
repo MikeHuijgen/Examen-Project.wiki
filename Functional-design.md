@@ -73,7 +73,7 @@ Handles the fight between the player and the enemy.
 We will use a 2d grid that will hold tiles that makes the basics grid of the match 3 gameplay. In every tile will be a block with a specific color and effect. The player can interact with the grid and try to make matches and preform attacks or other effects. 
 
 Grid properties:
-- The grid is 7x8.
+- The grid is 7x7.
 - The tile is 2.5 units wide
 - The player can move a tile up, down, left and right by 1 tile. They are not allowed to go diagonal.
  
