@@ -126,7 +126,7 @@ We calculate the new end position because we only allow the player to swap with 
 
 #### Example end position calculation on click:
 
-As a small example imagine that you have `\[0,0]` selected and want to move to `\[0,1]`. The calculation will get the distance between the two grid positions. Lets say the value of the rawX (the finger screen touch x) is 2,1293f it will use `FloorToInt(rawX)` - `BeginGridPosition.x` so it returns 1. This will also be done for the y. if x and y are both above 1 it will counts as a diagonal move and this will be blocked. If one of the two is just one it just gives the begin grid position + the distance of the x or y depending on which one is 1. 
+As a small example imagine that you have `[0,0]` selected and want to move to `[0,1]`. The calculation will get the distance between the two grid positions. Lets say the value of the rawX (the finger screen touch x) is 2,1293f it will use `FloorToInt(rawX)` - `BeginGridPosition.x` so it returns 1. This will also be done for the y. if x and y are both above 1 it will counts as a diagonal move and this will be blocked. If one of the two is just one it just gives the begin grid position + the distance of the x or y depending on which one is 1. 
 
 Lets say that the `rawX = 3.263f` and the `tolerance = 0,4f`. This means the distance is 2. It will calculates the direction. This is done by doing `Mathf.Abs(deltaX) > Mathf.Abs(deltaY)` if this is true the rawY is set to the same value of begin grid position y and if false the x does this.
 
