@@ -184,11 +184,8 @@ flowchart TD
     B --> C[Activate MatchEffect]
     C --> D[MatchEffectChannel Raise Event]
 
-    D --> E[AttackListener]
-    D --> F[DoubleDamageListener]
-
-    E --> G[Apply Attack Effect]
-    F --> H[Apply Damage Multiplier]
+    D --> E[System listen to channel]
+    E --> F[Activate logic]
 ```
 
 ### RuleFlag
