@@ -176,6 +176,21 @@ In the `MatchAttackEffect` scriptable objects we have a reference to a `BaseAtta
 
 We did not want other script to have access to all the public variables in the match effects directly, so we chose to use to use an `event channel design`. This is why we use a scriptable object that contains an event were other scripts can subscribe to. For example the `AttackListener` has a reference to the `MatchAttackEffectChannel` and subscribe to the `OnEventRaised` event. This event is called in a method called `Raise` and this is called by the match effect. By using this design pattern to make it much easier and cleaner to decouple systems.  
 
+### Flow of the channels
+```mermaid
+flowchart TD
+
+    A[Matched Blocks] --> B[MatchAction]
+    B --> C[Activate MatchEffect]
+    C --> D[MatchEffectChannel Raise Event]
+
+    D --> E[AttackListener]
+    D --> F[DoubleDamageListener]
+
+    E --> G[Apply Attack Effect]
+    F --> H[Apply Damage Multiplier]
+```
+
 ### RuleFlag
 The `RuleFlag` is a scriptable object that just holds a string that we compare in the level grid when we try to certain actions.
 
