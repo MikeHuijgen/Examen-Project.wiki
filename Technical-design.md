@@ -2,7 +2,7 @@
 
 ### Design behind it:
 
-We had a little discussion with the dev team on how we wanted to tackle the grid system, as this will be the underlying system that we use for the match 3 system later. Normally we would just have gameobjects that represent the grid. Because we make a mobile game we wanted to make sure we don't get any issues with the performance. This is why we chose to make the grid system with data-oriented design (DOD) in mind. This will help us with have amazing performance on mobile and it's super flexible.
+We had a little discussion with the dev team on how we wanted to tackle the grid system, as this will be the underlying system that we use for the match 3 system later. Normally we would just have gameobjects that represent the grid. Because we make a mobile game we wanted to make sure we don't get any issues with the performance. This is why we chose to make the grid system with data-oriented design `(DOD)` in mind. This will help us with have amazing performance on mobile and it's super flexible.
 
 ### GridPosition and GridObject:
 
