@@ -1,3 +1,5 @@
+Technical design doc
+
 ## Grid system
 
 ### Design behind it:
@@ -5,6 +7,7 @@
 We had a little discussion with the dev team on how we wanted to tackle the grid system, as this will be the underlying system that we use for the match 3 system later. Normally we would just have gameobjects that represent the grid. Because we make a mobile game we wanted to make sure we don't get any issues with the performance. This is why we chose to make the grid system with data-oriented design (DOD) in mind. This will help us with have amazing performance on mobile and it's super flexible.
 
 ### GridPosition and GridObject:
+
 We have two very important structs called `GridPosition` and `GridObject`.
 
 The `GridPosition` is just a struct that hold two values. One `int` for the X and an `Int` for the Y. The GridPosition is used to locate the GridObjects inside the 2D grid array. We also can use this struct to calculate from grid position to world position.
@@ -12,26 +15,32 @@ The `GridPosition` is just a struct that hold two values. One `int` for the X an
 The `GridObject` is the base data. This will hold a `GridPosition` and a `Match3BlockProfile`. Every grid position is linked to a grid object. Every grid object can also Get and set their `GridPosition` and the `Match3BlockProfile` To make this easier to understand here will be a little example.
 
 #### Example:
+
 Imagine you have a grid of 2x2. This means you have the following locations `[0,0]`, `[0,1]`, `[1,0]` and `[1,1]`. Every position in the 2D grid has a grid object. The `[0,0]` grid object holds the `GridPosition` of `X = 0` and `Y = 0` and it also hold a reference to the Match3BlockProfile.
 
 ### GridHit:
+
 The `GridHit` is a struct we use to store information for when we click on the grid and calculate the screen touch position to a grid position. With the information we can do for example look if the given grid position is outside the bounce of the grid or if the player clicked on a new position and it is just in the click tolerance calculated with the `rawX` and `rawY`.
 
 It holds the following values:
-Grid position that is hit
-A vector2 called localPos that is just the `ScreenToWorldPoint` from the camera
-Raw x that is the localPos.x / cellWidth
-Raw y that is the localPos.y / cellHeight
+
+* Grid position that is hit
+* A vector2 called localPos that is just the `ScreenToWorldPoint` from the camera
+* Raw x that is the localPos.x / cellWidth
+* Raw y that is the localPos.y / cellHeight
 
 ### LevelGrid, LevelGridData and GridSystem:
+
 #### General explanation:
+
 The `LevelGrid` and the `GridSystem` are the main two script that make the grid system.
 
 The `LevelGridData` is a scriptable object that holds certain data that is used for calculations in the grid and setup for the grid.
 
 (Picture van de LevelGridData)
 
-The `GridSystem` is a normal C# class that holds all the logic and truth for the internal system. This class holds the 2D grid array that holds all the  - `GridObjects`. The grid system also has many helper methods that the `LevelGrid` uses like:
+The `GridSystem` is a normal C# class that holds all the logic and truth for the internal system. This class holds the 2D grid array that holds all the `GridObjects`. The grid system also has many helper methods that the `LevelGrid` uses like:
+
 - `IsValidGridPosition`
 - `GetGridObjectByGridPosition`
 - `ConvertScreenPositionToGridHit`
@@ -48,14 +57,15 @@ At last it will reshuffle the grid to fill the grid with random chosen block pro
 
 (Foto van de stappen die de level grid doorgaat)
 
-#### Swapping grid positions:
+#### Swapping grid positions
+
 The `levelGrid` is subscripted to an event on the `CharacterInput`. If that events fire it will gives the screen touch position. 
 
 When we receive the down finger position we try to convert this to a `GridHit` and store it as the `BeginTouchPosition`. When we receive that the finger is up at the given finger position we also calculate this to a `GridHit` called the `EndTouchGridPosition`. 
 
 As we descripted in the `Functional design` we have two options on how the player can interact with the grid. By clicking or by swiping. Now we have that we have the two grid hits we can see what the player wanted to do on the grid.
 
-**When the player use the click option** 
+**When the player use the click option**
 
 If the two grid hits are the same and if the `CurrentSelectedGridPosition` is equal to null. We know the player just wanted to select a grid position. In this case we store the `BeginTouchGridPosition` into the `CurrentSelectedGridPosition` and we ask the grid system to change the border color of the selected grid position. 
 
@@ -64,7 +74,8 @@ If the player now clicks on a different grid position it will look again if the 
 We calculate the new end position because we only allow the player to swap with a neighbor grid position. However because we make a phone game it will be hard for the player to be 100% precise. We gave the player some small tolerance within the end position calculations. This make sure that the player has a better experience. 
 
 #### Example end position calculation on click:
-As a small example imagine that you have `[0,0]` selected and want to move to `[0,1]`. The calculation will get the distance between the two grid positions. Lets say the value of the rawX (the finger screen touch x) is 2,1293f it will use `FloorToInt(rawX)` - `BeginGridPosition.x` so it returns 1. This will also be done for the y. if x and y are both above 1 it will counts as a diagonal move and this will be blocked. If one of the two is just one it just gives the begin grid position + the distance of the x or y depending on which one is 1. 
+
+As a small example imagine that you have `\[0,0]` selected and want to move to `\[0,1]`. The calculation will get the distance between the two grid positions. Lets say the value of the rawX (the finger screen touch x) is 2,1293f it will use `FloorToInt(rawX)` - `BeginGridPosition.x` so it returns 1. This will also be done for the y. if x and y are both above 1 it will counts as a diagonal move and this will be blocked. If one of the two is just one it just gives the begin grid position + the distance of the x or y depending on which one is 1. 
 
 Lets say that the `rawX = 3.263f` and the `tolerance = 0,4f`. This means the distance is 2. It will calculates the direction. This is done by doing `Mathf.Abs(deltaX) > Mathf.Abs(deltaY)` if this is true the rawY is set to the same value of begin grid position y and if false the x does this.
 
@@ -89,6 +100,7 @@ We calculate the ratio by putting the delta x and y in a `Mathf.Abs()` and see i
 We then just see if de delta is above 0 and then we add this value to the begin grid position x or y and make a new grid position.
 
 #### After the swap
+
 After the swap is validated and is done the `LevelGrid` ask the grid system to disable the highlight on the current selected, before the level grid resets the current selected grid position. 
 
 ## Match 3 system
@@ -99,9 +111,99 @@ As we made the grid system with DOD we also decided to make the match 3 system f
 
 We also want the match 3 have rules. As example the match rule. If a block profile does not have the rule it's never be able to match. This makes it so we can decide what block profile can do what.
 
-### Match3BlockProfile
-The `match3BlockProfile` is the data behind the match 3 block. The profile 
+### Match3BlockProfile and Match3BlockProfileContainer
 
+The `match3BlockProfile` is the data behind the match 3 block. those are scriptable objects. The profile hold the rule flags that the profile follows. It also holds a match effect. The `Match3BlockProfile` is used to compare two profiles. The comparison is used to see if they make a match.  
+
+The `Match3BlockContainer` is scriptable object that has an array of `Match3BlockProfiles` that can be in the level. The `LevelGrid` has a reference to the container. The container has one method that gets a random profile from the array. 
+
+### MatchEffects and MatchEffectChannels
+
+Every block profile can have a `MatchEffect`. We have a `base abstract class` that contains a method to activate the effect. All match effects need to inherit from this base class. At the moment we have two effects the attack effect and the double damage effect. 
+
+In the `MatchAttackEffect` scriptable objects we have a reference to a `BaseAttack` that will be given to the attack effect channel that will fire of a event. The `MatchDoubleDamageEffect` is almost the same as the attack the only difference is that has a multiplier float and a different effect channel reference.        
+
+We did not want other script to have access to all the public variables in the match effects directly, so we chose to use to use an `event channel design`. This is why we use a scriptable object that contains an event were other scripts can subscribe to. For example the `AttackListener` has a reference to the `MatchAttackEffectChannel` and subscribe to the `OnEventRaised` event. This event is called in a method called `Raise` and this is called by the match effect. By using this design pattern to make it much easier and cleaner to decouple systems.  
+
+### RuleFlag
+The `RuleFlag` is a scriptable object that just holds a string that we compare in the level grid when we try to certain actions.
+
+### MatchDetector and Match
+We use the `MatchDetector` to sperate the match detection logic. This class will be used by the `LevelGrid` to use the helper methods to see if a swap makes a match and to get a random `Match3BlockProfile` that does not make an instant match.
+
+We can look if there a match in two ways. One is to scan the whole board and the other is to look from a certain grid position.
+
+To check for all matches in the grid we get the grid and loop through it. It starts at [0,0] and firstly check upwards on the y in the grid after that looks at the right on the x in the grid. If the `Match3BlockProfiles` are the same and both have the match rule flag it will look at the next right neighbor and add to the `MatchLength` int. When the match length is bigger then 3 after in one of the loops comes to a point the next neighbor was not the same as the start grid position. We loop through a for loop and collect the matched grid positions. We add them to a `new matches` together with the first matched profile it's match effect. If we looped through all of the grid positions in the grid we return all the matches in a `HashSet`.
+
+For the match detection on a specific it works mostly the same. The only difference is that we just look left, right, up and down from the starting grid position. When there is more then 3 of the same profiles it returns true otherwise false. We use this to see if the player still has a possible match on the board.      
+
+### BlockVisualManager
+Because we use a DOD approach we wanted to also separate the visuals from the logic. The `BlockVisualManager` is the class that handles all the visuals inside the grid. 
+
+We make use of a object pool to have better performance when we handle the visuals. In the `Awake` we initialize the pool. We instantiate 25 of every type of block. This number is maybe bigger then we need per block, however this way we never have to add or remove blocks during runtime.
+
+The block visual manager can be ask to enable a new block or disable a current active block. We use 3 different `dictionaries` that we use to handle the visuals. 
+
+We have a dictionary that holds as the key a `Match3BlockVisual` and as value a `gameobject`. The gameobject is just a reference to the match3block prefab. This is used to see what type of block is connected to a specific match 3 block profile. 
+
+The second dictionary is the pool itself. The key is a `Match3BlockProfile` and then as the value we have a list of the visual blocks that are corresponded to that certain profile. It's a list because we always spawn 25 of them.
+
+The last dictionary is used to track all the active visual blocks on a specific `GridObject`. This is one of the more important dictionaries. When we try to move visuals on the grid we need to know which visual is linked to a specific grid object. Let say we swap [0,0] green block and [0,1] red block. The system can now know what instantiated block is on the given positions. We can just swap the data in de dictionary and also know where both of the visuals need to go in the world position.
+
+To move the visuals we use the [DoTween](https://dotween.demigiant.com/documentation.php) library. We could have made the moving logic ourself, however it would take extra time. With the DoTween we can have little effects not only on the blocks, but also on all the other game objects inside the game including UI.
+
+The `Grid actions` can ask this class to move the visuals by giving them the gridobjects that need to be moved. The methods are `async` this means we can wait till DoTween is done with moving the visuals. 
+
+We have 2 main methods to move the visuals. One that swap two grid objects and apply the tweens and wait for the last tween to finish before the logic continues. this one is used with the swap action.
+
+The other method returns a tween. It need the grid object grabs the linked visual and does not start the tween. This one is used by the collapse and fill action as we wanted to let all the blocks fall at the same time.
+ 
+### GridActions, GridActionParameters and GridActionProcessor
+First we had all the logic of the swap, match and collapse/fall in the `LevelGrid`. After a while we wanted to separate the logic as it became a god class. Now the system works with actions. For now the `GridActionProcessor` is just calling the execute action. We want to let the class also show us what type of action was activated and when so we can debug with this.
+
+We have 3 main actions:
+- Swap action
+- Match action
+- CollapseAndFill action
+
+Every action inherit the `base abstract action class`. This call has the virtual async execute method that will be called by the processor. Because we need different parameters for every action the base action accepts a `generic` for the parameters. This way we can always send the right parameters that the action needs.
+
+Every action has its own parameters for example the swap action has the following values:
+- The from and to grid objects
+- A tween speed
+- Callback action to the data swap method
+- Callback func to the visual swap method
+- Callback func to the get world position method  
+
+The `LevelGrid` handles the flow of the grid gameplay. When the level grid want to swap two grid objects it will create a new swap action with new swap action parameters. It also directly will define the parameters values. Depending on the action it will execute the action logic. The level grid waits till the action is complete before continuing it's own logic. If the action is complete it will continue in the flow of the grid.
+
+### Actions explanation:
+#### SwapAction:
+Responsible for swapping two grid objects in both the data layer and the visual layer.
+The action first updates the internal grid data and then animates the visual movement through the `BlockVisualManager`.
+     
+Main responsibilities:
+- Swap grid object data
+- Trigger visual movement
+- Wait for animation completion
+
+#### MatchAction
+
+Responsible for processing all detected matches on the board.
+The action will activate all the corresponding effects for every match, dispose all the match data through the `GridSystem`, and as last it will disable all the matched visuals through the `BlockVisualManager`.
+
+Main responsibilities:
+- Activate match effects
+- Remove matched blocks 
+
+### CollapseAndFillAction
+
+Responsible for collapsing and filling up the empty spots on the grid after the match. The action first updates the grid data and afterwards let all the visuals fall at the same time through the tweens we got from the `BlockVisualManager`.
+
+Main responsibilities:
+- Update the grid data
+- Set up all tweens for the collapsing blocks and spawned in blocks
+- Wait till all the animations are complete
 
 *** 
 
