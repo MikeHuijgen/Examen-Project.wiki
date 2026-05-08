@@ -35,7 +35,7 @@ The `LevelGrid` and the `GridSystem` are the main two script that make the grid 
 
 The `LevelGridData` is a scriptable object that holds certain data that is used for calculations in the grid and setup for the grid.
 
-(Picture van de LevelGridData)
+<img width="475" height="442" alt="image" src="https://github.com/user-attachments/assets/df2b91f7-8bef-405b-bab3-721fde37bd8c" />
 
 The `GridSystem` is a normal C# class that holds all the logic and truth for the internal system. This class holds the 2D grid array that holds all the `GridObjects`. The grid system also has many helper methods that the `LevelGrid` uses like:
 
