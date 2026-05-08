@@ -1,5 +1,3 @@
-Technical design doc
-
 ## Grid system
 
 ### Design behind it:
