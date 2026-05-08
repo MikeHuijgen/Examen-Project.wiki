@@ -543,3 +543,27 @@
 - Raphael: Looked and found sound effects.
 - Joshua: Practice Dutch exam and worked on the scene.
 </details>
+
+<details>
+  <summary>08/05/2026</summary>
+
+#### Stand-up Documentation:
+- Mike: Trying to finish on the technical design of match 3 system.
+- Jonas: Trying to finish the attack bar system.
+- Gerben: Working on the Enlish exames.
+- Keith: Finishing game over system. Updating the documentation for the game over system.
+- Lin: Going to implement the characteranimations and making documenation
+- Nica: Going to work on a progression screen.
+- Raphael: Looking for some more sound effects
+- Joshua: Working on documentation and helping other artist.
+
+#### Stand-down Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+</details>
