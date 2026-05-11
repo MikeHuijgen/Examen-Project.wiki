@@ -585,7 +585,7 @@
 #### Stand-down Documentation:
 - Mike: Implemented the animations fro the player and enemy. Also helped Gerben with the attack system. Worked on the reshuffle of the grid.
 - Jonas:
-- Gerben:
+- Gerben: Worked and did other school exams and worked/discussed on attack system with Mike
 - Keith:
 - Lin:
 - Nica:
