@@ -323,7 +323,7 @@ It works by calling the `SceneManager` and give it the number of the build. To m
 
 ### `GameOver`
 
-Add the start of the script the `_gameOverScreen` and the _VictoryScreen` are turned off. It turns it on when the `Ondeath` event gets invoke in the `HealthComponent.cs`.
+Add to the start of the script the `_gameOverScreen` and the `_VictoryScreen` are turned off. It turns it on when the `Ondeath` event gets invoked in the `HealthComponent.cs`.
 
 ### `OnGameOverChanel.cs`
 
