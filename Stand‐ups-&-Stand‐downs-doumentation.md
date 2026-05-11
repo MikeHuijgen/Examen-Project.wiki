@@ -565,7 +565,7 @@
 - Lin:
 - Nica:
 - Raphael:
-- Joshua:
+- Joshua:worked on vfx and documentation. 
 </details>
 
 ### Week 2
@@ -590,5 +590,5 @@
 - Lin:
 - Nica:
 - Raphael:
-- Joshua:
+- Joshua:worked on ui and documentation.
 </details>
