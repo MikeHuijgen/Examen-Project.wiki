@@ -583,7 +583,7 @@
 - Joshua: Updating the main screen and tutorial UI. 
 
 #### Stand-down Documentation:
-- Mike: 
+- Mike: Implemented the animations fro the player and enemy. Also helped Gerben with the attack system. Worked on the reshuffle of the grid.
 - Jonas:
 - Gerben:
 - Keith:
