@@ -309,6 +309,14 @@ If the game is `IsPaused` than an event `OnPauseStart` is invoked, which in turn
 
 But if it is not `IsPaused` the `pauzeMenu` is not active, while the event `OnPauseFinished` is called, which in turn calls again for a state from the `GameManager.cs`. The state that gets called is `ActiveGame` which is the normal state for `PauseMenu.cs`. What this state does is put the timeScale = 1, set the `_playerInput` active, and set the `musicScource` ignore to false.
 
+### `GameManager.cs`
+
+In here are the states for the `PauseMenu.cs` which consist of 2 classes. The classes are called `ActiveGame` and `FreezeGame`.
+
+What the  `ActiveGame` do is make sure that the `timeScale` is 1 and the `_playerInput` on is. The reason is that some of these other things may turn off, so by doing this, we make sure that the game keeps working normally. You can see it as the normal state before it is paused.
+
+The `FreexeGame` class is what pauses the game. This is done by turning the `timeScale` to 0 and putting the `_playerInput` off. Other than that, it also ignores the listener pause of the `musicScource so that it still can play when paused. The ignore gets put off in `ActiveGame` state.
+
 ### `SceneLoader.cs`
 
 This script is mostly used by buttons as a navigator to change scenes, with an example being the `PauseScreen` prefab.
