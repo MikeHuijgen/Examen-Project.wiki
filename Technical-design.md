@@ -321,11 +321,13 @@ It works by calling the `SceneManager` and give it the number of the build. To m
 ***
 ### `OnGameOverChanel.cs`
 
-It is a scriptable object that was made to turn off things. This is done by invoking an action event.
+It is a scriptable object that was made to turn off things when the player/enemy dies in `GameOver`. This is done by invoking an action event.
 
-How it is done in other scripts is by making a reference to the `OnGameOverChanel.cs` in the script named `channel`. As follows, you add in the `OnEnable` and `OnDisable` the `OngameOver` and turn `HandleGameOver` when the event is called.
+How it is done in other scripts is by making a reference to the `OnGameOverChanel.cs`, and calling the class `RaceEvent` in the script. In other scripts there are also references made to `OnGameOverChanel.cs` called `channel`. You add this to the `OnEnable` and `OnDisable` and make a call to `OngameOver` and turn `HandleGameOver`  on/off when the event is called. You can also see this done in the same method in the `CharacterInput.cs`.
 
-You can also see this done in the same method in the `CharacterInput.cs`.
+
+
+
 
 
 
