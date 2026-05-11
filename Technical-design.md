@@ -318,6 +318,14 @@ It works by calling the `SceneManager` and give it the number of the build. To m
 #### Functions
 
 - Easy navigator to transition scenes
+***
+### `OnGameOverChanel.cs`
+
+It is a scriptable object that was made to turn off things. This is done by invoking an action event.
+
+How it is done in other scripts is by making a reference to the `OnGameOverChanel.cs` in the script named `channel`. As follows, you add in the `OnEnable` and `OnDisable` the `OngameOver` and turn `HandleGameOver` when the event is called.
+
+You can also see this done in the same method in the `CharacterInput.cs`.
 
 
 
