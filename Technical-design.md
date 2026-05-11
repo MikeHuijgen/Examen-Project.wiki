@@ -319,6 +319,12 @@ It works by calling the `SceneManager` and give it the number of the build. To m
 
 - Easy navigator to transition scenes
 ***
+## GameOver systeem
+
+### `GameOver`
+
+Add the start of the script the `_gameOverScreen` and the _VictoryScreen` are turned off. It turns it on when the `Ondeath` event gets invoke in the `HealthComponent.cs`.
+
 ### `OnGameOverChanel.cs`
 
 It is a scriptable object that was made to turn off things when the player/enemy dies in `GameOver`. This is done by invoking an action event.
