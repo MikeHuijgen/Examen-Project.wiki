@@ -23,3 +23,4 @@
 - Test_Scene (Scenes)
 - A_Rock_Moving (Animations)
 - TestScript (Scripts)
+- SFX_Rock_Breaking (Audio)
