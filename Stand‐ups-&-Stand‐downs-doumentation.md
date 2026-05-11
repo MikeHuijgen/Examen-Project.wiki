@@ -567,3 +567,28 @@
 - Raphael:
 - Joshua:
 </details>
+
+### Week 2
+<details>
+  <summary>11/05/2026</summary>
+
+#### Stand-up Documentation:
+- Mike: Updating Trello. Going to work on the implementations of the animations. Helping the dev team. Making documentation. 
+- Jonas: Finishing the bar attack system. Updating Trello. 
+- Gerben: Going to do English exames. Working on the double damage system.
+- Keith: Creating documenation for the game over system and making the health bar disable when the player dies.
+- Lin: Stand by for fixing animations. Updating Trello.
+- Nica: Screenshot discrord for school. Working on documentation. Updating Trello.
+- Raphael: Finding the music for the game. Updating Trello. 
+- Joshua: Updating the main screen and tutorial UI. 
+
+#### Stand-down Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+</details>
