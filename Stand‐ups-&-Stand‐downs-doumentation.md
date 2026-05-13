@@ -575,22 +575,22 @@
 #### Stand-up Documentation:
 - Mike: Updating Trello. Going to work on the implementations of the animations. Helping the dev team. Making documentation. 
 - Jonas: Finishing the bar attack system. Updating Trello. 
-- Gerben: Going to do English exames. Working on the double damage system.
-- Keith: Creating documenation for the game over system and making the health bar disable when the player dies.
+- Gerben: Going to do English exams. Working on the double damage system.
+- Keith: Creating documentation for the game over system and making the health bar disable when the player dies.
 - Lin: Stand by for fixing animations. Updating Trello.
-- Nica: Screenshot discrord for school. Working on documentation. Updating Trello.
+- Nica: Screenshot Discord for school. Working on documentation. Updating Trello.
 - Raphael: Finding the music for the game. Updating Trello. 
 - Joshua: Updating the main screen and tutorial UI. 
 
 #### Stand-down Documentation:
-- Mike: Implemented the animations fro the player and enemy. Also helped Gerben with the attack system. Worked on the reshuffle of the grid.
+- Mike: Implemented the animations from the player and enemy. Also helped Gerben with the attack system. Worked on the reshuffle of the grid.
 - Jonas:
 - Gerben: Worked and did other school exams and worked/discussed on attack system with Mike
 - Keith:
 - Lin:
 - Nica: Screenshot discord for the documentation. Help Joshua with the UI of the start screen (adjusting) find sounds with Raphael.
 - Raphael: Finding the last sounds and putting them in unity.
-- Joshua:worked on ui and documentation.
+- Joshua: Worked on UI and documentation.
 </details>
 
 <details>
