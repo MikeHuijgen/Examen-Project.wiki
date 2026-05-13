@@ -373,7 +373,7 @@
 - Keith: Working on the end screen and will testing it. Also going to work on some documentation.
 - Lin: Going to do the Dutch exames. Working on the rough animations for the player and character.
 - Nica: Implementing the new stones in Unity and going to work on the grid visuals.
-- Raphael: Starting on the partical effects for the breaking blocks effects. Updating Trello
+- Raphael: Starting on the particle effects for the breaking blocks effects. Updating Trello
 - Joshua: Updating Trello. Starting to work on some research for visual effects. Implementing a model of wanted poster.
 
 #### Stand-down Documentation:
@@ -383,8 +383,8 @@
 - Keith: Worked on the game over screen and the system. Also started with some game manager to manage the game state.
 - Lin: Made documentation and animations for the player and enemy.
 - Nica: Finished the game over screen. Tumble weed texture for Raphael. Made the logo for the main screen.
-- Raphael: Made the partical for the broken blocks
-- Joshua: Added some props for the main scene. Updated Trello with a new userstory. Working on particals
+- Raphael: Made the particle for the broken blocks
+- Joshua: Added some props for the main scene. Updated Trello with a new userstory. Working on particle
 </details>
 
 <details>
@@ -392,12 +392,12 @@
 
 #### Stand-up Documentation:
 - Mike: Going to discuss with the dev team my idea on the action system for the match 3 blocks to make it more flexible. If its good then I will start developing it. 
-- Jonas: Going to do his Dutch exames so he is going to prepare for that. After that finishing the combo counter
+- Jonas: Going to do his Dutch exams so he is going to prepare for that. After that finishing the combo counter
 - Gerben: Making some documentation for the attack system.
-- Keith: Going to work on th event system for the pause menu.
+- Keith: Going to work on the event system for the pause menu.
 - Lin: Working on the animations and making some documentation.
 - Nica: Finishing the logo of the start screen. 
-- Raphael: Finishing the block break VFX. Going to work on the indencation of the enemy attack VFX.
+- Raphael: Finishing the block break VFX. Going to work on the indication of the enemy attack VFX.
 - Joshua: went to the Playgrounds event.
 
 #### Stand-down Documentation:
