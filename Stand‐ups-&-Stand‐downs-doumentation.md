@@ -210,7 +210,7 @@
 - Joshua: Finishing the block out and implementing it in Unity. Also going to make some textures for the wallpaper for on the walls.
 
 #### Stand-down Documentation:
-- Mike: Made it so that the game starts without an direct match and when you match a block they will be destory.
+- Mike: Made it so that the game starts without an direct match and when you match a block they will be destroyed.
 - Jonas: Researched the audio system and took notes
 - Gerben: Created the attack system. The enemy does random attacks
 - Keith: Started working on the pause screen, still in progress
