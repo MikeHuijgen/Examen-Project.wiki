@@ -69,7 +69,7 @@
 - Lin:  Finished Character Thumbnails 
 - Nica:  Made Style boards and mood Boards. Mostly finished on style guide 
 - Raphael:  Inspiration Board, Assets List, Table Thumbnails
-- Joshua:  Worked on powerpoint. Worked on envirement and worked on the 3 in a row tiles 
+- Joshua:  Worked on powerpoint. Worked on environment and worked on the 3 in a row tiles 
 </details>
 
 ### Week 2
