@@ -259,21 +259,21 @@
 - Joshua: Fixing the naming conventions. Working on the lights and camera. Updating Trello and working on the presentation.
 
 #### Stand-down Documentation:
-- Mike: Made the match 3 work with an object pool. Made the game work on 120 fps on my phone. Put all the right models as graphics for the blocks. Added the tiles and made the click work again with a highlight. Fixed some bugs with Github. Optimized my code.
-- Jonas: Finished the audio system and merged it with develop. Also started with teh presentation for friday.
-- Gerben: Made the attack system work with the opponent and the player. Also optimatized the script.
+- Mike: Made the match 3 work with an object pool. Made the game work on 120 fps on my phone. Put all the right models as graphics for the blocks. Added the tiles and made the click work again with a highlight. Fixed some bugs with GitHub. Optimized my code.
+- Jonas: Finished the audio system and merged it with develop. Also started with the presentation for Friday.
+- Gerben: Made the attack system work with the opponent and the player. Also optimized the script.
 - Keith: Worked on the pause screen and fixed some input bugs.
 - Lin: Finished the player character and the enemy is almost done only the hands are missing.
 - Nica: Fixed some naming conventions. Put the tiles in Unity. Made 5 mock ups for the start screen.
 - Raphael: Made four bottles and wanted picture. 
-- Joshua: Updated Trello. Reworked the lighting now it works how we want it to work. Made some mock ups with the characters inside the saloon to see how it will loks like.
+- Joshua: Updated Trello. Reworked the lighting now it works how we want it to work. Made some mock ups with the characters inside the saloon to see how it will looks like.
 </details>
 
 <details>
   <summary>09/04/2026</summary>
 
 #### Stand-up Documentation:
-- Mike: Making a user test with Raphael. Making a GIF for Nica's documentation. If there is time I start with my documenattion.
+- Mike: Making a user test with Raphael. Making a GIF for Nica's documentation. If there is time I start with my documentation.
 - Jonas: Working on the powerpoint for the sprint 1 presentation.
 - Gerben: Sick
 - Keith: Working on some issues he had with Github and working on the merge and test with the grid system.
