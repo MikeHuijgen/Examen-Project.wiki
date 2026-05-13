@@ -290,24 +290,35 @@ Supports player reaction to enemy attacks.
 ### Purpose: 
 Give the Player the option to navigate while the game is ongoing.
 
-### Input/Trigger
+### Input/Trigger:
 Pause Button
 
-### UI Elements
+### UI Elements:
 - Pause Button: when this button gets press the pause menu can be put active and inactive.
-- Pause screen: Navigator for the player .
+- Pause screen: Navigator for the player to quit or restart the game .
 
 ### States:
-- Freeze Time: Pause the Gameplay with the exception of audio.
+- Freeze Time: Pause the GamePlay with exeption of audio.
 - Active Game: Normal state when not paused.
 
-### What will the player see
+### What will the player see:
 - Button in the top screen
 - While pause screen is active it will see all other UI stop.
 - Pause Screen in the middle of screen.
 - Navigations buttons in the Pause screen, that can Stop, Restart, Close the game.
 
-## Game Over Screen (Middle Screen)
+## GameOver Screen (Middle Screen)
+
+### Purpose: 
+To show when the game over and to show if the Player wins/lose the game.
+
+### Input/Trigger:
+If the Player/Enemy Health is equel or below 0.
+
+### UI Elements
+-Win Screen: Shows that the player has won the game.
+-Lose Screen: Shows that the player has losed the game.
+-Buttons: A navigator the Player in the Win/Lose Screen that lets the player quit or restard the game.
 
 ## Level Outcome UI
 
