@@ -300,14 +300,14 @@
 - Everyone: We looked at the presentation and prepare for the sprint review. After that we will look at all the feedback and make a new sprint planning.  
 
 #### Stand-down Documentation:
-- Mike: Wrote all the feedback we had into the git wiki. Talked with Ramses (CLient) about the grid system.
-- Jonas: Talked with Ramses (CLient) about the project. Planned tasks for next sprint.
+- Mike: Wrote all the feedback we had into the git wiki. Talked with Ramses (Client) about the grid system.
+- Jonas: Talked with Ramses (Client) about the project. Planned tasks for next sprint.
 - Gerben: Refactored the attack system.
 - Keith: Created the start screen.
-- Lin: Finsished the textures for the character models.
-- Nica: Revamped all the tiles an block with the given feedback.
+- Lin: Finished the textures for the character models.
+- Nica: Revamped all the tiles and block with the given feedback.
 - Raphael: Textured the chair and the stool.
-- Joshua: Made the compisition work with the scene on the phone. Made some post processing.
+- Joshua: Made the composition work with the scene on the phone. Made some post processing.
 - Everyone: We had the sprint review and collected all the feedback. After we did the sprint review we discuss all the feedback and made a new planning for spint 2. We talked with our Client and talked with him about the project.
 </details>
 
