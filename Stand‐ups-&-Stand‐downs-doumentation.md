@@ -564,7 +564,7 @@
 - Keith:
 - Lin:
 - Nica:
-- Raphael:
+- Raphael:Looking for sounds for the game.
 - Joshua:worked on vfx and documentation. 
 </details>
 
@@ -589,7 +589,7 @@
 - Keith:
 - Lin:
 - Nica: Screenshot discord for the documentation. Help Joshua with the UI of the start screen (adjusting) find sounds with Raphael.
-- Raphael:
+- Raphael: Finding the last sounds and putting them in unity.
 - Joshua:worked on ui and documentation.
 </details>
 
