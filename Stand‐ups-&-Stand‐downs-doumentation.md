@@ -30,9 +30,9 @@
 
 #### Stand-up Documentation:
 - Mike: Sick 
-- Jonas: Prep for english exam and updating funcional design
+- Jonas: Prep for English exam and updating functional design
 - Gerben: Working on Dutch exam and doing some punch mechanic designing with Jonas 
-- Keith: updating funcional design 
+- Keith: updating functional design 
 - Lin: Making Art concepts and moodboards 
 - Nica: Making Art concepts and moodboards 
 - Raphael: Making Art concepts and moodboards 
@@ -41,12 +41,12 @@
 #### Stand-down Documentation:
 - Mike: Sick 
 - Jonas: Changed functional design about player, Started coding a bit on the player character 
-- Gerben: Worked on preps for school exams, and taked about ideas for combat system with Jonas
+- Gerben: Worked on preps for school exams, and talked about ideas for combat system with Jonas
 - Keith: Worked in technical and functional design, Started working on health system 
-- Lin: Made color board and moodboard concepts 
+- Lin: Made colour board and moodboard concepts 
 - Nica: Finished Style guide and made a template for the art sheets
 - Raphael: Worked on Style guide, And worked on texture mockup 
-- Joshua: Worked on style guide, drew background of bar envirement 
+- Joshua: Worked on style guide, drew background of bar environement 
 </details>
 <details>
   <summary>20/03/2026</summary>
@@ -65,11 +65,11 @@
 - Mike:  Sick
 - Jonas:  Designed Battle System with Gerben and mostly finished dodge system 
 - Gerben: Designed Battle System with Jonas and Started on Class Diagram 
-- Keith:  Artsen Bezoek 
+- Keith:  Artsen visit
 - Lin:  Finished Character Thumbnails 
 - Nica:  Made Style boards and mood Boards. Mostly finished on style guide 
-- Raphael:  Ispiration Board, Assets List, Table Thumbnails
-- Joshua:  Worked on powerpoint. Worked on envirement and worken on the 3 in a row tiles 
+- Raphael:  Inspiration Board, Assets List, Table Thumbnails
+- Joshua:  Worked on powerpoint. Worked on envirement and worked on the 3 in a row tiles 
 </details>
 
 ### Week 2
@@ -77,12 +77,12 @@
   <summary>23/03/2026</summary>
 
 #### Stand-up Documentation:
-- Mike: Going to make the basic grid system with debug elements and helping Keith for abit with the health system 
+- Mike: Going to make the basic grid system with debug elements and helping Keith for a bit with the health system 
 - Jonas:  Going to work on the planning and working on the player 
 - Gerben:  Creating the class diagram for the upperscreen gameplay and going to work on the randomize attack pattern for the enemy 
 - Keith:  Going to look and work on the health system and bar and going to document it 
 - Lin:  Starting with the character design and the enemy 
-- Nica:  Going to work on the style guide and taliing with the artists about what type of assets are needed 
+- Nica:  Going to work on the style guide and talking with the artists about what type of assets are needed 
 - Raphael:  Making thumbnails for the table 
 - Joshua:  Going to look at the feedback the client gave 
 
@@ -92,8 +92,8 @@
 - Gerben: Made the class diagram for the attacking. Started with the scriptable objects in Unity 
 - Keith: Pair programmed the health component. Made a gradiant. 
 - Lin:  Made some drawings of the player and the enemy. 
-- Nica:  Finished the style guide. Talked with the artists for the assests list. 
-- Raphael:  Made the table thumbnail and put it on a poll on Discrod. 
+- Nica:  Finished the style guide. Talked with the artists for the assets list. 
+- Raphael:  Made the table thumbnail and put it on a poll on Discord. 
 - Joshua:  Worked with the feedback the client gave. Worked on the assets list. Begin on the environment lighting and style. 
 </details>
 
@@ -102,23 +102,23 @@
 
 #### Stand-up Documentation:
 - Mike: Going to finish on the last features of the basic grid system. Also going to update the technical and functional design for the grid system. 
-- Jonas: Going to finsih the dodge system. Also going to update the techincal and functional design for the dodge.
+- Jonas: Going to finish the dodge system. Also going to update the technical and functional design for the dodge.
 - Gerben: Sick
-- Keith: Going to work on a dealy for the health slider. Also going to update the techincal and functional design for the health system.
+- Keith: Going to work on a dealy for the health slider. Also going to update the technical and functional design for the health system.
 - Lin: Continue to work on the player character and enemy.
 - Nica: Starting to work on the game layout so we know where everything will be positioned in the game.
 - Raphael: Making thumbnail of the bar.
-- Joshua: I am gonna implement the environment blockout into Unity. I wil start working on the environment trim sheet. And I wil do a paint over of the blockout I made.
+- Joshua: Implement the environment blockout into Unity. Start working on the environment trim sheet.aswell as a paint over of the blockout 
 
 #### Stand-down Documentation:
 - Mike: Finished all the basic functions of the grid system but one and that one is almost done. Also made the grid now work with 3D visuals. Helped Keith with the health system.
-- Jonas: Fixed the temp aniamtions for the player dogde. 
+- Jonas: Fixed the temp animations for the player dodge. 
 - Gerben: Sick
 - Keith: Worked on the health system. Also updated trello. Updated the technical design.
-- Lin: Made some drawings for the player character and research the markted
+- Lin: Made some drawings for the player character and research the market
 - Nica: Created some concepts for the layout of the game. Same as Lin and documented some feedback.
-- Raphael: Created the bar thumbnail and the cabin for behind the bar. Researched for the markted.
-- Joshua: I worked on the trimsheet today, i struggeld a lot with getting it right. it took a lot of my time.
+- Raphael: Created the bar thumbnail and the cabin for behind the bar. Researched for the market
+- Joshua: I worked on the trimsheet today, I struggled a lot with getting it right. it took a lot of my time.
 </details>
 
 <details>
@@ -128,21 +128,21 @@
 - Mike: Going to do my English examen and will fix the bug with the click mechanic for swapping grid objects
 - Jonas: Working on documentation and the last features for the dodge
 - Gerben: Sick
-- Keith: Finishing the health component and resolving feebcak I got from Mike
+- Keith: Finishing the health component and resolving feedback I got from Mike
 - Lin: Going to work on the character design and coloring
-- Nica: Wroting documentation for the prototype, the feedback and personal artsheet. Working with the artist what we need for the whole game.
-- Raphael: Going to do my English examen. Working on the markted research. traget research
-- Joshua: 
+- Nica: Writing documentation for the prototype, the feedback and personal artsheet. Working with the artist what we need for the whole game.
+- Raphael: Going to do my English examen. Working on the market research. target audience research
+- Joshua: sick
 
 #### Stand-down Documentation:
 - Mike: Finished the basic grid system and fixed the click mechanic bug. Made a pull request for this branch. Helped Keith with the last fixes for the health component
-- Jonas: 
+- Jonas: had to leave for appointment halfway through the day
 - Gerben: Sick
-- Keith: Updated the functional design and finsihed the full health conponent. Merged with develop
+- Keith: Updated the functional design and finished the full health conponent. Merged with develop
 - Lin: Worked on the character design and coloring
 - Nica: Wrote documentation for the prototype, the feedback and personal artsheet. Worked with the artist what we need for the whole game.
-- Raphael: Did my English examen. Worked on the markted research and traget research.
-- Joshua:
+- Raphael: Did my English examen. Worked on the market research and target audience research.
+- Joshua: sick
 </details>
 
 <details>
@@ -164,7 +164,7 @@
 - Gerben: Sick
 - Keith: Talked with the team about the sprint planning. Worked on the health system functional design
 - Lin: Researched with other students what kind of enemy and player color they like. Wrote documentation for the art.
-- Nica: Worked on the marketing docu and doucmentation. Planned the tasks for the artist and devided the tasks for the props. Wote some feedback from other students.
+- Nica: Worked on the marketing document and documentation. Planned the tasks for the artist and divided the tasks for the props. Wrote some feedback from other students.
 - Raphael: Created the last thumbnails for the environment. Usertest together with Mike with other students for the swiping mechanic how it feels and what feedback they had.
 - Joshua: Wrote documentation for the art examen. Made a little checklist for the artists. 
 </details>
