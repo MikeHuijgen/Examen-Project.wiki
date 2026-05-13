@@ -224,7 +224,7 @@
   <summary>02/04/2026 Working from home</summary>
 
 #### Stand-up Documentation:
-- Mike: Going to make the gravity work after you made a match and also try to make it so it checks the whole board for matches and destory them as well because we have a full game loop after that.
+- Mike: Going to make the gravity work after you made a match and also try to make it so it checks the whole board for matches and destroy them as well because we have a full game loop after that.
 - Jonas: Going to work on the first prototype of the audio system.
 - Gerben: Making the attack system work with the health system. And making some test to see if it works.
 - Keith: Testing the pause screen and research of how we can disable the input map.
