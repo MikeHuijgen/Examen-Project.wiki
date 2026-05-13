@@ -126,24 +126,6 @@ There are a couple steps that will take place after the player has matched block
 - It will check if the board still has at least one possible move left. If this is not the case the board will reshuffle
 - If there are no matches left and there are still possible matches the player can interact again with the board
 
-## Opponent Behaviour System
-
-### Purpose:
-Creates pressure and danger. Designed to interrupts the player’s attacking flow.
-
-### Input / Trigger:
-Randomised timed intervals.
-
-### Behaviour:
-- Picks a Random out of 3 attacks
-- Warning indicator appears before attack
-- Red gradient shows direction of incoming attack
-- Audio cue signals danger
-
-### Outcome:
-- Forces player to react (dodge)
-- If ignored → triggers penalty → damages player
-
 ## Dodge Mechanic
 
 ### Purpose:
@@ -158,7 +140,7 @@ Player swipes on the screen
 
 ### Outcome:
 - Success: No damage taken
-- Failure: Player is hit and penalized
+- Failure: Player is hit and paralyzed
 
 
 ## Health System
