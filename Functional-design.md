@@ -307,6 +307,8 @@ Pause Button
 - Pause Screen in the middle of screen.
 - Navigations buttons in the Pause screen, that can Stop, Restart, Close the game.
 
+## GameOver Screen (Middle Screen)
+
 ## Level Outcome UI
 
 ### Purpose:
