@@ -127,23 +127,23 @@ There are a couple steps that will take place after the player has matched block
 - It will check if the board still has at least one possible move left. If this is not the case the board will reshuffle
 - If there are no matches left and there are still possible matches the player can interact again with the board
 
-## Enemy Attack System
+## Opponent Behaviour System
 
 ### Purpose:
-Creates pressure and interrupts the player’s flow.
+Creates pressure and danger. Designed to interrupts the player’s attacking flow.
 
 ### Input / Trigger:
-Timed intervals or enemy behaviour patterns
+Randomised timed intervals.
 
 ### Behaviour:
+- Picks a Random out of 3 attacks
 - Warning indicator appears before attack
 - Red gradient shows direction of incoming attack
 - Audio cue signals danger
 
 ### Outcome:
 - Forces player to react (dodge)
-- If ignored → triggers penalty
-
+- If ignored → triggers penalty → damages player
 
 ## Dodge Mechanic
 
