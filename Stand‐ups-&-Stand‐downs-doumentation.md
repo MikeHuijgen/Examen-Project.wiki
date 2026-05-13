@@ -500,23 +500,23 @@
   <summary>06/05/2026</summary>
 
 #### Stand-up Documentation:
-- Mike: Working on documentaion for the wiki (Sprint review, planning and retro). Helping Keith with the UI scaling and explaining how the attack work with the grid system.
+- Mike: Working on documentation for the wiki (Sprint review, planning and retro). Helping Keith with the UI scaling and explaining how the attack work with the grid system.
 - Jonas: Working on the attack bar system. To make more time pressure. 
 - Gerben: Going to look through the github wiki and working with Jonas on the attack system.
 - Keith: Working on the pause menu and the game over logic for the animations. Mike is going to help with the scaling
-- Lin: 
+- Lin: working from home because of migraine. 
 - Nica: Working on the UI. 9 slice the start screen and the tutorial. Working on the style guide and some other documentation on the wiki.
 - Raphael: Checking the naming convention and looking for sounds.
 - Joshua: Working on documentation. Finishing the main scene. Working on the last vfx.
 
 #### Stand-down Documentation:
 - Mike: Helped Keith with the pause menu and the channel design pattern for the game over system. Also made the sprint planning, retro and the review documentation in the wiki. Also updated the functional design for the grid system and the match 3 system.
-- Jonas: Implemented the new dodge input. Updated the scene environment and updated the warning indencation.
+- Jonas: Implemented the new dodge input. Updated the scene environment and updated the warning indication.
 - Gerben: Fixed some of the github documentation. Worked on the attack system.
 - Keith: Fixed the scale with the pause screen and merged it with develop. Started with the game over channel design for the game over system.
-- Lin:
+- Lin: working from home because of migraine. 
 - Nica: Exported UI for the tutorial screen. Finished the style guide and worked on documentation. 
-- Raphael: Learned adome addistion. Helped Jonas with the UI shader.
+- Raphael: Learned Adobe Audition. Helped Jonas with the UI shader.
 - Joshua: Made VFX. Updated the main scene and fixed the lighting. Worked on the documentation.
 </details>
 
@@ -528,7 +528,7 @@
 - Jonas: Working on the attack bar system and working on the polishing main scene.
 - Gerben: Working on the attack system. Creating documentation for the attack system.
 - Keith: Working on the game over channel system with the scriptable object.
-- Lin:
+- Lin: working from home because of migraine. 
 - Nica: Helping Raphael with finding SFX
 - Raphael: Looking for SFX
 - Joshua: Working on Dutch exames. Checking for if the characters are done.
@@ -538,8 +538,8 @@
 - Jonas: Worked on the attack bar system. 
 - Gerben: Made the queue system for the attack system.
 - Keith: Worked on the game over screen and the system that makes the other scripts know that they need to stop with there logic.
-- Lin:
-- Nica: Made the UI for the dogde buttons and created a readme for Github.
+- Lin: working from home because of migraine. 
+- Nica: Made the UI for the dodgde buttons and created a readme for Github.
 - Raphael: Looked and found sound effects.
 - Joshua: Practice Dutch exam and worked on the scene.
 </details>
@@ -550,7 +550,7 @@
 #### Stand-up Documentation:
 - Mike: Trying to finish on the technical design of match 3 system.
 - Jonas: Trying to finish the attack bar system.
-- Gerben: Working on the Enlish exames.
+- Gerben: Working on the English exames.
 - Keith: Finishing game over system. Updating the documentation for the game over system.
 - Lin: Going to implement the character animations and making documenation
 - Nica: Going to work on a progression screen.
@@ -563,7 +563,7 @@
 - Gerben:
 - Keith:
 - Lin:
-- Nica:
+- Nica: finished mockup for progression screen.
 - Raphael:Looking for sounds for the game.
 - Joshua:worked on vfx and documentation. 
 </details>
