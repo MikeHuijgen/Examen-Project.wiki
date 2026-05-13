@@ -597,14 +597,14 @@
   <summary>13/05/2026</summary>
 
 #### Stand-up Documentation:
-- Mike: 
-- Jonas:
-- Gerben:
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Mike: Working on the reshuffle when hit function. Looking at documentation on the wiki about the grid system and fixing spelling mistakes. Helping Gerben with the attack system.
+- Jonas: Making the shadows work on the phone. Creating a pull request for the energy bar. Playtesting the game
+- Gerben: Fixing the attack queue and the double damage.
+- Keith: Updating the functional design and helping playtesting.
+- Lin: Making documenation.
+- Nica: Implementing the new buttons. Updating Trello. Working on documentation.
+- Raphael: Implementing the sounds in the game with the sound system.
+- Joshua: Helping Nica with the buttons and working on his own documentation for school. 
 
 #### Stand-down Documentation:
 - Mike: 
