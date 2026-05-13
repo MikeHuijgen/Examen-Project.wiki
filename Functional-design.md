@@ -16,23 +16,22 @@ Match Stones (Player Action)
 
 Deal Damage
 - Matched stones convert into attacks
-- Enemy takes damage based on match quality/quantity
+- Enemy takes damage based on selected attack
 - Visual and audio feedback confirms hits
 
 Enemy Behaviour / Pressure
 - Enemy prepares attacks at intervals
-- Warning indicator appears (visual + sound)
+- Warning indicator appears
 - Red gradient shows attack direction on the grid
 
 Player Reaction (Dodge Mechanic)
-- Player must swipe away from the incoming direction
-- Successful dodge avoids damage
+- Player must dodge away from the indicators using the bottom buttons
+- Successful dodge avoids damage getting hit by the opponent
 
 Failure State (Hit Penalty)
 If player fails to dodge:
    - Grid is shuffled
-   - Player loses positioning/progress
-   - Player takes damage (if applicable)
+   - Player loses attack progress
 
 Loop Continuation
 - Player continues matching stones while reacting to enemy attacks
@@ -40,22 +39,22 @@ Loop Continuation
 
 End Condition
 Win: Enemy health reaches zero
-Lose: Player health reaches zero or too many failed dodges
-
+Lose: Player health reaches zero
 ***
 
 # Game Systems #
 
 ## Combat System
 
-The player has five attacks, jab, uppercut, kick, down smash and a multiplier. 
+The player has five attacks: Jab, Uppercut, Kick, Down smash, and Multiplier (doubles damage on next attack).
+The opponent has 3 attacks: Left punch, Right punch, and Up punch.
 
 ### Purpose:
 Handles the fight between the player and the enemy.
 
 ### Input/Trigger:
 - Player matches stones in the grid
-- Enemy attack events
+- Enemy attacks at random time intervals
 
 ### Behaviour:
 - Player attacks are triggered by successful matches
