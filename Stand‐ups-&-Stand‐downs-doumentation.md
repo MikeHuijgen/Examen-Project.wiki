@@ -592,3 +592,27 @@
 - Raphael:
 - Joshua:worked on ui and documentation.
 </details>
+
+<details>
+  <summary>13/05/2026</summary>
+
+#### Stand-up Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+
+#### Stand-down Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+</details>
