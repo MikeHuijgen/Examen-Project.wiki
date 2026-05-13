@@ -280,6 +280,25 @@ The `_currentHealth` also gets subtracted in the method `TakeDamage`. It checks 
 
 It also updates the `healthBar`'s `_currentHealth` and `maxHealth` by giving a call to `UpdateHealthUI`.
 
+### Flow of how the HealthComponent is set up:
+```mermaid
+flowchart TD
+
+    A[HealthComponent] --> B[currentHealty is equal to maxHealth]
+    B --> C[TakkenDamage]
+    C --> D[check if currentHealth is equal to 0]
+
+    D -- Yes --> F[Stop TakkenDamage]
+
+    D -- No --> G[currentHealth gets dammage and value gets lower of currenthealth]
+    G --> H[Invoke the OnTakeDamage]
+    H --> I[Update the UpdateHealthUI of the HealthBar]
+    I --> J[Check if the currentHealth is equal or below 0]
+
+    J -- Yes --> K[Start the Ondead Event and put the current health to 0]
+    J -- No --> B
+```
+
 ### `HealthBar.cs`
 
 In here the slider consists of 2, the `delaySlider` which  gets its values from the main slider `healthSlider` which gets its values from `HealthComponent.cs`.
