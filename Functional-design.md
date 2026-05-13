@@ -316,9 +316,15 @@ To show when the game over and to show if the Player wins/lose the game.
 If the Player/Enemy Health is equel or below 0.
 
 ### UI Elements
--Win Screen: Shows that the player has won the game.
--Lose Screen: Shows that the player has losed the game.
--Buttons: A navigator the Player in the Win/Lose Screen that lets the player quit or restard the game.
+- Win Screen: Shows that the player has won the game.
+- Lose Screen: Shows that the player has losed the game.
+- Buttons: A navigator the Player in the Win/Lose Screen that lets the player quit or restard the game.
+
+
+### What happends when player win/lose game:
+- Input gets turn off the game play so that the player/Enemy can no longer continue
+- Health bars gets turned off in the UI.
+- Lose/Win screen get turned on.
 
 ## Level Outcome UI
 
