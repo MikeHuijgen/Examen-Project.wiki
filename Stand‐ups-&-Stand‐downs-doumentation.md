@@ -612,7 +612,7 @@
 - Gerben:
 - Keith:
 - Lin:
-- Nica:
+- Nica: Add the new dodge buttons in the game for Jonas. Make 5 new UI for the attack meter in the game. (design 5) checked for spelling mistakes in the Github (scrum conventions, standup and standdowns). Updating my own documentation.
 - Raphael:
 - Joshua:
 </details>
