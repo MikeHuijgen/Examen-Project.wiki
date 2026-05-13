@@ -287,44 +287,44 @@ Supports player reaction to enemy attacks.
 
 ## Pause Screen (Middle Screen)
 
-### Purpose: 
-Give the Player the option to navigate while the game is ongoing.
+#### Purpose: 
+Give the player the option to navigate while the game is ongoing.
 
-### Input/Trigger:
+#### Input/Trigger:
 Pause Button
 
 ### UI Elements:
-- Pause Button: when this button gets press the pause menu can be put active and inactive.
-- Pause screen: Navigator for the player to quit or restart the game .
+- Pause Button: When this button gets pressed, the pause menu can be made active and inactive.
+- Pause screen: Navigator for the player to quit or restart the game.
 
-### States:
-- Freeze Time: Pause the GamePlay with exeption of audio.
+#### States:
+- Freeze Time: Pause the gameplay with the exception of audio.
 - Active Game: Normal state when not paused.
 
-### What will the player see:
+#### What will the player see:
+
 - Button in the top screen
-- While pause screen is active it will see all other UI stop.
-- Pause Screen in the middle of screen.
-- Navigations buttons in the Pause screen, that can Stop, Restart, Close the game.
+- While the pause screen is active, it will see all other UI stop.
+- Pause screen in the middle of the screen.
+- Navigation buttons in the pause screen that can stop, restart, and close the game.
 
 ## GameOver Screen (Middle Screen)
 
-### Purpose: 
-To show when the game over and to show if the Player wins/lose the game.
+#### Purpose: 
+To show when the game is over, and also to show if the player wins/loses the game.
 
-### Input/Trigger:
-If the Player/Enemy Health is equel or below 0.
+#### Input/Trigger:
+If the player/enemy health is equal to or below 0.
 
-### UI Elements
+#### UI Elements
 - Win Screen: Shows that the player has won the game.
-- Lose Screen: Shows that the player has losed the game.
-- Buttons: A navigator the Player in the Win/Lose Screen that lets the player quit or restard the game.
+- Lose Screen: Shows that the player has lost the game.
+- Buttons: Navigators for the player in the Win/Lose screen that let the player quit or restart the game.
 
-
-### What happends when player win/lose game:
-- Input gets turn off the game play so that the player/Enemy can no longer continue
-- Health bars gets turned off in the UI.
-- Lose/Win screen get turned on.
+#### What happens when a player wins/loses a game:
+- Input gets turned off the gameplay so that the player/enemy can no longer continue.
+- Health bars get turned off in the UI.
+- The lose/win screen gets turned on.
 
 ## Level Outcome UI
 
