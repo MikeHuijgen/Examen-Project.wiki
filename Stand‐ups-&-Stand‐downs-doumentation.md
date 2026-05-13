@@ -588,7 +588,7 @@
 - Gerben: Worked and did other school exams and worked/discussed on attack system with Mike
 - Keith:
 - Lin:
-- Nica:
+- Nica: Screenshot discord for the documentation. Help Joshua with the UI of the start screen (adjusting) find sounds with Raphael.
 - Raphael:
 - Joshua:worked on ui and documentation.
 </details>
