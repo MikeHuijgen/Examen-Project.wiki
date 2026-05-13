@@ -188,10 +188,10 @@
 - Mike: Worked on the beginning of the check for a match. 
 - Jonas: Finished the swipe input for the dodge. Is on pull request. 
 - Gerben: Worked further on the enemy attack.
-- Keith: Finsihed the technical design. Started on the start, pause and end screen.
+- Keith: Finished the technical design. Started on the start, pause and end screen.
 - Lin: Made the art sheet for the enemy character.
 - Nica: Made all the thumbnails for every prop model. Made art sheets for all thumbnails.
-- Raphael: Tried! to help Nica.
+- Raphael: Tried to help Nica.
 - Joshua: Made the art sheet for the final environment.
 - Everyone: Planned what everyone will do this week at home.
 </details>
@@ -204,10 +204,10 @@
 - Jonas: Going to research for the audio system and starting to develop it.
 - Gerben: Going to work on the attack system and trying to finish it for the enemy.
 - Keith: Working on the pause screen.
-- Lin: Making the hcharacter sheets.
-- Nica: Going to work on the match 3 blocks in 3D in ilustrator and the tiles.
+- Lin: Making the character sheets.
+- Nica: Going to work on the match 3 blocks in 3D in illustrator and the tiles.
 - Raphael: Going to work on the models. Going to start with the table.
-- Joshua: Finishing the block out and implementing it in Unity. Also going to make some textures for the wall paper for on the walls.
+- Joshua: Finishing the block out and implementing it in Unity. Also going to make some textures for the wallpaper for on the walls.
 
 #### Stand-down Documentation:
 - Mike: Made it so that the game starts without an direct match and when you match a block they will be destory.
@@ -229,9 +229,9 @@
 - Gerben: Making the attack system work with the health system. And making some test to see if it works.
 - Keith: Testing the pause screen and research of how we can disable the input map.
 - Lin: Going to model the player character in Blender.
-- Nica: Making comcept art for the layout of the start screen UI
-- Raphael: going to make props models for the environment in blender.
-- Joshua: changing the walpaper. Going to test out lighting as it not works that well.
+- Nica: Making concept art for the layout of the start screen UI
+- Raphael: going to make prop models for the environment in blender.
+- Joshua: changing the wallpaper. Going to test out lighting as it not works that well.
 
 #### Stand-down Documentation:
 - Mike: Fixed some issues I saw with the grid system now it works again.
@@ -239,7 +239,7 @@
 - Gerben: Used the health system with the attack. It brakes so he was busy fixing it.
 - Keith: Researched the input action. Almost working.
 - Lin: Made the 3D model and made some screenshots and put them in the discord chat.
-- Nica: Implemented all the tiles in Unity. Made a layout of the game looks sick.
+- Nica: Implemented all the tiles in Unity. Made a layout of the game look sick.
 - Raphael: Made the cabinet model.
 - Joshua: Changed the UV so the lighting works. Also made it work in Unity.
 </details>
@@ -277,7 +277,7 @@
 - Jonas: Working on the powerpoint for the sprint 1 presentation.
 - Gerben: Sick
 - Keith: Working on some issues he had with Github and working on the merge and test with the grid system.
-- Lin: Finishing the modeling of the enemy en player, after that she will make texutres. 
+- Lin: Finishing the modeling of the enemy en player, after that she will make textures. 
 - Nica: Making 2 more start screen mock ups and working on the mock up for the pause screen.
 - Raphael: User test with Mike for the grid system. Making last props (Horse shoe).
 - Joshua: Helping Jonas with the powerpoint. If there is time looking at composition with the blockout and the camera.
@@ -300,15 +300,15 @@
 - Everyone: We looked at the presentation and prepare for the sprint review. After that we will look at all the feedback and make a new sprint planning.  
 
 #### Stand-down Documentation:
-- Mike: Wrote all the feedback we had into the git wiki. Talked with Ramsas (CLient) about the grid system.
-- Jonas: Talked with Ramsas (CLient) about the project. Planned tasks for next sprint.
+- Mike: Wrote all the feedback we had into the git wiki. Talked with Ramses (CLient) about the grid system.
+- Jonas: Talked with Ramses (CLient) about the project. Planned tasks for next sprint.
 - Gerben: Refactored the attack system.
 - Keith: Created the start screen.
 - Lin: Finsished the textures for the character models.
 - Nica: Revamped all the tiles an block with the given feedback.
 - Raphael: Textured the chair and the stool.
-- Joshua: Made the compisation work with the scene on the phone. Made some post processing.
-- Everyone: We had the sprint review and collected all the feedback. After we did the sprint review we discuss all the feedback and made a new planning for spint 2. We talked with our Client and talked with him about the porject.
+- Joshua: Made the compisition work with the scene on the phone. Made some post processing.
+- Everyone: We had the sprint review and collected all the feedback. After we did the sprint review we discuss all the feedback and made a new planning for spint 2. We talked with our Client and talked with him about the project.
 </details>
 
 ***
@@ -324,16 +324,16 @@
 - Gerben: Finishing the attack system. Refactoring the script.
 - Keith: Sick.
 - Lin: Rigging the character.
-- Nica: Later beacuse of the dentis.
+- Nica: Later because of the dentist.
 - Raphael: Texturing the models.
 - Joshua: Finishing the lighting. Implementing the models that joshua made. Also going to work on some documentation.
 
 #### Stand-down Documentation:
-- Mike: DId my dutch exames and fixed the select tile bug. Changed some logic and made it work. This is now in a pull request.
-- Jonas: Made some preporation for the dutch exames. Made it so you can now only swipe for the dogde on the top side of the screen. 
+- Mike: Did my Dutch exames and fixed the select tile bug. Changed some logic and made it work. This is now in a pull request.
+- Jonas: Made some preperation for the Dutch exames. Made it so you can now only swipe for the dodge on the top side of the screen. 
 - Gerben: Made the input work to debug with the attacks before we merge it with the grid.
 - Keith: Sick
-- Lin: Finsihed the rigs for both characters
+- Lin: Finished the rigs for both characters
 - Nica: Made a mock up for the victory screen. Made the last two blocks design. 
 - Raphael: Made the bar and textured the bottles and also implemented them. 
 - Joshua: Made some UI elements. Updated Trello and the lighting. Also is dressing the scene with the props Raphael made. 
@@ -368,10 +368,10 @@
 
 #### Stand-up Documentation:
 - Mike: Helping Gerben with the attack and grid implementation. Also going to put the new models into the grid system.
-- Jonas: Working on the dutch exames. Updating Trello. Beginning with the combo system.
+- Jonas: Working on the Dutch exams. Updating Trello. Beginning with the combo system.
 - Gerben: Pair programming with Mike to make the attack work with the grid.
 - Keith: Working on the end screen and will testing it. Also going to work on some documentation.
-- Lin: Going to do the dutch exames. Working on the rough animations for the player and character.
+- Lin: Going to do the Dutch exames. Working on the rough animations for the player and character.
 - Nica: Implementing the new stones in Unity and going to work on the grid visuals.
 - Raphael: Starting on the partical effects for the breaking blocks effects. Updating Trello
 - Joshua: Updating Trello. Starting to work on some research for visual effects. Implementing a model of wanted poster.
@@ -391,14 +391,14 @@
   <summary>17/04/2026</summary>
 
 #### Stand-up Documentation:
-- Mike: Goimng to discuss with the dev team my idea on the action system for the match 3 blocks to make it more flexible. If its good then I will start developing it. 
-- Jonas: Going to do his dutch exames so he is going to prepare for that. After that finsihinhg the combo counter
+- Mike: Going to discuss with the dev team my idea on the action system for the match 3 blocks to make it more flexible. If its good then I will start developing it. 
+- Jonas: Going to do his Dutch exames so he is going to prepare for that. After that finishing the combo counter
 - Gerben: Making some documentation for the attack system.
 - Keith: Going to work on th event system for the pause menu.
 - Lin: Working on the animations and making some documentation.
 - Nica: Finishing the logo of the start screen. 
 - Raphael: Finishing the block break VFX. Going to work on the indencation of the enemy attack VFX.
-- Joshua: To an event.
+- Joshua: went to the Playgrounds event.
 
 #### Stand-down Documentation:
 - Mike: Made a design for how I want to create the action system. Also started working on the action system.
@@ -407,7 +407,7 @@
 - Keith: Worked on the game over system and the game states.
 - Lin: Made the down attack animations, the stun animation and fixed some old documentations.
 - Nica: Game logo is done. Almost finished the start screen.
-- Raphael: Finished the parctical effect and set up a pull rewuest. Updated the Trello for everyone as we had some problems with filtering. Also started to work on the VFX for the enemy attack indication.
+- Raphael: Finished the partical effect and set up a pull request. Updated the Trello for everyone as we had some problems with filtering. Also started to work on the VFX for the enemy attack indication.
 - Joshua: To an event
 </details>
 
@@ -417,13 +417,13 @@
 
 #### Stand-up Documentation:
 - Mike: Working on the action system. 
-- Jonas: Prepairing for the usertest and later today testing. Finishing the combo counter.
+- Jonas: Preparing for the usertest and later today testing. Finishing the combo counter.
 - Gerben: Making documentation for the attack system.
 - Keith: Fixing the state machine for the game state manager.
 - Lin: Continue with the animations.
-- Nica: Finishing the start screen. Also documentate feedback.
+- Nica: Finishing the start screen. Also document feedback.
 - Raphael: Making the attack indencation art. Helping Jonas with the usertest.
-- Joshua: Continue with the VFX. Updating Trello and working on some documenation.
+- Joshua: Continue with the VFX. Updating Trello and working on some documentation.
 
 #### Stand-down Documentation:
 - Mike: Made the match 3 system work with the actions. Now only had to link some sub actions and make the match action and fall action.
@@ -432,8 +432,8 @@
 - Keith: Finished the UI. Updated the documentation.
 - Lin: Did animations and made some documentations. Implemented the player character in the Unity.
 - Nica: Finished the start screen and pause screen. Worked on the dutch exame presenation. 
-- Raphael: Talked with teh team about the warning for the enemy attack. Helped Jonas with teh usertest.
-- Joshua: Tested with vfx. 
+- Raphael: Talked with the team about the warning for the enemy attack. Helped Jonas with the usertest.
+- Joshua: Tested the vfx. 
 </details>
 
 <details>
@@ -469,7 +469,7 @@
 - Gerben: Walibi
 - Keith: Walibi
 - Lin: Working on documentation. Finished the enemy and player animations and implemented them in Unity
-- Nica: Creating the tutorial pgn. Making the star partical for the enemy attack. Updating the sytle guide and working on documentation.
+- Nica: Creating the tutorial pgn. Making the star partical for the enemy attack. Updating the style guide and working on documentation.
 - Raphael: Making the gradient for the attack indicator. Working on the presentation for tomorrow. Updating Trello. Looking for some sound effects. 
 - Joshua: Working on the flame VFX for the dubble damage. Documention and making the bar more messy.
 
@@ -479,7 +479,7 @@
 - Gerben: Walibi
 - Keith: Walibi
 - Lin: Made documentation and made the bartender with the rig.
-- Nica: Made all the tutorial png. Updated the style guide. Made some documentations for herself and checked the presentation for gramer. 
+- Nica: Made all the tutorial png. Updated the style guide. Made some documentations for herself and checked the presentation for grammar. 
 - Raphael: Made the presentation for tomorrow. Made the warning shader.
 - Joshua: Made the fire FVX for the fist. Made the bar more messy. Made some documenation. Made a script for the presenation.
 </details>
@@ -507,7 +507,7 @@
 - Lin: 
 - Nica: Working on the UI. 9 slice the start screen and the tutorial. Working on the style guide and some other documentation on the wiki.
 - Raphael: Checking the naming convention and looking for sounds.
-- Joshua: Working on documentation. Finishing the main scene. Working on the last fvx.
+- Joshua: Working on documentation. Finishing the main scene. Working on the last vfx.
 
 #### Stand-down Documentation:
 - Mike: Helped Keith with the pause menu and the channel design pattern for the game over system. Also made the sprint planning, retro and the review documentation in the wiki. Also updated the functional design for the grid system and the match 3 system.
@@ -552,7 +552,7 @@
 - Jonas: Trying to finish the attack bar system.
 - Gerben: Working on the Enlish exames.
 - Keith: Finishing game over system. Updating the documentation for the game over system.
-- Lin: Going to implement the characteranimations and making documenation
+- Lin: Going to implement the character animations and making documenation
 - Nica: Going to work on a progression screen.
 - Raphael: Looking for some more sound effects
 - Joshua: Working on documentation and helping other artist.
