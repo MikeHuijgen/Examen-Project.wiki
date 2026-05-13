@@ -607,7 +607,7 @@
 - Joshua: Helping Nica with the buttons and working on his own documentation for school. 
 
 #### Stand-down Documentation:
-- Mike: 
+- Mike: Made the actions now chain with each other and now actions can create new actions and chain them. Helped with the attack system.
 - Jonas:
 - Gerben:
 - Keith:
