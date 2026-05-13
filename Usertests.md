@@ -2,21 +2,21 @@
 ### Usertest sprint 1 | 09/04/2026 
 For the first User test we have only the grid and want to test if the grid feels nice and if it’s responsiv
 #### feedback 
-•	Missing effects for when you create a match and when you have a chain match.
-•	The yellow block icon is hard to see.
-•	One thinks the green block does not work for the kicking, as she thinks green is more for healing.
-•	Other two testers think the match tiles colours are fine except the contrast on the yellow tile.
-•	The gameplay feels very smooth.
-•	The gameplay response as expected when you try to move the blocks.
-•	When you make a match it chain reacts.
-•	Red and green icons are very clear and the UI looks very pleasing.
-•	The top game play will make the attacks clearer.
-•	Theme is very clear.
-•	Having both the swipe and click system is good so you have choice.
-•	Can’t stop playing.
-•	The game play is still a bit empty.
-•	An ability would be nice if you get 5 block matches.
-•	It’s good that you can’t do multiple matches at a time.
+- Missing effects for when you create a match and when you have a chain match.
+- The yellow block icon is hard to see.
+- One thinks the green block does not work for the kicking, as she thinks green is more for healing.
+- Other two testers think the match tiles colours are fine except the contrast on the yellow tile.
+- The gameplay feels very smooth.
+- The gameplay response as expected when you try to move the blocks.
+- When you make a match it chain reacts.
+- Red and green icons are very clear and the UI looks very pleasing.
+- The top game play will make the attacks clearer.
+- Theme is very clear.
+- Having both the swipe and click system is good so you have choice.
+- Can’t stop playing.
+- The game play is still a bit empty.
+- An ability would be nice if you get 5 block matches.
+- It’s good that you can’t do multiple matches at a time.
 
 
 #### Gameplay video:
