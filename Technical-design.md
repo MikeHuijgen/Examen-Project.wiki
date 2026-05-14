@@ -4,6 +4,7 @@
 The attack system has gone through many stages throughout the project. This system is connected to most mechanics that are created for this project and had to be updated again and again to read/ access these. This system started out as reading scriptable object attacks from the opponent to implement dodging mechanics. Now it manages many more systems like: Health, Charge Timing, Attack Timing, Attack Queueing, Animations, ect. The content below will describe how these are being managed.
 
 ### Scriptable Object Attack Data
+! WIP !
 
 ## Grid system
 
