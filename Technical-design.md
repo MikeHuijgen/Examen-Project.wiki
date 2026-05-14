@@ -30,14 +30,14 @@ The only attack that doesn't use the queue is the multiplier. This is just a boo
 ```mermaid
 flowchart TD
 
-    A[Attack input from either grid or opponent] --> B[Adds attack data object to attack queue]
-    B --> C[Update detects a queued attack item while Idle and takes the first item out]
-    C --> D[Determines if the attack is from player or opponent]
-    D -- Opponent --> E[Switched to charge state]
-    D -- Player --> G[Switches to attack state]
+    A[Attack data is send by either the grid match 3 system or the opponent system] --> B[This attack data gets stored in the attack queue]
+    B --> C[Update detects a queued attack item while in the idle enum state and takes the first item out]
+    C --> D[Determines if the attack data is s player attack or opponent attack]
+    D -- Opponent --> E[Enum state changes to charge state]
+    D -- Player --> G[Enum state changes to attack state]
     E --> F[Starts the charge output based on the attack data from the item]
     F --> G[Determines if the attack is from player or opponent]
-    G -- Opponent --> H[Does Directional Attack]
+    G -- Opponent --> H[Starts directional attack]
     G -- Player --> J[Damage to opponent based on attack data from item]
     H --> I[Determines if the player dodged the attack successfully]
     I -- Failed Dodge --> K[Damage to player based on attack data from item]
