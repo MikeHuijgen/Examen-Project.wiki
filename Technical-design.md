@@ -40,8 +40,9 @@ flowchart TD
     G -- Opponent --> H[Does Directional Attack]
     G -- Player --> J[Damage to opponent based on attack data from item]
     H --> I[Determines if the player dodged the attack successfully]
-    I -- Failed Dodge --> K[k]
-    J -- Dodged successfully --> L[l]
+    I -- Failed Dodge --> J[Damage to player based on attack data from item]
+    I -- Dodged successfully --> J[Switched to idle state]
+    J --> B[]
 ```
 
 ## Grid system
