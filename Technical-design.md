@@ -38,10 +38,10 @@ flowchart TD
     E --> F[Starts the charge output based on the attack data from the attack data item]
     F --> G[Determines if the attack is from player or opponent]
     G -- Opponent --> H[Does Directional Attack]
-    G -- Player --> J[h]
+    G -- Player --> J[Damage to opponent based on attack data from item]
     H --> I[Determines if the player dodged the attack successfully]
-    I -- Failed Dodge -->
-    J -- Dodged successfully -->
+    I -- Failed Dodge --> K[k]
+    J -- Dodged successfully --> L[l]
 ```
 
 ## Grid system
