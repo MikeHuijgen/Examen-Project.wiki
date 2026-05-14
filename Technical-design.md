@@ -42,7 +42,7 @@ flowchart TD
     H --> I[Determines if the player dodged the attack successfully]
     I -- Failed Dodge --> L[Damage to player based on attack data from item]
     I -- Dodged successfully --> M[Switched to idle state]
-    J --> L[Damage to opponent based on attack data from item]
+    J --> M[Damage to opponent based on attack data from item]
     K --> L[Damage to player based on attack data from item]
     L --> M[Switched to idle state]
     M --> B[Update detects a queued attack item while Idle and takes the first item out]
