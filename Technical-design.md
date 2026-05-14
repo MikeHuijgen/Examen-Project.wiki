@@ -34,7 +34,7 @@ flowchart TD
     B --> C[Update detects a queued attack item while Idle and takes the first item out]
     C --> D[Determines if the attack is from player or opponent]
     D -- Opponent --> E[Switched to charge state]
-    D -- Player --> F[Switches to attack state]
+    D -- Player --> G[Switches to attack state]
     E --> F[Starts the charge output based on the attack data from the attack data item]
     F --> G[Determines if the attack is from player or opponent]
     G --> Opponent --> J[j]
