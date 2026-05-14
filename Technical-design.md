@@ -31,23 +31,23 @@ The only attack that doesn't use the queue is the multiplier. This is just a boo
 flowchart TD
 
     A[Attack input from either grid or opponent] --> B[Adds attack data object to attack queue]
-    B --> C[a]
+    B --> C[c]
 
-    C --> D[Generate new grid positions and grid objects and store them in a 2D array]
-    D --> E[Create the grid tile visuals]
+    C --> D[d]
+    D --> E[e]
 
-    E --> F[Reshuffle grid]
+    E --> F[f]
 
-    F --> G[Loop over the grid array and Get a random block profile from the match detector per gridobject]
-    G --> H[Match detector checks if a profile created a direct match]
+    F --> G[g]
+    G --> H[h]
 
-    H -- Direct match --> I[Remove from list of possible profiles]
+    H -- Direct match --> I[i]
 
-    H -- No direct match --> J[Enable a visual block that correspond with the random profile]
-    J --> K[Set the profile block to the gridobject]
-    K --> L[Check if the board has any possible moves]
+    H -- No direct match --> J[j]
+    J --> K[k]
+    K --> L[l]
     L -- No --> F
-    L -- Yes --> M[Grid is game ready]
+    L -- Yes --> M[m]
 
 ```
 
