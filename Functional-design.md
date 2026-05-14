@@ -48,7 +48,7 @@ Lose: Player health reaches zero
 The attack system manages eight different attacks/ moves. Five of these are player attacks: `Jab`, `Uppercut`, `Kick`, `Down smash`, and `Multiplier` (doubles damage on next player attack). The other 3 attacks are from the opponent: `Left punch`, `Right punch`, and `Up punch`. The opponent attacks are directional to give the player a chance of dodging/moving out of the way.
 
 ### Purpose:
-- Manages how the player and opponent attacks are timed/ visualised.
+- Manages how the player and opponent attacks are timed visually and technically.
 
 ### Input/Trigger:
 - Player matches stones in the grid to trigger connected player attack
