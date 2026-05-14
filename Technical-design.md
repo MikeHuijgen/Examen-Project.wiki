@@ -30,8 +30,8 @@ The only attack that doesn't use the queue is the multiplier. This is just a boo
 ```mermaid
 flowchart TD
 
-    A[Attack input from either grid or opponent] --> B[]
-    B --> C[]
+    A[Attack input from either grid or opponent] --> B[a]
+    B --> C[a]
 
     C --> D[Generate new grid positions and grid objects and store them in a 2D array]
     D --> E[Create the grid tile visuals]
