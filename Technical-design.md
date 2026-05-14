@@ -41,8 +41,9 @@ flowchart TD
     G -- Player --> J[Damage to opponent based on attack data from item]
     H --> I[Determines if the player dodged the attack successfully]
     I -- Failed Dodge --> J[Damage to player based on attack data from item]
-    I -- Dodged successfully --> J[Switched to idle state]
-    J --> B[Update detects a queued attack item while Idle and takes the first item out]
+    I -- Dodged successfully --> K[Switched to idle state]
+    J --> K[Switched to idle state]
+    K --> B[Update detects a queued attack item while Idle and takes the first item out]
 ```
 
 ## Grid system
