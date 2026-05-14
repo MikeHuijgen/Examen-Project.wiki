@@ -38,14 +38,13 @@ flowchart TD
     E --> F[Starts the charge output based on the attack data from the attack data item]
     F --> G[Determines if the attack is from player or opponent]
     G -- Opponent --> H[Does Directional Attack]
-    G -- Player --> M[Damage to opponent based on attack data from item]
+    G -- Player --> J[Damage to opponent based on attack data from item]
     H --> I[Determines if the player dodged the attack successfully]
-    I -- Failed Dodge --> L[Damage to player based on attack data from item]
+    I -- Failed Dodge --> K[Damage to player based on attack data from item]
     I -- Dodged successfully --> M[Switched to idle state]
-    J --> M[Damage to opponent based on attack data from item]
-    K --> L[Damage to player based on attack data from item]
-    L --> M[Switched to idle state]
-    M --> C[Update detects a queued attack item while Idle and takes the first item out]
+    J --> L[Switched to idle state]
+    K --> L[Switched to idle state]
+    L --> C[Update detects a queued attack item while Idle and takes the first item out]
 ```
 
 ## Grid system
