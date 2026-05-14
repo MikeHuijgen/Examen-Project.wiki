@@ -35,7 +35,7 @@ flowchart TD
     C --> D[Determines if the attack is from player or opponent]
     D -- Opponent --> E[Switched to charge state]
     D -- Player --> G[Switches to attack state]
-    E --> F[Starts the charge output based on the attack data from the attack data item]
+    E --> F[Starts the charge output based on the attack data from the item]
     F --> G[Determines if the attack is from player or opponent]
     G -- Opponent --> H[Does Directional Attack]
     G -- Player --> J[Damage to opponent based on attack data from item]
