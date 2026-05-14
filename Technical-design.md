@@ -34,17 +34,13 @@ flowchart TD
     B --> C[Update detects a queued attack item while Idle and takes the first item out]
     C --> D[Determines if the attack is from player or opponent]
     D -- Opponent --> E[e]
-    D -- Player --> G[g]
-    E --> F[Starts the charge output  based on the attack data from the attack data item]
-    F --> G[Switches to attack state on charge ended]
-    G --> H[Starts the attack output based on the attack data from the attack data item]
-    H -- Direct match --> I[i]
-    H -- No direct match --> J[j]
-    J --> K[k]
-    K --> L[l]
-    L -- No --> F
-    L -- Yes --> M[m]
-
+    D -- Player --> H[h]
+    E --> F[Switched to charge state]
+    F --> G[Starts the charge output based on the attack data from the attack data item]
+    G --> H[Switches to attack state]
+    H --> I[Determines if the attack is from player or opponent]
+    I --> Opponent --> J[j]
+    I --> Player --> K[k]
 ```
 
 ## Grid system
