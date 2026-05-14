@@ -32,11 +32,11 @@ flowchart TD
 
     A[Attack data is send by either the grid match 3 system or the opponent system] --> B[This attack data gets stored in the attack queue]
     B --> C[Update detects a queued attack item while in the idle enum state and takes the first item out]
-    C --> D[Determines if the attack data is s player attack or opponent attack]
+    C --> D[Determines if the attack data is a player attack or opponent attack]
     D -- Opponent --> E[Enum state changes to charge state]
     D -- Player --> G[Enum state changes to attack state]
     E --> F[Starts the charge output based on the attack data from the item]
-    F --> G[Determines if the attack is from player or opponent]
+    F --> G[Determines if the attack data is a player attack or opponent attack]
     G -- Opponent --> H[Starts directional attack]
     G -- Player --> J[Damage to opponent based on attack data from item]
     H --> I[Determines if the player dodged the attack successfully]
