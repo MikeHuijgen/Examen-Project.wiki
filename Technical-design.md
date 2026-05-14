@@ -21,7 +21,9 @@ Most of the Attack System is managed by a simple Enum State Machine. This Enum u
 This state machine is very important because it makes sure attacks get called once every time without starting new attacks before they end.
 
 ### Attack Queue
-All attack inputs are getting stored in an attack queue. This queueing system has multiple benefits for the over all attack system because of the following:
+All attack inputs are getting stored in an attack queue. This queue was created because the grid can output multiple attack inputs in a rapid flow causing much confusion in attack order. The queue also fixed other problems like attack animations getting cancelled, the opponent and the player killing each other at the same time, and animations getting locked causing weird visual attack behaviour. 
+
+The only attack that doesn't use the queue is the multiplier. This is just a boolean check that multiplies the damage from the first player attack that comes out of the queue.
 
 ! WIP !
 
