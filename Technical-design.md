@@ -5,15 +5,19 @@ The attack system has gone through many stages throughout the project. This syst
 
 ### Scriptable Object Attack Data
 All the attack data that is used in the project is stored in scriptable objects. These objects are defined with these two classes and their variables:
-- Base Attack: damage, attack animation, and attack duration Time
-  - Opponent Attack: direction, charge animation, and charge duration time
+
+- Base Attack: damage, attack animation, and attack duration Time.
+  - Opponent Attack: direction, charge animation, and charge duration time.
+
 Opponent Attack inherits from Base Attack here meaning the opponent will have all variables from both Scriptable Object Classes.
 
 ### Enum States
 Most of the Attack System is managed by a simple Enum State Machine. This Enum uses 3 states: Idle, Charging, and Attacking. These states are being checked/ read in update.
-When Idle: Checks if attacks are stored in the queue
-When Charging: Handles executing the charge from the opponent and when the charge ends based on the Opponent Attack scriptable object data
-When Attacking: Handles executing the attack from both the player and opponent and when the attack ends based on the given scriptable object data
+
+- When Idle: Checks if attacks are stored in the queue
+- When Charging: Handles executing the charge from the opponent and when the charge ends based on the Opponent Attack scriptable object data
+- When Attacking: Handles executing the attack from both the player and opponent and when the attack ends based on the given scriptable object data
+
 This state machine is very important because it makes sure attacks get called once every time without starting new attacks before they end.
 
 ### Attack Queue
