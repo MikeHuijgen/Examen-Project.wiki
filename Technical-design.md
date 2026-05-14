@@ -31,10 +31,11 @@ The only attack that doesn't use the queue is the multiplier. This is just a boo
 flowchart TD
 
     A[Attack input from either grid or opponent] --> B[Adds attack data object to attack queue]
-    B --> C[Update detects a queued item when Idle and takes the first item out]
-    C --> D[d]
-    D --> E[e]
-    E --> F[f]
+    B --> C[Update detects a queued attack item while Idle and takes the first item out]
+    C --> D[Determines if the attack is from player or opponent]
+    D -- Player --> E[e]
+    D -- opponent--> F[f]
+    E -- Opponent --> F[f]
     F --> G[g]
     G --> H[h]
     H -- Direct match --> I[i]
