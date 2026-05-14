@@ -44,26 +44,24 @@ Lose: Player health reaches zero
 
 # Game Systems #
 
-## Combat System
-
-The player has five attacks: Jab, Uppercut, Kick, Down smash, and Multiplier (doubles damage on next attack).
-The opponent has 3 attacks: Left punch, Right punch, and Up punch.
+## Attack System
+The attack system manages eight different attacks/ moves. Five of these are player attacks: Jab, Uppercut, Kick, Down smash, and Multiplier (doubles damage on next player attack). The other 3 attacks are from the opponent: Left punch, Right punch, and Up punch. The opponent attacks are directional to give the player a chance of dodging/moving out of the way.
 
 ### Purpose:
-Handles the fight between the player and the enemy.
+Manages how the player and opponent attacks are timed/ visualised.
 
 ### Input/Trigger:
-- Player matches stones in the grid
+- Player matches stones in the grid to trigger connected player attack
 - Enemy attacks at random time intervals
 
 ### Behaviour:
-- Player attacks are triggered by successful matches
-- Enemy attacks occur at timed intervals
-- Visuals and sound effects communicate hits and impact
+- Either a player or enemy attack get activated
+- Attacks are added to a queue (to prevent animations and attacks to be interrupted)
+- Queue gets emptied slowly (first in first out)
 
 ### Outcome:
-- Enemy loses health when hit
-- Player loses health when hit
+- Enemy loses health when hit by player attacks
+- Player loses health when unsuccessfully dodging opponent attack
 - Combat continues until one health bar reaches zero
 
 ***
