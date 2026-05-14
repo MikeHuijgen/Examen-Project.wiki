@@ -45,7 +45,7 @@ flowchart TD
     J --> M[Damage to opponent based on attack data from item]
     K --> L[Damage to player based on attack data from item]
     L --> M[Switched to idle state]
-    M --> B[Update detects a queued attack item while Idle and takes the first item out]
+    M --> C[Update detects a queued attack item while Idle and takes the first item out]
 ```
 
 ## Grid system
