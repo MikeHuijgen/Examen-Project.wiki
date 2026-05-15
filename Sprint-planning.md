@@ -39,7 +39,7 @@ We discussed what we wanted to make and wrote some idea's down on paper because 
 - Joshua: I worked on the environment, concepts, lighting, trim sheet. 
 [US#13](https://trello.com/c/Jpvqosoy/26-us013-task-creating-environment-concepts-with-a-readable-composition)
 
-- Raphael: The environment assets. [US#16](https://trello.com/c/iauE7u9O/65-us-016-as-player-i-want-the-bar-environment-to-contain-a-variety-of-detailed-noninteractive-props-so-that-the-bar-feels-immersiv)
+- Raphael: The environment assets. [US#17](https://trello.com/c/iauE7u9O/65-us-016-as-player-i-want-the-bar-environment-to-contain-a-variety-of-detailed-noninteractive-props-so-that-the-bar-feels-immersiv)
 
 ## Sprint 2 planning
 After a great first sprint and sprint review we sat down with the team to discuss what we wanted to do in the next sprint. 
