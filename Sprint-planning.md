@@ -118,6 +118,6 @@ This sprint is also our last sprint, so we want to polish the game and make sure
 - Keith: 
 - Jonas:
 - Nica:
-- Raphael:
+- Raphael: Working on the 3d models [#17](https://trello.com/c/iauE7u9O/65-us017-as-player-i-want-the-bar-environment-to-contain-a-variety-of-detailed-noninteractive-props-so-that-the-bar-feels-immersive) and working on a stone match effect [#29](https://trello.com/c/OctrsFXM/192-us029-as-a-player-i-want-satisfying-feedback-when-i-match-blocks-so-that-i-feel-rewarded-and-clearly-understand-that-i-made-a-su)
 - Joshua:
  
