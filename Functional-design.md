@@ -90,7 +90,8 @@ The main way the player can interact is to swap tile with each other to create a
 - If the swap does not make a match the tiles swap back with the same animation and sound effect
 
 ### What happens after the player interacted with the grid:
-- When the swap creates a match the system behind the match 3 system will be activated.  
+- When the swap creates a match the chained actions will start.
+- After, that the board has done the collapse and checks for a new match and there is no direct match left the player can now make a new move.   
 
 ***
 
