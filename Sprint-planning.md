@@ -74,7 +74,7 @@ when a certain gameplay event is going off
 - Looking for some sound effects for the game
 
 ### We took the following userstories from the last sprint as they were not quite done:
-- 
+- [#17](https://trello.com/c/iauE7u9O/65-us017-as-player-i-want-the-bar-environment-to-contain-a-variety-of-detailed-noninteractive-props-so-that-the-bar-feels-immersive)
 
 ### We devided the task among our team:
 - Mike: Work on combining the top and bottom screen. Going to rework the gridposition from UI to world position. Working on the action/rule system for the grid [US#022](https://trello.com/c/a4wo9JXW/144-us022-as-player-i-want-the-grid-work-and-is-fully-visable-on-all-possible-devices-so-i-can-play-the-game-on-any-device-without-g?filter=member%3Amike41592374) and [US#027](https://trello.com/c/fLYu8heN/179-us027-as-developer-i-want-to-refactor-the-way-how-the-match-3-block-work-and-make-it-work-with-actions-so-we-have-more-freedom-a)
