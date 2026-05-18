@@ -421,6 +421,17 @@ It works by calling the `SceneManager` and give it the number of the build. To m
 
 Add to the start of the script the `_gameOverScreen` and the `_VictoryScreen` are turned off. It turns it on when the `Ondeath` event gets invoked in the `HealthComponent.cs`.
 
+### Flow of how the GameOver is set up:
+```mermaid
+flowchart TD
+
+    A[GameOver] --> B[Putt both GameOver screen off add the start of the game]
+    B --> C[Check if the Player/Enemy is Dead]
+    C --PlayerDead--> D[Set the GameOverScreen on and call on the RaceRvent from the OnGameOverChanel script]
+    c --EnemyDead-->f[Set the victoryScreen on and call on the RaceRvent from the OnGameOverChanel script]
+
+```
+
 ### `OnGameOverChanel.cs`
 
 It is a scriptable object that was made to turn off things when the player/enemy dies in `GameOver`. This is done by invoking an action event.
