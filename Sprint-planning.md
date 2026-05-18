@@ -118,6 +118,6 @@ This sprint is also our last sprint, so we want to polish the game and make sure
 - Keith: 
 - Jonas:
 - Nica: Logo [US#028](https://trello.com/c/48nAxvx3/191-us028-as-a-artist-i-want-to-create-a-distinctive-and-memorable-logo-for-my-game-so-that-players-can-instantly-recognize-the-game) styleguide documentation [US#008](https://trello.com/c/VeRqpEQz/11-us008-as-artist-i-want-to-research-styles-for-the-player-character-so-we-know-how-the-player-character-will-look-like) Final versions of the UI [US#021](https://trello.com/c/NJZjZnK0/82-us021-as-a-player-i-want-to-see-a-game-over-screen-when-i-lose-so-that-i-clearly-understand-that-the-run-has-ended-and-can-choos) 
-- Raphael: 
+- Raphael: The game sounds [#031](https://trello.com/c/nm2w4ajj/210-us031-as-a-player-i-want-immersive-and-responsive-game-sounds-so-that-i-can-feel-more-engaged-and-aware-of-what-is-happening-in)
 - Joshua:
  
