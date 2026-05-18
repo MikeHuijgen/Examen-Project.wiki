@@ -368,6 +368,24 @@ The values it gets from there are the `maxHealth` and the `currentHealth` which 
  
 This will show the health of the Player and Enemy in the scene. This is done by getting the `_currentHP` and `_maxHP` values from the `HealthComponent.cs`, and Display it in the `_SliderTextHP`.
 
+### Flow of how the HealthBar is set up:
+```mermaid
+flowchart TD
+
+    A[HealthBar] --> B[Make The _CurrentDelayTime the same ass the delayTimer]
+    B --> C[Make the Sliders not Interactable]
+    C --> D[check if currentHealth is equal to 0]
+    D --> F[check if the delaySlider is equal to the healthSlider]
+
+    F -- Yes --> G[Remove some of the value of the _currentDelayTime with Time till it is 
+    G --> H[check if the _currentDelayTime is bigger than 0]
+    H --No-->F
+    H --Yes--> I[check if the delaySlider value is bigger than the of the HealthSlider]
+    I --Yes--> J[Decrease The delaySlider value with the time past multiply with delaySpeed]
+    I --No--> K[delaySlider is equal to healthSlider and the _currentDelayTime is also equal to the delayTime]
+
+```
+
 ***
 ### `PauseMenu.cs`
 
