@@ -616,3 +616,28 @@
 - Raphael:
 - Joshua: Made documentation for himself and updated the tutorial UI and helped Nica with the dodge buttons. Uploaded the sprint reviews to YouTube.
 </details>
+
+### Week 3
+<details>
+  <summary>18/05/2026</summary>
+
+#### Stand-up Documentation:
+- Mike: Updating the Trello and my documentation for the grid system and match 3 action system. Going to implement some sound effects and visual effects. Helping with merging the project. 
+- Jonas: Sound effects implementing and the tutorial screen. Updating Trello. Beginning of the documentation.
+- Gerben: Documenting the opponent documentation. 
+- Keith: Fixing the small bugs with the pause scren. After that making documentation.
+- Lin: Making documentation and editing the video of the user tests. Updating Trello. 
+- Nica: Updating documentation on the wiki.
+- Raphael: Making the Dutch exems presentation and updating documentation on the wiki.
+- Joshua: Updating his documentation. Updating Trello.
+
+#### Stand-down Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+</details>
