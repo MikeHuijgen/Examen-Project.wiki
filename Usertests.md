@@ -1,7 +1,7 @@
 ## Sprint 1
 ### User test sprint 1 | 09/04/2026 
-For the first User test we have only the grid and want to test if the grid feels nice and if it’s responsiv
-#### feedback 
+For the first User test we have only the grid and want to test if the grid feels nice and if it’s responsive
+#### Feedback:
 - Missing effects for when you create a match and when you have a chain match.
 - The yellow block icon is hard to see.
 - One thinks the green block does not work for the kicking, as she thinks green is more for healing.
@@ -28,7 +28,7 @@ For the first User test we have only the grid and want to test if the grid feels
 ## Sprint 2
 ### User test Sprint 2 | 20/04/2026
 Is it clear what the dodge indicator needs to show?
-#### Feedback
+#### Feedback:
 - Most of the testers didn’t know what the dodge indicator was. They didn’t understand why there was a large red rectangle on the side of their screen.
 Is it clear what the 2x multiplier does?
 - It’s not clear what it does. Most people thought it was related to the combo counter. Only one tester realized it doubled your damage.
@@ -69,4 +69,4 @@ For the last sprint before the deadline we have implemented 99% of all the art a
 - Players are motivated to keep the combo score going.
 - Very positive responses to the art of the game, grid icons are nice and readable. Only the purple tile icon is not very readable and the yellow tile is slightly less readable.
 
-User test video:
+#### User test video:
