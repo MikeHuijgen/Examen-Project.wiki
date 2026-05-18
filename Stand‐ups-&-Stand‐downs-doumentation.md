@@ -613,7 +613,7 @@
 - Keith: Class diagram for the health system and game over system. Also made some documentation with flowcharts made in mermaid.
 - Lin: Created documentation and checked the wiki. Updated the usertest feedback.
 - Nica: Add the new dodge buttons in the game for Jonas. Make 5 new UI for the attack meter in the game. (design 5) checked for spelling mistakes in the Github (scrum conventions, standup and standdowns). Updating my own documentation.
-- Raphael:Putting the sfx in unity and pushing it to develop and doing usertest.
+- Raphael: Putting the sfx in unity, pushing it to develop and doing usertest.
 - Joshua: Made documentation for himself and updated the tutorial UI and helped Nica with the dodge buttons. Uploaded the sprint reviews to YouTube.
 </details>
 
