@@ -428,7 +428,7 @@ flowchart TD
     A[GameOver] --> B[Putt both GameOver screen off add the start of the game]
     B --> C[Check if the Player/Enemy is Dead]
     C --PlayerDead--> D[Set the GameOverScreen on and call on the RaceRvent from the OnGameOverChanel script]
-    C --EnemyDead--> f[Set the victoryScreen on and call on the RaceRvent from the OnGameOverChanel script]
+    C --EnemyDead--> F[Set the victoryScreen on and call on the RaceRvent from the OnGameOverChanel script]
     D -->G[Turn the OponentBehaviour and the player input off when RaceEvent starts]
     F -->G
 
