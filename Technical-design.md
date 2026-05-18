@@ -377,9 +377,11 @@ flowchart TD
     C --> D[check if currentHealth is equal to 0]
     D --> F[check if the delaySlider is equal to the healthSlider]
 
-    F -- Yes --> G[Remove some of the value of the _currentDelayTime with Time till it is 
+    F -- Yes --> G[Remove some of the value of the _currentDelayTime with Time] 
     G --> H[check if the _currentDelayTime is bigger than 0]
+
     H --No-->F
+
     H --Yes--> I[check if the delaySlider value is bigger than the of the HealthSlider]
     I --Yes--> J[Decrease The delaySlider value with the time past multiply with delaySpeed]
     I --No--> K[delaySlider is equal to healthSlider and the _currentDelayTime is also equal to the delayTime]
