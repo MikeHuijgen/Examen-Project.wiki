@@ -52,7 +52,7 @@ Is it clear that you need to swipe to dodge?
 
 
 
-#### User video:
+#### User video: https://youtu.be/5Hom4fMfbfM
 
 ***
 
