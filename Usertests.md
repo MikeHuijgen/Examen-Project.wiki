@@ -69,4 +69,4 @@ For the last sprint before the deadline we have implemented 99% of all the art a
 - Players are motivated to keep the combo score going.
 - Very positive responses to the art of the game, grid icons are nice and readable. Only the purple tile icon is not very readable and the yellow tile is slightly less readable.
 
-#### User test video:
+#### User test video: https://youtu.be/vwWW7zpYZ4M
