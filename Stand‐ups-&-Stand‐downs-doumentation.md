@@ -632,12 +632,12 @@
 - Joshua: Updating his documentation. Updating Trello.
 
 #### Stand-down Documentation:
-- Mike: 
-- Jonas:
-- Gerben:
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Mike: Helped implementing all the features that still needed to merge. Also fixed some bugs on the tutorial feature. 
+- Jonas: Fixed some bugs with Mike on the tutorial feature. Fixed and implemented the pause screen. Updates Trello.
+- Gerben: Made some documentation for the attack system. Started with some small polish.
+- Keith: Worked on the pause screen with Jonas. Made flowchart with mermaid in the pause screen documentation.
+- Lin: Worked on the usertest on the wiki and uploaded the usertest footage to youtube.
+- Nica: Updated Trello. Worked on her own documentation. Helped with the tutorial screen as we missed some sprites.
+- Raphael: Worked with the game sound for the match and the swap with Mike. 
+- Joshua: Worked on the documenation. Fixed some issues with his own github. Helped with the tutorial sprites.
 </details>
