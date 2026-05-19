@@ -227,20 +227,6 @@ Displays the active fight between the player and the enemy.
 - Visual effects and sound indicate successful hits
 - Health bars decrease when damage is taken
 
-## Match-3 Grid (Bottom Screen)
-
-### Purpose:
-Primary interaction area where the player performs actions.
-
-### Elements:
-- Grid of stones/tiles
-- Each stone represents a colour and attack type
-
-### Behaviour:
-- Player can swipe to match stones
-- Matches trigger attacks in the combat section
-- Grid updates dynamically (new stones fall in after matches)
-
 ## Warning Indicator (Enemy Attack UI)
 
 ### Purpose:
