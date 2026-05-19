@@ -299,11 +299,23 @@ flowchart TD
 
 A[Player makes a swap] --> B
 B[Level grid created a new `SwapAction` and gives it to the processor] --> C
-C[The processor calls execute on the swap action] --> D
+C[The processor calls execute on given action] --> D
 D[The swap action does it's logic] --> E
 E[Check if the swap create a match]
-E -- No --> F[test]
-E -- Yes -- G[Test2]
+E -- No --> F[Reverse swap] --> CompleteAction
+E -- Yes --> G[Create a new `MatchAction` and gives it to the processor] --> H
+H[The match action does it's match logic] --> I
+I[Create a new `MatchAction` and gives it to the processor] --> J
+J[The collapse and fall action does it's logic] --> K
+K[Check if the collapse and fall action create a new match]
+K -- No --> CompleteAction
+K -- Yes --> G
+
+CompleteAction[Remove the action from the stack in the processor]
+CompleteAction --> LookForStackedAction[Is there any action left in the chain]
+LookForStackedAction -- Yes --> UpTheChain
+LookForStackedAction -- No --> CompleteChain[Fire an event to let anyone klnow that the last parent on the chain is complete]
+UpTheChain[Continue the logic on the action before the last action] --> CompleteAction
 ```
 
 #### Action parameters and action context
