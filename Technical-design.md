@@ -294,6 +294,18 @@ An action and the action chain can always be canceled. When this happens the act
 
 (Action chain example flowchart)
 
+```mermaid
+flowchart TD
+
+A[Player makes a swap] --> B
+B[Level grid created a new `SwapAction` and gives it to the processor] --> C
+C[The processor calls execute on the swap action] --> D
+D[The swap action does it's logic] --> E
+E[Check if the swap create a match]
+E -- No --> F[test]
+E -- Yes -- G[Test2]
+```
+
 #### Action parameters and action context
 Every action needs it's own parameters. This is possible because we use `Generics` on the base action. For example the swap action when it's created it is given the `SwapActionParameters` in here we can give a `from` and `to` gridobject. As the swap action need this information. 
 
