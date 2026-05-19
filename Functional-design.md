@@ -51,7 +51,7 @@ The attack system manages eight different attacks/ moves. Five of these are play
 - Manages how the player and opponent attacks are timed visually and technically.
 
 ### Input/Trigger:
-- Player matches stones in the grid to trigger connected player attack
+- A player attack energy bar is filled up causing it to trigger an attack
 - Enemy attacks at random time intervals
 
 ### Behaviour:
@@ -63,6 +63,23 @@ The attack system manages eight different attacks/ moves. Five of these are play
 - Enemy loses health when hit by player attacks
 - Player loses health when unsuccessfully dodging opponent attack
 - Combat continues until one health bar reaches zero
+
+## Attack Energy
+The player needs to fill up energy canisters visualized on the screen as bottles that fill up with liquid depending on how full they are. The player fills up the attack energy bars by matching, so 1 match adds energy to the bottle and after a couple matches of that same attack type causes the energy bar to be full and once its full it does the designated attack and the energy bar resets back to 0.
+
+### Purpose:
+- Adds more steps in the process for the player to go from a successful match to attacking the enemy, making it so that the player is more engaged with getting the right attacks to fill up by matching.
+
+### Input/Trigger:
+- Player matches stones in the grid to fill up energy bars of the corresponding attack
+
+### Behaviour:
+- Matching adds energy to the energy bar
+- Once an energy bar is full it does the corresponding attack
+
+### Outcome:
+- The player attacks the enemy when a bar is full
+- If you wait too long the bar slowly depletes its held energy ending back at 0
 
 ***
 
@@ -118,7 +135,7 @@ There are a couple steps that will take place after the player has matched block
 - the system activates the corresponding match effect. This can include an attack or the damage multiplier. If it is an attack the player chacacter will preform the given attack
 
 #### When the system will collapse and refill the grid:
-- The player sess the tiles above the empty holes fall down. On top of the board the player will see that the system will let fall new random blocks from offscreen to fill the gaps on the top of the board
+- The player sees the tiles above the empty holes fall down. On top of the board the player will see that the system will let fall new random blocks from offscreen to fill the gaps on the top of the board
 - A fall SFX will play 
 
 ### What happens after the system is done:
@@ -126,21 +143,21 @@ There are a couple steps that will take place after the player has matched block
 - If there are no matches left and there are still possible matches the player can interact again with the board
 
 ## Dodge Mechanic
+The player can dodge to attack incoming enemy attacks, enemy attacks can be in 3 directions; `Left`, `middle` and `right`. The player has the possiblity to dodge in either one of those directions and must thus dodge in the opposite direction that the enemy is attacking in. The player can control which direction they dodge by tapping any of the dodge direction buttons at the bottom of the screen. A red indicator appears when the enemy attacks telling you that the enemy is going to attack soon and in which direction.
 
 ### Purpose:
 Gives the player a defensive action during enemy attacks.
 
 ### Input / Trigger:
-Player swipes on the screen
+Player presses one of the 3 dodge direction buttons at the bottom of the screen
 
 ### Behaviour:
-- Player must swipe away from the direction of the red gradient
+- Player must dodge away in the correct direction based on which direction the enemy attacks
 - Timing window determines success
 
 ### Outcome:
 - Success: No damage taken
-- Failure: Player is hit and paralyzed
-
+- Failure: Player takes damage on hit and is penalized by having their board shuffle
 
 ## Health System
 
