@@ -270,53 +270,49 @@ We have 2 main methods to move the visuals. One that swap two grid objects and a
 
 The other method returns a tween. It need the grid object grabs the linked visual and does not start the tween. This one is used by the collapse and fill action as we wanted to let all the blocks fall at the same time.
  
-### GridActions, GridActionParameters and GridActionProcessor
-First we had all the logic of the swap, match and collapse/fall in the `LevelGrid`. After a while we wanted to separate the logic as it became a god class. Now the system works with actions. For now the `GridActionProcessor` is just calling the execute action. We want to let the class also show us what type of action was activated and when so we can debug with this.
+### Grid action system:
 
-We have 3 main actions:
-- Swap action
-- Match action
-- CollapseAndFill action
+In the beginning we had the `LevelGrid` control the flow of the board. It waited for a swap then activated the swap action, then check for a match and activate the match action and at last it will trigger the collapse and fall action. This worked with async. It worked, however we wanted to shuffle the board on command. With the current system we could not achieve this, so we changed how the actions worked. With a some tips from Ramsas and his thought on the problem, we decided to make a system were the action can chain on each other. 
 
-Every action inherit the `base abstract action class`. This call has the virtual async execute method that will be called by the processor. Because we need different parameters for every action the base action accepts a `generic` for the parameters. This way we can always send the right parameters that the action needs.
+#### GridActions:
+The grid actions are the main part of the system. We have a `base action` that has some methods and variables that every action need. This include some important methods like the `Execute`, `Cancel` and the `Completion`. It also include a list of chained actions and what kind of state the action is currently in. Every action has to inherit from this class. At this moment we have five different action. 
 
-Every action has its own parameters for example the swap action has the following values:
-- The from and to grid objects
-- A tween speed
-- Callback action to the data swap method
-- Callback func to the visual swap method
-- Callback func to the get world position method  
+The five actions include:
+- `Swap action`
+- `Match action`
+- `Collapse and fall action`
+- `Create tile action`
+- `Reshuffle action`
 
-The `LevelGrid` handles the flow of the grid gameplay. When the level grid want to swap two grid objects it will create a new swap action with new swap action parameters. It also directly will define the parameters values. Depending on the action it will execute the action logic. The level grid waits till the action is complete before continuing it's own logic. If the action is complete it will continue in the flow of the grid.
+The actions can create new actions. Here is the part that we let the actions chain. For example we have a `SwapAction` it first swap the data and then make the visuals swap. After that it will check if the swap made a match if so, then it will create a new `MatchAction` and calls top the `GridActionProcessor` to execute the match action and chain it to the last action. The processor add it to the stack and gives a `OnActionComplete` callback method. 
 
-### Actions explanation:
-#### SwapAction:
-Responsible for swapping two grid objects in both the data layer and the visual layer.
-The action first updates the internal grid data and then animates the visual movement through the `BlockVisualManager`.
-     
-Main responsibilities:
-- Swap grid object data
-- Trigger visual movement
-- Wait for animation completion
+Now the `MatchAction` is doing it's logic and will make a new `CollapseAndFallAction`. It also gives this action to the processor and let it execute. Now if a action is done with it's logic and there is no new action that is made the action will invoke the given `OnActionComplete`. When a action is completed the action above it so the parent will continue with it's own logic. After that action is done it does the exact same. The Processor pop the action from the stack. 
 
-#### MatchAction
+If the action is the parent action so the first action that is triggered in the chain it will also invoke a event called `OnParentActionComplete`. For example the `Levelgrid` is listening to this event and will let the player allow to use the board again.
 
-Responsible for processing all detected matches on the board.
-The action will activate all the corresponding effects for every match, dispose all the match data through the `GridSystem`, and as last it will disable all the matched visuals through the `BlockVisualManager`.
+An action and the action chain can always be canceled. When this happens the action will stop it's logic and stops any DoTweens that it maybe use. It also gets the status that it's been canceled. This is just for our own debugging tool to see when it happens for debugging purpose.
 
-Main responsibilities:
-- Activate match effects
-- Remove matched blocks 
+(Action chain example flowchart)
 
-### CollapseAndFillAction
+#### Action parameters and action context
+Every action needs it's own parameters. This is possible because we use `Generics` on the base action. For example the swap action when it's created it is given the `SwapActionParameters` in here we can give a `from` and `to` gridobject. As the swap action need this information. 
 
-Responsible for collapsing and filling up the empty spots on the grid after the match. The action first updates the grid data and afterwards let all the visuals fall at the same time through the tweens we got from the `BlockVisualManager`.
+The `ActionContext` are references to systems that the actions need to use. For example the `GridSystem`. Every action need to make data swap or delete those methods are all on the grid system, or they need to use the `BlockVisualManager` to call methods that enable certain visuals or add tweens to specific visuals. 
 
-Main responsibilities:
-- Update the grid data
-- Set up all tweens for the collapsing blocks and spawned in blocks
-- Wait till all the animations are complete
+#### GridActionProcessor
+In the `GridActionProcessor` there is a method that can call the execute on the given action that it gets from the method parameter. It first try to peek in the stack if there is already an action inside the stack it means the requested action is not the parent, so it adds the requested action to the parent action `ChainedAction` list. It also sets the parent of the requested action to the parent action that comes from the stack. At last it also set the state of the parent action on `Waiting`.
 
+After it looked if it was a parent action it will push the requested action to the stack and calls the execute on the action.
+
+The processor also has the cancel method. Every class that has a reference to the processor can call the cancel method. When it's called it will call the cancel function on all the actions in the stack and clears the stack. The actions itself as descripted in the action section above this text it cancels all the action logic and set the state to canceled.
+
+At this time we only use this when the player gets hit. The `Levelgrid` It will call the cancel method on the processor. After that, it created a new `ReshuffleAction` and let that action reshuffle the board.
+
+#### ActionDebugWindow
+The actions are not normal monobehaviour that's why we created a simple tool. This tool is build for debug purpose and so we can see what the action are doing and what status they have. The actions will be show in a collapsible list that will placet he parant action on top and all the chained actions with a small indentation beneath them.
+
+(Picture of the chain action in the debug window)    
+    
 *** 
 
 ## Health System
