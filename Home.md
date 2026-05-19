@@ -3,6 +3,8 @@
 - [Pipeline](https://github.com/MikeHuijgen/Examen-Project/wiki/Pipeline)
 - [Moodboard](https://miro.com/app/board/uXjVGvntp00=/)
 - [Styleguide](https://miro.com/app/board/uXjVGvntp00=/)
+- [Version control](https://github.com/MikeHuijgen/Examen-Project/wiki/Version-control)
+  - [Github desktop](https://github.com/MikeHuijgen/Examen-Project/wiki/Github-desktop)
 
 ## Scrum documentation:
 - [Scrum conventions](https://github.com/MikeHuijgen/Examen-Project/wiki/Scrum-conventions)
@@ -11,8 +13,6 @@
   - [Sprint reviews](https://github.com/MikeHuijgen/Examen-Project/wiki/Sprint-reviews)
   - [Sprint Retrospectives](https://github.com/MikeHuijgen/Examen-Project/wiki/Sprint-retrospective)
   - [Usertests](https://github.com/MikeHuijgen/Examen-Project/wiki/Usertests)
-- [Version control](https://github.com/MikeHuijgen/Examen-Project/wiki/Version-control)
-  - [Github desktop](https://github.com/MikeHuijgen/Examen-Project/wiki/Github-desktop)
 
 ## Project documentation:
 - [Functional design](https://github.com/MikeHuijgen/Examen-Project/wiki/Functional-design)
