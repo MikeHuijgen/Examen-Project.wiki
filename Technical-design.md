@@ -335,7 +335,9 @@ At this time we only use this when the player gets hit. The `Levelgrid` It will 
 #### ActionDebugWindow
 The actions are not normal monobehaviour that's why we created a simple tool. This tool is build for debug purpose and so we can see what the action are doing and what status they have. The actions will be show in a collapsible list that will placet he parant action on top and all the chained actions with a small indentation beneath them.
 
-(Picture of the chain action in the debug window)    
+**Picture of the debug window**
+
+<img width="621" height="1171" alt="Screenshot 2026-05-19 183928" src="https://github.com/user-attachments/assets/86227559-9961-43a6-830e-d7b401672945"/>  
     
 *** 
 
