@@ -1,7 +1,7 @@
-## Editor
+## Editor:
 - [ActionDubuggerWindow] (Link naar page)
 
-## Framework
+## Framework:
 - [GridSystem, GridPosition, GridObject and GridHit](Link naar page)
 - [GridActionProcessor and GridActions](Link naar page) 
 - [LevelGrid](Link naar page)
