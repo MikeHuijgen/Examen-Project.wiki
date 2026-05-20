@@ -76,6 +76,6 @@ The action that is triggered when a player makes a swap in the board.
 | OnForwardSwapComplete() | None | Void | Private | The method that is invoked when the forward swap tweens are complete. It will look if the swap created a match. If so it create a new match action |
 | HandleReverseSwap() | None | Void | Private | If there is no match this method reverse the data swap that is done before and apply new tweens |
 | OnReverseSwapComplete() | None | Void | Private | The method that gets invoked when the reverse swap is completed and will invoke the `CompleteAction` to end the action life cycle |
-| Cancel() | None | Void | Public | The override method of the cancel method from the base class. This method kills all the tweens when the action is canceld and does the base cancel |
+| Cancel() | None | Void | Public | The override method of the cancel method from the base class. This method kills all the tweens when the action is canceled and does the base cancel |
 
 [SwapAction.cs script link](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/GridActions/SwapAction.cs)
