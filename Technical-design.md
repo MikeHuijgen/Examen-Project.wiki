@@ -47,6 +47,32 @@ flowchart TD
     L --> C[Update detects a queued attack item while Idle and takes the first item out]
 ```
 
+## Attack Energy
+Before the attack energy system was introduced the game felt very simple and easy, you just needed to get a match causing you to immediatly attack. After feedback from several testers and our customer we decided to add a bit more intricacy to our gameplay loop.
+
+The idea behind the Attack Energy system was to add something inbetween merging and attacking. You have an `Energy Bar` for each attack and that instead of merging directly causing you to attack you first need to fill up the adjacent energy bar, and only when that bar is full do you actually attack.
+
+![attack energy visual sheet](img/AttackEnergyVisualSheet.png)
+
+### Structure
+For the Attack Energy system i decided to split the back-end and visuals into different scripts accordingly named `AttackEnergy.cs` and `AttackEnergyVisuals.cs`.
+
+### AttackEnergy.cs
+The attack energy is subscribed to two effect channels, `MatchAttackEffectChannel` and `MatchDoubleDamageEffectChannel`. This is to subscribe handlers for an attack or double damage match to when the player does a succesful match. When the player matches an attack it has to check which attack it is and when they match a double damage move it can head right along to the `OnMatch()` method. `Onmatch()` handles updating the actual bar values and what should happen when a bar reaches completion.
+
+#### Energy Combo integration
+The amount of energy you gain per match depends on how high your combo is which is calculated in the `GetScaledGain()` method. It scales the amount you gain energy with based on the base and max increase values. The base increase value of the energy is determined by that `EnergyType`'s class and the max increase is set in the inspector of the attack energy. It also doesnt just keep on scaling it caps at a max combo value to make sure you dont get a ridiculously large increase if you have a really high combo.
+
+### AttackEnergyVisuals.cs
+Following the same design philosophy as the rest of the project the visuals are separated from the logic. `AttackEnergyVisuals.cs` listens to two events from `AttackEnergy.cs`: `OnEnergyChanged` and `OnMatchGained`.
+
+#### Bar Tween
+When energy changes the bar tweens to its new value using DOTween instead of snapping instantly. When the bar does reach full it plays a small punch scale animation to give satisfying visual feedback.
+
+#### Popup Text
+Every time energy is gained from a match a floating text popup appears showing how much energy was gained and for which attack. The text color matches the `DisplayColor` value set on that `EnergyType` so the player can see which bar was affected. The popup has a custom DOTween sequence to make it feel nice and smooth. If a new match happens before the popup finishes, the sequence is killed and restarted from the beginning so popups wont act wierd when interrupting eachother.
+
+
 ## Grid system
 
 ### Design behind it:
@@ -346,7 +372,7 @@ We acknowledged the need for an easy to use audio system early on in development
 
 Here is a visual overview of the audio system
 
-![image](img/AudioSystemVisualSheet.png)
+![Audio system visual sheet](img/AudioSystemVisualSheet.png)
 
 ### SoundData
 
