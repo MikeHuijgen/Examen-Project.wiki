@@ -641,3 +641,27 @@
 - Raphael: Worked with the game sound for the match and the swap with Mike. 
 - Joshua: Worked on the documenation. Fixed some issues with his own github. Helped with the tutorial sprites.
 </details>
+
+<details>
+  <summary>--/--/2026</summary>
+
+#### Stand-up Documentation:
+- Mike: Implementing the last SFX for the match 3 system. Going to work on the code documentation of the grid system and the match 3 system. 
+- Jonas: Implementing background music and fight music. Updating the technical design. 
+- Gerben: Implementing double damage indectator. Hit VFX and hit SFX. Updating technical and functional design for the oppentent and the \attack system.
+- Keith: Implementing the button SFX. Starting with visual sheets for the game over and health system.
+- Lin: Updating her personal documentation. 
+- Nica: Updating personal documentation. Helping with the documentation.
+- Raphael: Updating personal documentation and looking for a good sound effect for the button click. Working on Dutch exame.
+- Joshua: Working on personal documentation and working on the presentation.
+
+#### Stand-down Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+</details>
