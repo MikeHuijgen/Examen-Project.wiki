@@ -4,12 +4,9 @@ The HealthComponent is a self made tool that we use to give a Health value to th
 #### `ActionDebuggerWindow code explanation`
 | Variable name | Explanation |
 |------ |------|
-| maxHealth (Int) | It holds the health of the player/enemy as a `SerializeField` so that it chanched easily. but the max value will never get subtracted |
-| _currentHealth (int) | It inherent the max value of `maxHealth` and get used to keep the health by after some get subtracted |
-| damage (float) | Reverence to the `damage` and that value will get subtracted from `_currentHealth` |  
-| healthBar(UnityEvent) | Reverence to the `HealtBar.cs` |
-| OnDeath(UnityEvent) | This event gets called when `_currentHealth` reaches 0 and gets inVoke | 
-| OnTakeDamage(UnityEvent) | this event gets called when player gets damage and gets inVoke |  
+| CurrentGameStates (GameStates) | It holds the health of the player/enemy as a `SerializeField` so that it chanched easily. but the max value will never get subtracted |
+| _musicScource (AudioSource) | It inherent the max value of `maxHealth` and get used to keep the health by after some get subtracted |
+| _playerInput (GameObject) | Reverence to the `damage` and that value will get subtracted from `_currentHealth` |  
 
 | Method name | Explanation |
 |------ |------|
