@@ -3,7 +3,7 @@
 
 ## Framework:
 - [GridSystem, GridPosition, GridObject and GridHit](https://github.com/MikeHuijgen/Examen-Project/wiki/GridSystem,-GridPosition,-GridObject-and-GridHit)
-- [GridActionProcessor and GridActions](Link naar page) 
+- [GridActionProcessor and GridActions](https://github.com/MikeHuijgen/Examen-Project/wiki/GridActionProcessor-and-GridActions) 
 - [LevelGrid](Link naar page)
 - [BlockVisualManager](Link naar page)
 - [MatchDetector](Link naar page)
