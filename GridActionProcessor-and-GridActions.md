@@ -76,7 +76,7 @@ The action that is triggered when a player makes a swap in the board.
 | OnForwardSwapComplete() | None | Void | Private | The method that is invoked when the forward swap tweens are complete. It will look if the swap created a match. If so it create a new match action |
 | HandleReverseSwap() | None | Void | Private | If there is no match this method reverse the data swap that is done before and apply new tweens |
 | OnReverseSwapComplete() | None | Void | Private | The method that gets invoked when the reverse swap is completed and will invoke the `CompleteAction` to end the action life cycle |
-| Cancel() | None | Void | Public | The override method of the cancel method from the base class. This method kills all the tweens when the action is canceled and does the base cancel |
+| Cancel() | None | Void | Public | The override method of the cancel method from the base class. This method kills all the tweens when the action is canceled |
 
 [SwapAction.cs script link](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/GridActions/SwapAction.cs)
 
@@ -111,7 +111,10 @@ The action that handles collapsing the board and refilling it with random blocks
 |------ |------|------|------|------|
 | SwapAction() | SwapActionParameters | None | Public | The constructor of the collapse and fill action action |
 | Execute() | Action<BaseAction> | Void | Public | The override method of the base action. This will begin the logic of the collapse and fall. It cache all the data we need then calls the `HandleCollapse` and `HandleFill` methods. After they are done it will play every tween that is collected. It waits for them to be finsihed before checking if the collapse and fall created a new match |
-| | | | |
+| HandleCollapse() | Int | Void | Private | Gets all the block that need to be collapsed on the block. Swaps data of all the blocks that collapse to there new grid position. At last it creates tweens for every block that needs to fall to their new grid position and adds it to the `_tweens` list |
+| HandleFill() | Int | Void | Private | Does almost the same as the `HandleCollapse` method. This method checks if a gridobject has no match 3 block profile. If not then it creates a new `CreateTileAction`. At last it gets the tile tween from the new tile action that it just created and add it to the `_tweens` list |
+| CheckForNewMatchAfterCollapse() | None | Void | Private | After the collapse and fall tweens are finished it will check if it made a new match. If this is true it will make a new `MatchAction` and starts that logic again creating a chain action. If there is no new match it will just invoke the `CompleteAction` method | 
+| Cancel() | None | Void | Public | The override method of the cancel method from the base class. This method kills all the tweens in the `_sequence` when the action is canceled |
 
 
 
