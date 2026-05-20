@@ -1,5 +1,5 @@
 ## Editor:
-- [ActionDubuggerWindow] (Link naar page)
+- [ActionDubuggerWindow](https://github.com/MikeHuijgen/Examen-Project/wiki/ActionDubuggerWindow)
 
 ## Framework:
 - [GridSystem, GridPosition, GridObject and GridHit](Link naar page)
