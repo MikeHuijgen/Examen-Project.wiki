@@ -648,11 +648,11 @@
 #### Stand-up Documentation:
 - Mike: Implementing the last SFX for the match 3 system. Going to work on the code documentation of the grid system and the match 3 system. 
 - Jonas: Implementing background music and fight music. Updating the technical design. 
-- Gerben: Implementing double damage indectator. Hit VFX and hit SFX. Updating technical and functional design for the oppentent and the \attack system.
+- Gerben: Implementing double damage indicator. Hit VFX and hit SFX. Updating technical and functional design for the opponent and the \attack system.
 - Keith: Implementing the button SFX. Starting with visual sheets for the game over and health system.
 - Lin: Updating her personal documentation. 
 - Nica: Updating personal documentation. Helping with the documentation.
-- Raphael: Updating personal documentation and looking for a good sound effect for the button click. Working on Dutch exame.
+- Raphael: Updating personal documentation and looking for a good sound effect for the button click. Working on Dutch exam.
 - Joshua: Working on personal documentation and working on the presentation.
 
 #### Stand-down Documentation:
