@@ -419,6 +419,17 @@ If the game is `IsPaused` than an event `OnPauseStart` is invoked, which in turn
 
 But if it is not `IsPaused` the `pauzeMenu` is not active, while the event `OnPauseFinished` is called, which in turn calls again for a state from the `GameManager.cs`. The state that gets called is `ActiveGame` which is the normal state for `PauseMenu.cs`. What this state does is put the timeScale = 1, set the `_playerInput` active, and set the `musicScource` ignore to false.
 
+### Flow of how the PauseMenu is set up:
+```mermaid
+flowchart TD
+
+    A[PauseMenu] --> B[Press Button]
+    B --> C[Check if the game isPaused]
+    C --Yes--> D[Start the class ResumeGame witch set the pause screen off and inVoke a event OnPauseFinished witch calls on the state start]
+    C --No-->F[Start the class PauseGame witch set the pause screen On and inVoke a event OnPauseStart witch calls on the state pause]
+
+```
+
 ### `GameManager.cs`
 
 In here are the states for the `PauseMenu.cs` which consist of 2 classes. The classes are called `ActiveGame` and `FreezeGame`.
