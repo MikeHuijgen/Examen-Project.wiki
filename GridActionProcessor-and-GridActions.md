@@ -8,12 +8,55 @@ We use an action type system for our match 3 system. The system is build with tw
 ### GridActionProcessor
 The grid action processor is the brain behind the grid action system. It can call the execute method on a new action and save the action in a stack. It also can cancel the current chained action stack. For example we use this when the enemy hit you in the game. It cancel the current chain and then send a new shuffle grid action to the processor. 
 
-#### `GridACtionProcessor.cs code explanation`
+#### `GridActionProcessor.cs code explanation`
 | Variable name | Type | Access modifier | Explanation |
 |------ |------|------|------|
-| OnParentActionComplete  | Event action  | Public | This is the event that will be called when the first action that was the first in the action stack chain is completed |
+| OnParentActionComplete | Event action | Public | This is the event that will be called when the first action that was the first in the action stack chain is completed |
 | _actionStack | Stack<BaseAction> | Private | This is the stack itself. If a new action is given in the `ProcessAction` method it will be added to the stack |
 
 | Method name | Parameters | Return type | Access modifier | Explanation |
 |------ |------|------|------|------|
-| ProcessAction()  | BaseAction<T>, Action<BaseAction> | Void | Public | The is the main method of the processor.  |
+| ProcessAction()  | BaseAction<T>, Action<BaseAction> | Void | Public | The is the main method of the processor. It calls the execute on the action that is given in the parameters. The `T` is a `Generic`. We use this so we can process an action with any of the action parameters we defined per action |
+| OnActionComplete() | BaseAction | Void | Private | This method is given as a parameter with every action execute method. When an action is finished with their logic they will call this method that results in the removal of the action from the stack. It also calls the `OnParentActionComplete` event if the action is the stacks root action |
+| CancelCurrentChain() | None | Void | Public | It will call the cancel method on every action in the chain. Then it clears the stack |
+
+[GridActionProcessor.cs script link](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/GridActionProcessor/GridActionProcessor.cs)
+
+***
+
+### GridActions
+Everything that happends on the board is done by actions. We have at the moment five actions. The swap action, match action, create tile action, collapse and fall action and the reshuffle action. Those action all inherit from the `BaseAction`.
+
+#### BaseAction
+We have a normal abstract base action class. This calls contains the main methods and variables that every action needs to have. The second class is the abstarct base action, however this class use `Generics`. Every action has it's own parameters. To make this work with the base action inheritance we use Generics when creating a new action so we can pass any type of action paramaters we need.
+
+#### `BaseAction.cs code explanation`
+| Variable name | Type | Access modifier | Explanation |
+|------ |------|------|------|
+| action_context | ActionContext | Protected | This is the reference to the action context. The action context contains all the systems that an action can use. For example the `GridSystem`, `BlockVisualMangager` or the 'MatchDetector' |
+| on_action_complete | Action<BaseAction> | Protected | The `OnActionComplete` method that is given when the processor calls the execute. The method is stored in this variable |
+| actionState | ActionState | Public | The enum that just hold the state of the action. This can be 'Running', `Waiting`, `Canceled` or `Completed` |
+| Parent | BaseAction | Public | Reference to the parent action |
+| ChainedActions | Readonly list<BaseActions> | Public | The list that contains all the child chained action of this action. When the action created a new action in it's logic it will gets added in this list |
+| IsCanceled | Bool | Public | Returns if the action state is equal to canceled |
+| Root | BaseAction | Public | Gets the root action of the chained actions |
+
+| Method name | Parameters | Return type | Access modifier | Explanation |
+|------ |------|------|------|------|
+| Execute() | Action<BaseAction> | Void | Public | The virtual execute that can be override by any action. This is the method that gets called by the `GridActionProcessor` when a new action is processed |
+| Cancel() | None | Void | Public | The virtual cancel method that can be override by any action. This method is called when the action chain is getting canceled |
+| CompleteAction() | None | Void | Protected | This method is meant to be called when a certain action is done with it's logic. It will invoke the `on_action_complete` if the action is not canceled |
+| SetActionState | ActionState | Void | Public | A simple helper method so we can set the action state from outside the action itself |  
+
+#### `BaseAction.cs code explanation`
+| Variable name | Type | Access modifier | Explanation |
+|------ |------|------|------|
+| Parameters | Tparamaters | Public | Stores the parameters that are given when creating an action instance |
+
+| Method name | Parameters | Return type | Access modifier | Explanation |
+|------ |------|------|------|------|
+| BaseAction() | Tparameters | None | Public | The constructor of the base action. This is called when you create a new instance of an action | 
+
+[BaseAction.cs script link](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/GridActions/BaseAction.cs)
+
+***
