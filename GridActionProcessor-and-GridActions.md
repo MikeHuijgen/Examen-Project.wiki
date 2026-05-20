@@ -24,7 +24,7 @@ The grid action processor is the brain behind the grid action system. It can cal
 
 ***
 
-### GridAction
+### GridActions
 Everything that happends on the board is done by actions. We have at the moment five actions. The swap action, match action, create tile action, collapse and fall action and the reshuffle action. Those action all inherit from the `BaseAction`.
 
 #### BaseAction
@@ -45,8 +45,8 @@ We have a normal abstract base action class. This calls contains the main method
 |------ |------|------|------|------|
 | Execute() | Action<BaseAction> | Void | Public | The virtual execute that can be override by any action. This is the method that gets called by the `GridActionProcessor` when a new action is processed |
 | Cancel() | None | Void | Public | The virtual cancel method that can be override by any action. This method is called when the action chain is getting canceled |
-| CompleteAction() | None | Protected | This method is meant to be called when a certain action is done with it's logic. It will invoke the `on_action_complete` if the action is not canceled |
-| SetActionState | ActionState | Public | A simple helper method so we can set the action state from outside the action itself |  
+| CompleteAction() | None | Void | Protected | This method is meant to be called when a certain action is done with it's logic. It will invoke the `on_action_complete` if the action is not canceled |
+| SetActionState | ActionState | Void | Public | A simple helper method so we can set the action state from outside the action itself |  
 
 #### `BaseAction.cs code explanation`
 | Variable name | Type | Access modifier | Explanation |
