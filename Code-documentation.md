@@ -8,7 +8,7 @@
 - [BlockVisualManager](Link naar page)
 - [MatchDetector](Link naar page)
 - [HealthComponent](https://github.com/MikeHuijgen/Examen-Project/wiki/HealthComponent) 
-- [GameManager](Link naar page) 
+- [GameManager](https://github.com/MikeHuijgen/Examen-Project/wiki/_new) 
 
 ## Data: 
 - [OnGameOverChanel](Link naar page) 
