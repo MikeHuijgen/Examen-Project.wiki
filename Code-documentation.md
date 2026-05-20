@@ -7,7 +7,7 @@
 - [LevelGrid](Link naar page)
 - [BlockVisualManager](Link naar page)
 - [MatchDetector](Link naar page)
-- [HealthComponent](Link naar page) 
+- [HealthComponent](https://github.com/MikeHuijgen/Examen-Project/wiki/HealthComponent) 
 - [GameManager](Link naar page) 
 
 ## Data: 
