@@ -1,78 +1,3 @@
-## Attack System
-
-### System Progression
-The attack system has gone through many stages throughout the project. This system is connected to most mechanics that are created for this project and had to be updated again and again to read/ access these. This system started out as reading scriptable object attacks from the opponent to implement dodging mechanics. Now it manages many more systems like: Health, Charge Timing, Attack Timing, Attack Queueing, Animations, ect. The content below will describe how these are being managed.
-
-### Scriptable Object Attack Data
-All the attack data that is used in the project is stored in scriptable objects. These objects are defined with these two classes and their variables:
-
-- Base Attack: damage, attack animation, and attack duration Time.
-  - Opponent Attack: direction, charge animation, and charge duration time.
-
-Opponent Attack inherits from Base Attack here meaning the opponent will have all variables from both Scriptable Object Classes.
-
-### Enum States
-Most of the Attack System is managed by a simple Enum State Machine. This Enum uses 3 states: Idle, Charging, and Attacking. These states are being checked/ read in update.
-
-- When Idle: Checks if attacks are stored in the queue
-- When Charging: Handles executing the charge from the opponent and when the charge ends based on the Opponent Attack scriptable object data
-- When Attacking: Handles executing the attack from both the player and opponent and when the attack ends based on the given scriptable object data
-
-This state machine is very important because it makes sure attacks get called once every time without starting new attacks before they end.
-
-### Attack Queue
-All attack inputs are getting stored in an attack queue. This queue was created because the grid can output multiple attack inputs in a rapid flow causing much confusion in attack order. The queue also fixed other problems like attack animations getting cancelled, the opponent and the player killing each other at the same time, and animations getting locked causing weird visual attack behaviour. 
-
-The only attack that doesn't use the queue is the multiplier. This is just a boolean check that multiplies the damage from the first player attack that comes out of the queue.
-
-### Visual process:
-
-```mermaid
-flowchart TD
-
-    A[Attack data is send by either the grid match 3 system or the opponent system] --> B[This attack data gets stored in the attack queue]
-    B --> C[Update detects a queued attack item while in the idle enum state and takes the first item out]
-    C --> D[Determines if the attack data is a player attack or opponent attack]
-    D -- Opponent --> E[Enum state changes to charge state]
-    D -- Player --> G[Enum state changes to attack state]
-    E --> F[Starts the charge output based on the attack data from the item]
-    F --> G[Determines if the attack data is a player attack or opponent attack]
-    G -- Opponent --> H[Starts directional attack]
-    G -- Player --> J[Damage to opponent based on attack data from item]
-    H --> I[Determines if the player dodged the attack successfully]
-    I -- Failed Dodge --> K[Damage to player based on attack data from item]
-    I -- Dodged successfully --> L[Switched to idle state]
-    J --> L[Switched to idle state]
-    K --> L[Switched to idle state]
-    L --> C[Update detects a queued attack item while Idle and takes the first item out]
-```
-
-## Attack Energy
-Before the attack energy system was introduced the game felt very simple and easy, you just needed to get a match causing you to immediatly attack. After feedback from several testers and our customer we decided to add a bit more intricacy to our gameplay loop.
-
-The idea behind the Attack Energy system was to add something inbetween merging and attacking. You have an `Energy Bar` for each attack and that instead of merging directly causing you to attack you first need to fill up the adjacent energy bar, and only when that bar is full do you actually attack.
-
-![attack energy visual sheet](img/AttackEnergyVisualSheet.png)
-
-### Structure
-For the Attack Energy system i decided to split the back-end and visuals into different scripts accordingly named `AttackEnergy.cs` and `AttackEnergyVisuals.cs`.
-
-### AttackEnergy.cs
-The attack energy is subscribed to two effect channels, `MatchAttackEffectChannel` and `MatchDoubleDamageEffectChannel`. This is to subscribe handlers for an attack or double damage match to when the player does a succesful match. When the player matches an attack it has to check which attack it is and when they match a double damage move it can head right along to the `OnMatch()` method. `Onmatch()` handles updating the actual bar values and what should happen when a bar reaches completion.
-
-#### Energy Combo integration
-The amount of energy you gain per match depends on how high your combo is which is calculated in the `GetScaledGain()` method. It scales the amount you gain energy with based on the base and max increase values. The base increase value of the energy is determined by that `EnergyType`'s class and the max increase is set in the inspector of the attack energy. It also doesnt just keep on scaling it caps at a max combo value to make sure you dont get a ridiculously large increase if you have a really high combo.
-
-### AttackEnergyVisuals.cs
-Following the same design philosophy as the rest of the project the visuals are separated from the logic. `AttackEnergyVisuals.cs` listens to two events from `AttackEnergy.cs`: `OnEnergyChanged` and `OnMatchGained`.
-
-#### Bar Tween
-When energy changes the bar tweens to its new value using DOTween instead of snapping instantly. When the bar does reach full it plays a small punch scale animation to give satisfying visual feedback.
-
-#### Popup Text
-Every time energy is gained from a match a floating text popup appears showing how much energy was gained and for which attack. The text color matches the `DisplayColor` value set on that `EnergyType` so the player can see which bar was affected. The popup has a custom DOTween sequence to make it feel nice and smooth. If a new match happens before the popup finishes, the sequence is killed and restarted from the beginning so popups wont act wierd when interrupting eachother.
-
-
 ## Grid system
 
 ### Design behind it:
@@ -366,6 +291,90 @@ The actions are not normal monobehaviour that's why we created a simple tool. Th
 <img width="621" height="1171" alt="Screenshot 2026-05-19 183928" src="https://github.com/user-attachments/assets/86227559-9961-43a6-830e-d7b401672945"/>  
     
 *** 
+
+## Attack System
+
+### System Progression
+The attack system has gone through many stages throughout the project. This system is connected to most mechanics that are created for this project and had to be updated again and again to read/ access these. This system started out as reading scriptable object attacks from the opponent to implement dodging mechanics. Now it manages many more systems like: Health, Charge Timing, Attack Timing, Attack Queueing, Animations, ect. The content below will describe how these are being managed.
+
+### Scriptable Object Attack Data
+All the attack data that is used in the project is stored in scriptable objects. These objects are defined with these two classes and their variables:
+
+- Base Attack: damage, attack animation, and attack duration Time.
+  - Opponent Attack: direction, charge animation, and charge duration time.
+
+Opponent Attack inherits from Base Attack here meaning the opponent will have all variables from both Scriptable Object Classes.
+
+### Enum States
+Most of the Attack System is managed by a simple Enum State Machine. This Enum uses 3 states: Idle, Charging, and Attacking. These states are being checked/ read in update.
+
+- When Idle: Checks if attacks are stored in the queue
+- When Charging: Handles executing the charge from the opponent and when the charge ends based on the Opponent Attack scriptable object data
+- When Attacking: Handles executing the attack from both the player and opponent and when the attack ends based on the given scriptable object data
+
+This state machine is very important because it makes sure attacks get called once every time without starting new attacks before they end.
+
+### Attack Queue
+All attack inputs are getting stored in an attack queue. This queue was created because the grid can output multiple attack inputs in a rapid flow causing much confusion in attack order. The queue also fixed other problems like attack animations getting cancelled, the opponent and the player killing each other at the same time, and animations getting locked causing weird visual attack behaviour. 
+
+The only attack that doesn't use the queue is the multiplier. This is just a boolean check that multiplies the damage from the first player attack that comes out of the queue.
+
+### Visual process:
+
+```mermaid
+flowchart TD
+
+    A[Attack data is send by either the grid match 3 system or the opponent system] --> B[This attack data gets stored in the attack queue]
+    B --> C[Update detects a queued attack item while in the idle enum state and takes the first item out]
+    C --> D[Determines if the attack data is a player attack or opponent attack]
+    D -- Opponent --> E[Enum state changes to charge state]
+    D -- Player --> G[Enum state changes to attack state]
+    E --> F[Starts the charge output based on the attack data from the item]
+    F --> G[Determines if the attack data is a player attack or opponent attack]
+    G -- Opponent --> H[Starts directional attack]
+    G -- Player --> J[Damage to opponent based on attack data from item]
+    H --> I[Determines if the player dodged the attack successfully]
+    I -- Failed Dodge --> K[Damage to player based on attack data from item]
+    I -- Dodged successfully --> L[Switched to idle state]
+    J --> L[Switched to idle state]
+    K --> L[Switched to idle state]
+    L --> C[Update detects a queued attack item while Idle and takes the first item out]
+```
+
+## Opponent Behaviour
+The opponent behaviour manages which opponent attacks are getting triggered and when these attacks are getting added to the Attack System Queue. Different attacks exist out of 'Left Punch', 'Right Punch', and 'Up Punch'. These attacks are all OpponentAttack scriptable objects and are picked at random by this system. This happens when the _idleTimer runs out which is decided by a random length time value (MinAttackDelayTime, MaxAttackDelayTime). This process will keep repeating itself until either the player looses, the player wins, or when the player pauses the game.
+
+### Warning Indicators
+The Warning Indicators are UI objects that warn the player of the attack direction on the screen. These object get enabled/ disabled based on the active attack. The correct indicator gets enabled in HandleAttackDelay() which is done by reading the direction int from the randomly selected OpponentAttack scriptable object. The indicators also get disabled on an Invoke when the opponent finished it's attack in the attack system. This means that dodging late while the indicators are still visible still hurts the player (as intended).
+
+*WIP*
+
+### 
+
+## Attack Energy
+Before the attack energy system was introduced the game felt very simple and easy, you just needed to get a match causing you to immediatly attack. After feedback from several testers and our customer we decided to add a bit more intricacy to our gameplay loop.
+
+The idea behind the Attack Energy system was to add something inbetween merging and attacking. You have an `Energy Bar` for each attack and that instead of merging directly causing you to attack you first need to fill up the adjacent energy bar, and only when that bar is full do you actually attack.
+
+![attack energy visual sheet](img/AttackEnergyVisualSheet.png)
+
+### Structure
+For the Attack Energy system i decided to split the back-end and visuals into different scripts accordingly named `AttackEnergy.cs` and `AttackEnergyVisuals.cs`.
+
+### AttackEnergy.cs
+The attack energy is subscribed to two effect channels, `MatchAttackEffectChannel` and `MatchDoubleDamageEffectChannel`. This is to subscribe handlers for an attack or double damage match to when the player does a succesful match. When the player matches an attack it has to check which attack it is and when they match a double damage move it can head right along to the `OnMatch()` method. `Onmatch()` handles updating the actual bar values and what should happen when a bar reaches completion.
+
+#### Energy Combo integration
+The amount of energy you gain per match depends on how high your combo is which is calculated in the `GetScaledGain()` method. It scales the amount you gain energy with based on the base and max increase values. The base increase value of the energy is determined by that `EnergyType`'s class and the max increase is set in the inspector of the attack energy. It also doesnt just keep on scaling it caps at a max combo value to make sure you dont get a ridiculously large increase if you have a really high combo.
+
+### AttackEnergyVisuals.cs
+Following the same design philosophy as the rest of the project the visuals are separated from the logic. `AttackEnergyVisuals.cs` listens to two events from `AttackEnergy.cs`: `OnEnergyChanged` and `OnMatchGained`.
+
+#### Bar Tween
+When energy changes the bar tweens to its new value using DOTween instead of snapping instantly. When the bar does reach full it plays a small punch scale animation to give satisfying visual feedback.
+
+#### Popup Text
+Every time energy is gained from a match a floating text popup appears showing how much energy was gained and for which attack. The text color matches the `DisplayColor` value set on that `EnergyType` so the player can see which bar was affected. The popup has a custom DOTween sequence to make it feel nice and smooth. If a new match happens before the popup finishes, the sequence is killed and restarted from the beginning so popups wont act wierd when interrupting eachother.
 
 ## Audio System
 We acknowledged the need for an easy to use audio system early on in development as using audiosources on every object that makes a sound can be very tedious. Our goal was to be able to easily activate sound effects from within a script using minimal code.
