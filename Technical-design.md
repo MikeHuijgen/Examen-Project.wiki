@@ -445,7 +445,7 @@ flowchart TD
     A[GameManager] --> B[When scene start call on the ActiveGame Class]
     B --> C[create a class called FreezeGame witch put the player input off and stop the gameplay]
     C --> D[Create a class called ActiveGame witch make sure the input is on and game is ongoing]
-    d --> F[Create a class called ChancheGameStates witch handel the current states witch consist of start witch calls ActiveGame and pause witch calls FreezeGame]
+    D --> F[Create a class called ChancheGameStates witch handel the current states witch consist of start witch calls ActiveGame and pause witch calls FreezeGame]
 
 ```
 
