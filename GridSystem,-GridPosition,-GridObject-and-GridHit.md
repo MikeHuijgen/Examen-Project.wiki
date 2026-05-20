@@ -33,3 +33,21 @@ As mentioned earlier the grid system is the main script that make the system wor
 | SelectTileByGridPosition | GridPosition | Void | Public | Get a grid tile visual and let it know it's been selected and this will result in the tile having a green background |
 | DeselectTileByGridPosition | GridPosition | Void | Public | Get a grid tile visual and let it know it's been deselected and this will result in the tile returning to it's original background color |
 | DisposeMatchData | HasSet<Match> | Void | Public | Dispose the block profile data from all the matched gridprofiles | 
+
+### GridPosition
+This is a small struct we use to store the X and Y positions in the grid. The grid position is used for a lot of systems. We mainly use it to see if two grid positions are equal, calculate from and to world or a grid position and use to calculate if a player touch a grid position or is out of bounds. 
+
+#### `GridPosition.cs code explanation`
+| Variable name | Type | Access modifier | Explanation |
+|------ |------|------|------|
+| X| Int | Public | A reference to the X position of the grid position |
+| Y | Int | Public | A reference to the Y position of the grid position |
+
+| Method name | Parameters | Return type | Access modifier | Explanation |
+|------|------|------|------|------|
+| GridPosition() | Int, Int | None | Public | The constructor of the grid position. This will be called when you create a new grid position |
+| ToString() | None | None | Public | This is a override of the normal ToString() method. We now display the X and Y so we can use ToString for debugging |
+
+### GridObject
+
+
