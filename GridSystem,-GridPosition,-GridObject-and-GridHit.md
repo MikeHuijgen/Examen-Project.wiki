@@ -1,2 +1,2 @@
 ## General
-The grid system is designed with DOD (data oriented design) in mind. This is why we have multipble scripts that make the 
+The grid system is designed with DOD (data oriented design) in mind. This is why we have multipble scripts that make the complete grid system. The grid system holds all the important methods that other scripts need to request data changes or get receive data from the grid. The grid position, grid object and grid hit are pure data 
