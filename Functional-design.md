@@ -142,8 +142,25 @@ The player needs to fill up energy canisters visualized on the screen as bottles
 
 ***
 
+## Opponent Behaviour
+The Opponent behaviour system manages the opponent attack timings and it's 3 directional attacks: `Left punch`, `Right punch`, and `Up punch`. The system will start random time intervals between two given values. The opponent will then start a random selected attack out of the three directional attacks every time the timer ends. This system keeps repeating until the player either wins or looses (or pauses the game).
+
+### Purpose:
+- Adds danger and a possibility of loosing. This causes the player to stay focussed and on edge while trying to beat the opponent at the same time.
+
+### Input/Trigger:
+- Random time intervals into random selected attacks
+- Sends selected attack to the Attack System queue
+
+### Behaviour:
+- Random time between two values gets selected
+- Random directional attack gets selected when timer runs out
+
+### Outcome:
+- Opponent will damage the player when the player dodges his attack unsuccessfully.
+
 ## Dodge Mechanic
-The player can dodge to attack incoming enemy attacks, enemy attacks can be in 3 directions; `Left`, `middle` and `right`. The player has the possiblity to dodge in either one of those directions and must thus dodge in the opposite direction that the enemy is attacking in. The player can control which direction they dodge by tapping any of the dodge direction buttons at the bottom of the screen. A red indicator appears when the enemy attacks telling you that the enemy is going to attack soon and in which direction.
+The player can dodge to attack incoming enemy attacks, enemy attacks can be in 3 directions; `Left`, `middle` and `right`. The player has the possibility to dodge in either one of those directions and must thus dodge in the opposite direction that the enemy is attacking in. The player can control which direction they dodge by tapping any of the dodge direction buttons at the bottom of the screen. A red indicator appears when the enemy attacks telling you that the enemy is going to attack soon and in which direction.
 
 ### Purpose:
 Gives the player a defensive action during enemy attacks.
