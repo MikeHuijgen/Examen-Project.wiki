@@ -10,6 +10,8 @@ The HealthComponent is a self made tool that we use to give a Health value to th
 
 | Method name | Explanation |
 |------ |------|
-| TakeDamage(damage, int) | This is where the `_currenthealth` gets subtracted when it gets `damage`, And keep track of the state for when it reach 0 or below.|
+| FreezeGame(IEnumerator) | When this gets called it turns the  |
+| ActiveGame() | When This gets called the scene `timeScale` becomes 1 and makes sure the `_playerInput` and the audio works normal|
+| ChancheGameStates(enemValue, int) | This is where the states get chanched from start to pause|
 
-[HealthComponent.cs](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/HealthComponent/HealthComponent.cs)
+[GameManager.cs](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/States/GameManager.cs)
