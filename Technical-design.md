@@ -1,52 +1,3 @@
-## Attack System
-
-### System Progression
-The attack system has gone through many stages throughout the project. This system is connected to most mechanics that are created for this project and had to be updated again and again to read/ access these. This system started out as reading scriptable object attacks from the opponent to implement dodging mechanics. Now it manages many more systems like: Health, Charge Timing, Attack Timing, Attack Queueing, Animations, ect. The content below will describe how these are being managed.
-
-### Scriptable Object Attack Data
-All the attack data that is used in the project is stored in scriptable objects. These objects are defined with these two classes and their variables:
-
-- Base Attack: damage, attack animation, and attack duration Time.
-  - Opponent Attack: direction, charge animation, and charge duration time.
-
-Opponent Attack inherits from Base Attack here meaning the opponent will have all variables from both Scriptable Object Classes.
-
-### Enum States
-Most of the Attack System is managed by a simple Enum State Machine. This Enum uses 3 states: Idle, Charging, and Attacking. These states are being checked/ read in update.
-
-- When Idle: Checks if attacks are stored in the queue
-- When Charging: Handles executing the charge from the opponent and when the charge ends based on the Opponent Attack scriptable object data
-- When Attacking: Handles executing the attack from both the player and opponent and when the attack ends based on the given scriptable object data
-
-This state machine is very important because it makes sure attacks get called once every time without starting new attacks before they end.
-
-### Attack Queue
-All attack inputs are getting stored in an attack queue. This queue was created because the grid can output multiple attack inputs in a rapid flow causing much confusion in attack order. The queue also fixed other problems like attack animations getting cancelled, the opponent and the player killing each other at the same time, and animations getting locked causing weird visual attack behaviour. 
-
-The only attack that doesn't use the queue is the multiplier. This is just a boolean check that multiplies the damage from the first player attack that comes out of the queue.
-
-### Visual process:
-
-```mermaid
-flowchart TD
-
-    A[Attack data is send by either the grid match 3 system or the opponent system] --> B[This attack data gets stored in the attack queue]
-    B --> C[Update detects a queued attack item while in the idle enum state and takes the first item out]
-    C --> D[Determines if the attack data is a player attack or opponent attack]
-    D -- Opponent --> E[Enum state changes to charge state]
-    D -- Player --> G[Enum state changes to attack state]
-    E --> F[Starts the charge output based on the attack data from the item]
-    F --> G[Determines if the attack data is a player attack or opponent attack]
-    G -- Opponent --> H[Starts directional attack]
-    G -- Player --> J[Damage to opponent based on attack data from item]
-    H --> I[Determines if the player dodged the attack successfully]
-    I -- Failed Dodge --> K[Damage to player based on attack data from item]
-    I -- Dodged successfully --> L[Switched to idle state]
-    J --> L[Switched to idle state]
-    K --> L[Switched to idle state]
-    L --> C[Update detects a queued attack item while Idle and takes the first item out]
-```
-
 ## Grid system
 
 ### Design behind it:
@@ -341,6 +292,56 @@ The actions are not normal monobehaviour that's why we created a simple tool. Th
     
 *** 
 
+## Attack System
+
+### System Progression
+The attack system has gone through many stages throughout the project. This system is connected to most mechanics that are created for this project and had to be updated again and again to read/ access these. This system started out as reading scriptable object attacks from the opponent to implement dodging mechanics. Now it manages many more systems like: Health, Charge Timing, Attack Timing, Attack Queueing, Animations, ect. The content below will describe how these are being managed.
+
+### Scriptable Object Attack Data
+All the attack data that is used in the project is stored in scriptable objects. These objects are defined with these two classes and their variables:
+
+- Base Attack: damage, attack animation, and attack duration Time.
+  - Opponent Attack: direction, charge animation, and charge duration time.
+
+Opponent Attack inherits from Base Attack here meaning the opponent will have all variables from both Scriptable Object Classes.
+
+### Enum States
+Most of the Attack System is managed by a simple Enum State Machine. This Enum uses 3 states: Idle, Charging, and Attacking. These states are being checked/ read in update.
+
+- When Idle: Checks if attacks are stored in the queue
+- When Charging: Handles executing the charge from the opponent and when the charge ends based on the Opponent Attack scriptable object data
+- When Attacking: Handles executing the attack from both the player and opponent and when the attack ends based on the given scriptable object data
+
+This state machine is very important because it makes sure attacks get called once every time without starting new attacks before they end.
+
+### Attack Queue
+All attack inputs are getting stored in an attack queue. This queue was created because the grid can output multiple attack inputs in a rapid flow causing much confusion in attack order. The queue also fixed other problems like attack animations getting cancelled, the opponent and the player killing each other at the same time, and animations getting locked causing weird visual attack behaviour. 
+
+The only attack that doesn't use the queue is the multiplier. This is just a boolean check that multiplies the damage from the first player attack that comes out of the queue.
+
+### Visual process:
+
+```mermaid
+flowchart TD
+
+    A[Attack data is send by either the grid match 3 system or the opponent system] --> B[This attack data gets stored in the attack queue]
+    B --> C[Update detects a queued attack item while in the idle enum state and takes the first item out]
+    C --> D[Determines if the attack data is a player attack or opponent attack]
+    D -- Opponent --> E[Enum state changes to charge state]
+    D -- Player --> G[Enum state changes to attack state]
+    E --> F[Starts the charge output based on the attack data from the item]
+    F --> G[Determines if the attack data is a player attack or opponent attack]
+    G -- Opponent --> H[Starts directional attack]
+    G -- Player --> J[Damage to opponent based on attack data from item]
+    H --> I[Determines if the player dodged the attack successfully]
+    I -- Failed Dodge --> K[Damage to player based on attack data from item]
+    I -- Dodged successfully --> L[Switched to idle state]
+    J --> L[Switched to idle state]
+    K --> L[Switched to idle state]
+    L --> C[Update detects a queued attack item while Idle and takes the first item out]
+```
+
+
 ## Audio System
 We acknowledged the need for an easy to use audio system early on in development as using audiosources on every object that makes a sound can be very tedious. Our goal was to be able to easily activate sound effects from within a script using minimal code.
 
@@ -522,17 +523,3 @@ flowchart TD
     F -->G
 
 ```
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
