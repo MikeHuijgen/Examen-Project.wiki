@@ -3,6 +3,8 @@ The grid system is designed with DOD (data oriented design) in mind. This is why
 
 **To read more about the general design of the grid system go to the [Functional design page](https://github.com/MikeHuijgen/Examen-Project/wiki/Functional-design) or the [technical design page](https://github.com/MikeHuijgen/Examen-Project/wiki/Technical-design).** 
 
+***
+
 ### Grid system
 As mentioned earlier the grid system is the main script that make the system work. The most important part of the grid system is that it holds the truth of the grid in data for. The script is not a normal MonoBehaviour, so you need to make you own `new instance`. When you create a new grid system you need to give the grid height, width, cell height and cell width as paramteres. With the parameters it will set up a 2D grid array of grid objects. The grid system has helper methods that many scripts can use to reqeust data changes or recieve data. For example the grid system can calculate the gridposition from a world position and vise versa. 
 
@@ -36,6 +38,8 @@ As mentioned earlier the grid system is the main script that make the system wor
 
 [GridSystem.cs script link](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/GridSystem/GridSystem.cs)
 
+***
+
 ### GridPosition
 This is a small struct we use to store the X and Y positions in the grid. The grid position is used for a lot of systems. We mainly use it to see if two grid positions are equal, calculate from and to world or a grid position and use to calculate if a player touch a grid position or is out of bounds. 
 
@@ -51,6 +55,8 @@ This is a small struct we use to store the X and Y positions in the grid. The gr
 | ToString() | None | None | Public | This is a override of the normal ToString() method. We now display the X and Y so we can use ToString for debugging |
 
 [GridPosition.cs script link](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/GridPosition/GridPosition.cs)
+
+***
 
 ### GridObject
 A GridObject represents the data layer of a single cell in the grid.
@@ -85,6 +91,8 @@ The grid acts as the owner of these GridObjects, storing one object per grid pos
 | SetMatch3BlockProfile() | Match3BlockProfile | Void | Public | Override the stored match 3 block profile with the given match 3 block profile |
 
 [GridObject.cs script link](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/GridObject/GridObject.cs)
+
+***
 
 #### GridHit
 The grid hit is a struct we use to store a swipe move information. With only the hitted grid position we could not calculate the end grid position when the player is swiping. With the grit hit we can store the grid position and the raw finger position values.
