@@ -7,3 +7,15 @@
 - [LevelGrid](Link naar page)
 - [BlockVisualManager](Link naar page)
 - [MatchDetector](Link naar page)
+- [HealthComponent](Link naar page) 
+- [GameManager](Link naar page) 
+
+## Data: 
+- [OnGameOverChanel](Link naar page) 
+
+## UI:
+- [HealthBar](Link naar page) 
+- [PauseScreen](Link naar page) 
+- [PauseMenu](Link naar page) 
+- [GameOver](Link naar page) 
+- [SceneLoader](Link naar page) 
