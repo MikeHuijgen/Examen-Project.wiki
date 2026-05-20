@@ -60,3 +60,22 @@ We have a normal abstract base action class. This calls contains the main method
 [BaseAction.cs script link](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/GridActions/BaseAction.cs)
 
 ***
+#### SwapAction
+The action that is triggered when a player makes a swap in the board.
+
+#### `SwapAction.cs code explanation`
+| Variable name | Type | Access modifier | Explanation |
+|------ |------|------|------|
+| _sequence | Sequence | Private | The sequence that holds the `DOTweens` animations |
+
+| Method name | Parameters | Return type | Access modifier | Explanation |
+|------ |------|------|------|------|
+| SwapAction() | SwapActionParameters | None | Public | The constructor of the swap action |
+| Execute() | Action<BaseAction> | Void | Public | The override of the execute method from the base class. It starts the swap action logic |
+| HandleForwardSwap() | None | Void | Private | Handles the forward swap logic. Swaps the grid data and apply a tween |
+| OnForwardSwapComplete() | None | Void | Private | The method that is invoked when the forward swap tweens are complete. It will look if the swap created a match. If so it create a new match action |
+| HandleReverseSwap() | None | Void | Private | If there is no match this method reverse the data swap that is done before and apply new tweens |
+| OnReverseSwapComplete() | None | Void | Private | The method that gets invoked when the reverse swap is completed and will invoke the `CompleteAction` to end the action life cycle |
+| Cancel() | None | Void | Public | The override method of the cancel method from the base class. This method kills all the tweens when the action is canceld and does the base cancel |
+
+[SwapAction.cs script link](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/GridActions/SwapAction.cs)
