@@ -352,7 +352,7 @@ Here is a visual overview of the audio system
 
 A SoundData object holds important data about a specific sound such as:
 
-- The identifyer
+- The identifier
 - The audio clip
 - The volume
 - The pitch
@@ -362,7 +362,21 @@ Each sound effect in the game should have their own SoundData object which then 
 
 ### AudioManager
 
-wip
+The AudioManager is a singleton which is responsible for playing and stopping all the sounds of the game.
+
+#### Playing a sound through the AudioManager
+
+The AudioManager can play a specific sound effect by getting the identifier of a sound with which it looks into its dictionary of SoundData objects and grabs the SoundData object that has a matching identifier. Then it uses the AudioPool to get an audio source which it then changes the values of to match the values in the SoundData.
+
+Example usage in a script: `AudioManager.Instance.PlaySound("SoundIdentifier")`
+
+### AudioPool
+
+To keep things performant we are using the object pooling principle to instantiate a set amount of audio sources on game start.
+
+You can get an audio source by calling `GetAudioSource()` which then enabled and returns a valid audio source.
+
+And you can return an audio source by calling `ReturnAudioSource()` which disables it and puts it back in the queue to be reused.
 
 ***
 
