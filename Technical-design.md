@@ -438,6 +438,17 @@ What the  `ActiveGame` do is make sure that the `timeScale` is 1 and the `_playe
 
 The `FreexeGame` class is what pauses the game. This is done by turning the `timeScale` to 0 and putting the `_playerInput` off. Other than that, it also ignores the listener pause of the `musicScource so that it still can play when paused. The ignore gets put off in `ActiveGame` state.
 
+### Flow of how the GameManager is set up:
+```mermaid
+flowchart TD
+
+    A[GameManager] --> B[When scene start call on the ActiveGame Class]
+    B --> C[create a class called FreezeGame witch put the player input off and stop the gameplay]
+    C --> D[Create a class called ActiveGame witch make sure the input is on and game is ongoing]
+    d --> F[Create a class called ChancheGameStates witch handel the current states witch consist of start witch calls ActiveGame and pause witch calls FreezeGame]
+
+```
+
 ### `SceneLoader.cs`
 
 This script is mostly used by buttons as a navigator to change scenes, with an example being the `PauseScreen` prefab.
