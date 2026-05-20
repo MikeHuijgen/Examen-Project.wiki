@@ -27,7 +27,7 @@ The grid action processor is the brain behind the grid action system. It can cal
 ### GridActions
 Everything that happends on the board is done by actions. We have at the moment five actions. The swap action, match action, create tile action, collapse and fall action and the reshuffle action. Those action all inherit from the `BaseAction`.
 
-#### BaseAction
+### BaseAction
 We have a normal abstract base action class. This calls contains the main methods and variables that every action needs to have. The second class is the abstarct base action, however this class use `Generics`. Every action has it's own parameters. To make this work with the base action inheritance we use Generics when creating a new action so we can pass any type of action paramaters we need.
 
 #### `BaseAction.cs code explanation`
@@ -60,7 +60,7 @@ We have a normal abstract base action class. This calls contains the main method
 [BaseAction.cs script link](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/GridActions/BaseAction.cs)
 
 ***
-#### SwapAction
+### SwapAction
 The action that is triggered when a player makes a swap in the board.
 
 #### `SwapAction.cs code explanation`
@@ -79,3 +79,39 @@ The action that is triggered when a player makes a swap in the board.
 | Cancel() | None | Void | Public | The override method of the cancel method from the base class. This method kills all the tweens when the action is canceled and does the base cancel |
 
 [SwapAction.cs script link](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/GridActions/SwapAction.cs)
+
+***
+### MatchAction
+The action that handles the matching logic.
+
+#### `SwapAction.cs code explanation`
+| Method name | Parameters | Return type | Access modifier | Explanation |
+|------ |------|------|------|------|
+| MatchAction() | MatchActionParameters | None | Public | The constructor of the Match action |
+| Execute() | Action<BaseAction> | Void | Public | The override of the execute method from the base class. It starts the Match action logic. After the main logic it created a new collapse and fill action |
+| ActivateMatchEffect() | HashSet<Match> | Void | Private | The method will activate all the match effects of a match that is in the HashSet. Plays the break block VFX and activate the attack channel event system|
+
+[MatchAction.cs script link](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/GridActions/MatchAction.cs)
+
+***
+### CollapseAndFillAction
+The action that handles collapsing the board and refilling it with random blocks on top. Letting the full board fal at the same time with tweens.
+
+#### `SwapAction.cs code explanation`
+| Variable name | Type | Access modifier | Explanation |
+|------ |------|------|------|
+| _spawnOffset | Float | Private| The spawn ofset for the new spawned in blocks that need to fill the top after the collapse |
+| _tweens | List<Tween> | Private | A list of tweensf ort he falling blocks |
+| _gridHeight | Int | Private | Reference to the grid height |
+| _gridWidth | Int | Private | Reference to the grid width |
+| _grid | GridObject[,] | Private | Reference to the 2D grid itself |
+| _sequence | Sequence | Private | The sequence that holds the `DOTweens` animations |
+
+| Method name | Parameters | Return type | Access modifier | Explanation |
+|------ |------|------|------|------|
+| SwapAction() | SwapActionParameters | None | Public | The constructor of the collapse and fill action action |
+| Execute() | Action<BaseAction> | Void | Public | The override method of the base action. This will begin the logic of the collapse and fall. It cache all the data we need then calls the `HandleCollapse` and `HandleFill` methods. After they are done it will play every tween that is collected. It waits for them to be finsihed before checking if the collapse and fall created a new match |
+| | | | |
+
+
+
