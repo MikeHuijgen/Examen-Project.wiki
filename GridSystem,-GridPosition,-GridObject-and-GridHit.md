@@ -34,13 +34,15 @@ As mentioned earlier the grid system is the main script that make the system wor
 | DeselectTileByGridPosition | GridPosition | Void | Public | Get a grid tile visual and let it know it's been deselected and this will result in the tile returning to it's original background color |
 | DisposeMatchData | HasSet<Match> | Void | Public | Dispose the block profile data from all the matched gridprofiles | 
 
+[GridSystem.cs script link](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/GridSystem/GridSystem.cs)
+
 ### GridPosition
 This is a small struct we use to store the X and Y positions in the grid. The grid position is used for a lot of systems. We mainly use it to see if two grid positions are equal, calculate from and to world or a grid position and use to calculate if a player touch a grid position or is out of bounds. 
 
 #### `GridPosition.cs code explanation`
 | Variable name | Type | Access modifier | Explanation |
 |------ |------|------|------|
-| X| Int | Public | A reference to the X position of the grid position |
+| X | Int | Public | A reference to the X position of the grid position |
 | Y | Int | Public | A reference to the Y position of the grid position |
 
 | Method name | Parameters | Return type | Access modifier | Explanation |
@@ -48,6 +50,55 @@ This is a small struct we use to store the X and Y positions in the grid. The gr
 | GridPosition() | Int, Int | None | Public | The constructor of the grid position. This will be called when you create a new grid position |
 | ToString() | None | None | Public | This is a override of the normal ToString() method. We now display the X and Y so we can use ToString for debugging |
 
+[GridPosition.cs script link](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/GridPosition/GridPosition.cs)
+
 ### GridObject
+A GridObject represents the data layer of a single cell in the grid.
+Each grid position in the 2D grid stores one GridObject, which contains the logical information about the block on that position.
 
+For example, the grid position [0,0] can contain a GridObject that references a red Match-3 block type.
 
+The GridObject itself is not visual.
+It does not contain sprites, animations, or rendering logic. Instead, it only stores gameplay data such as:
+- The block type/profile
+- The grid position
+
+This creates a clear separation between:
+- Data Layer → handled by the GridObject
+- Visual Layer → responsible for rendering and animations
+
+The grid acts as the owner of these GridObjects, storing one object per grid position and using them as the source of truth for the game state.
+
+#### `GridObject.cs code explanation`
+| Variable name | Type | Access modifier | Explanation |
+|------ |------|------|------|
+| _gridPosition | GridPosition | Private | The grid position that is related to this grid object |
+| _match3BlockProfile | Match3BlockProfile | Private | The reference to the match 3 block profile that currently is linked to the gridobject | 
+
+| Method name | Parameters | Return type | Access modifier | Explanation |
+|------|------|------|------|------|
+| GridObject() | GridPosition | None | Public | The constructor of the grid object this is called when you create a new grid object |
+| GetGridPosition | None | GridPosition | Public | Gets the reference to the stored grid position |
+| GetWorldPosition() | Float, Float | Vector3 | Public | A little helper function to get calculate the world position with the store grid position | 
+| GetMatch3BlockProfile | None | Match3BlockProfile | Public | Gets the store match 3 block profile |
+| SetGridPosition() | GridPosition | Void | Public | Override the stored grid position with the given grid position |
+| SetMatch3BlockProfile() | Match3BlockProfile | Void | Public | Override the stored match 3 block profile with the given match 3 block profile |
+
+[GridObject.cs script link](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/GridObject/GridObject.cs)
+
+#### GridHit
+The grid hit is a struct we use to store a swipe move information. With only the hitted grid position we could not calculate the end grid position when the player is swiping. With the grit hit we can store the grid position and the raw finger position values.
+
+#### `GridObject.cs code explanation`
+| Variable name | Type | Access modifier | Explanation |
+|------ |------|------|------|
+| hitGridPosition | GridPosition | Public | Reference to the stored hitted grid position |
+| rawX | Float | Public | Reference to the stored raw X position |
+| rawY | Float | Public | Reference to the stored raw Y position |
+| localPos | Vector2 | Public | Reference to the stored finger on screen position |
+
+| Method name | Parameters | Return type | Access modifier | Explanation |
+|------|------|------|------|------|
+| GridHit() | GridPosition, Float, Float, Vector2 | None | Public | The constructor of the grid hit. This is called when you create a new Grid hit |
+
+[GridHit.cs script link](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/GridHit/GridHit.cs)
