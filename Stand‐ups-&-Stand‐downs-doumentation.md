@@ -643,7 +643,7 @@
 </details>
 
 <details>
-  <summary>--/--/2026</summary>
+  <summary>20/05/2026</summary>
 
 #### Stand-up Documentation:
 - Mike: Implementing the last SFX for the match 3 system. Going to work on the code documentation of the grid system and the match 3 system. 
