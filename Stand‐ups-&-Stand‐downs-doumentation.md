@@ -656,12 +656,12 @@
 - Joshua: Working on personal documentation and working on the presentation.
 
 #### Stand-down Documentation:
-- Mike: 
-- Jonas:
-- Gerben:
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Mike: Helped with the last polish. Created some code documenation for the grid system, grid object, grid position and grid hit.
+- Jonas: Helepd with the last polish. Implemented extra SFX. Made a beginning on the techincal design of the attack bar system and the dodge suystem. Also made one visual sheet.
+- Gerben: Helped with the last polish. Made the last build and put it on Github. Updated the attack system.
+- Keith: Fixed the mermaid on the documenation of the healt hsystem. Started on the code documentation of the health component.
+- Lin: Updated her own documenation for exames and pose the chatracters to make some fun 3D print variants.
+- Nica: Updated her personal documentation for exames. Made some mp4 of the game. 
+- Raphael: Helped Gerben with the last SFX for a bit of balancing with the volume. Worked on his Dutch exames.
+- Joshua: Worked on the powerpoint and on his personal documentation for the exames.
 </details>
