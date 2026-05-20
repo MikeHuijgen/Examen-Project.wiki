@@ -341,6 +341,31 @@ The actions are not normal monobehaviour that's why we created a simple tool. Th
     
 *** 
 
+## Audio System
+We acknowledged the need for an easy to use audio system early on in development as using audiosources on every object that makes a sound can be very tedious. Our goal was to be able to easily activate sound effects from within a script using minimal code.
+
+Here is a visual overview of the audio system
+
+![image](img/AudioSystemVisualSheet.png)
+
+### SoundData
+
+A SoundData object holds important data about a specific sound such as:
+
+- The identifyer
+- The audio clip
+- The volume
+- The pitch
+- Whether this sound should loop
+  
+Each sound effect in the game should have their own SoundData object which then needs to be put into the AudioManager in the scene.
+
+### AudioManager
+
+wip
+
+***
+
 ## Health System
 the two main scripts of this are `HealthComponent.cs` and `HealthBar.cs`
 
