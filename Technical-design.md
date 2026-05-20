@@ -341,6 +341,15 @@ flowchart TD
     L --> C[Update detects a queued attack item while Idle and takes the first item out]
 ```
 
+## Opponent Behaviour
+The opponent behaviour manages which opponent attacks are getting triggered and when these attacks are getting added to the Attack System Queue. Different attacks exist out of 'Left Punch', 'Right Punch', and 'Up Punch'. These attacks are all OpponentAttack scriptable objects and are picked at random by this system. This happens when the _idleTimer runs out which is decided by a random length time value (MinAttackDelayTime, MaxAttackDelayTime). This process will keep repeating itself until either the player looses, the player wins, or when the player pauses the game.
+
+### Warning Indicators
+The Warning Indicators are UI objects that warn the player of the attack direction on the screen. These object get enabled/ disabled based on the active attack. The correct indicator gets enabled in HandleAttackDelay() which is done by reading the direction int from the randomly selected OpponentAttack scriptable object. The indicators also get disabled on an Invoke when the opponent finished it's attack in the attack system. This means that dodging late while the indicators are still visible still hurts the player (as intended).
+
+*WIP*
+
+### 
 
 ## Audio System
 We acknowledged the need for an easy to use audio system early on in development as using audiosources on every object that makes a sound can be very tedious. Our goal was to be able to easily activate sound effects from within a script using minimal code.
@@ -523,3 +532,17 @@ flowchart TD
     F -->G
 
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
