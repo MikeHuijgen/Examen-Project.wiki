@@ -10,4 +10,4 @@
 |------ |------|
 | RaceEvent() | In here the `onGameOver` event gets invoked |
 
-[GameManager.cs](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Data/OnGameOverChanel/OnGameOverChanel.cs)
+[OnGameOver.cs](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Data/OnGameOverChanel/OnGameOverChanel.cs)
