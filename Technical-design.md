@@ -372,7 +372,7 @@ The opponent behaviour manages which opponent attacks are getting triggered and 
 ### Warning Indicators
 The Warning Indicators are UI objects that warn the player of the attack direction on the screen. These objects get enabled/ disabled based on the active attack. The correct indicator gets enabled in HandleAttackDelay() which is done by reading the direction int from the randomly selected OpponentAttack scriptable object. The indicators also get disabled on an Invoke when the opponent finished its attack in the attack system. This means that dodging late while the indicators are still visible still hurts the player (as intended).
 
-###Visual Process
+### Visual Process
 
 ```mermaid
 flowchart TD
@@ -382,23 +382,8 @@ flowchart TD
     C[Picks random directional attack scriptable object when Timer finishes] --> D[Activates directional attack indicator based on scriptable object data]
     D[ctivates directional attack indicator based on scriptable object data] --> E[Queues attack in attackSystem]
     E[Queues attack in attackSystem] --> F[Disables attack indicators when attack finishes by calling ResetAllAttackWarningDirections from an Invoke in the attackSystem]
-    F[Disables attack indicators when attack finishes (by calling ResetAllAttackWarningDirections from an Invoke in the attackSystem)] --> A[Sets a random delay between a minimum and maximum value] --> B[Starts timer with random delay output]
-
-```
-
-###Visual Process
-
-```mermaid
-flowchart TD
-
-    A[Sets a random delay between a minimum and maximum value] --> B[Starts timer with random delay output]
-    B[Starts timer with random delay output] --> C[Picks random directional attack when Timer finishes]
-    C[Picks random directional attack scriptable object when Timer finishes] --> D[Activates directional attack indicator based on scriptable object data]
-    D[ctivates directional attack indicator based on scriptable object data] --> E[Queues attack in attackSystem]
-    E[Queues attack in attackSystem] --> F[Disables attack indicators when attack finishes (by calling ResetAllAttackWarningDirections from an Invoke in the attackSystem)]
    F[Disables attack indicators when attack finishes by calling ResetAllAttackWarningDirections from an Invoke in the attackSystem] --> A[Sets a random delay between a minimum and maximum value] --> B[Starts timer with random delay output]
 ```
-
 
 ## Combo Counter
 We wanted a bit more visually interesting feedback when you succesfully matched so we came up with the idea of adding a combo counter. Apart from being visually cool it now also has an effect on gameplay as you gain more energy for your attack energy per match if you have a higher combo.
