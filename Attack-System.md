@@ -32,33 +32,38 @@ When the object are assigned they can be added to the Attack System queue by cal
 ## Private Variables
 
 ### Class Reverences
-- _chargeTimer: Reverence to timer class to manage charge duration time
-- _attackTimer: Reverence to count down timer class to manage attack duration time
-- _timer: 
-- _currentAttack
+- _chargeTimer: Reverence to count down timer class to start charge duration time
+- _attackTimer: Reverence to count down timer class to start attack duration time
+- _timer: Reverence to timer class that manages the actual timing with delta time
+- _currentAttack: Reverence to base attack class to remember the current active attack
 
 ### Enum State
-- _state
+- _state: Manages what state is currently active between idle, charging, attacking
 
 ### Animation Controllers
-- _playerOverrideController
-- _enemyOverrideController
+- _playerOverrideController: Used for managing player animation executions
+- _enemyOverrideController: Used for managing Enemy/Opponent animation executions
 
 ### Queues
-- _attackQueue
+- _attackQueue: Queues all the player and opponent attack to prevent them from attacking at the same time
 
 ### Strings
-- _attackTriggerKeyString
-- _windUpAttackTriggerKeyString
-- _mainAttackTriggerKeyString
-- _playerAttackKeyString
-- _enemyMainAttackKeyString
-- _enemyWindUpAttackKeyString
+- _attackTriggerKeyString: Keywords to activate animations
+- _windUpAttackTriggerKeyString: Keywords to activate animations
+- _mainAttackTriggerKeyString: Keywords to activate animations
+- _playerAttackKeyString: Keywords to activate animations
+- _enemyMainAttackKeyString: Keywords to activate animations
+- _enemyWindUpAttackKeyString: Keywords to activate animations
 
 ### Bools
-- _isIdle
+- _isIdle: for checking if the state machine is on idle
+- _hasExecutedAttack: To check if Attack has been executed
+- _hasExecutedCharge:  To check if Charge has been executed
 
+### Floats
+- _multiplier: for when the player does double damage when having double damage active
 ## Functions
+
 
 ### Update
 Mostly manages the enum state machine. This machine takes items out of the attack queue when Idle 
