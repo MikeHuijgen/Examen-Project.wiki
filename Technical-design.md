@@ -535,7 +535,7 @@ In here are the states for the `PauseMenu.cs` which consist of 2 classes. The cl
 
 What the  `ActiveGame` do is make sure that the `timeScale` is 1 and the `_playerInput` on is. The reason is that some of these other things may turn off, so by doing this, we make sure that the game keeps working normally. You can see it as the normal state before it is paused.
 
-The `FreexeGame` class is what pauses the game. This is done by turning the `timeScale` to 0 and putting the `_playerInput` off. Other than that, it also ignores the listener pause of the `musicScource so that it still can play when paused. The ignore gets put off in `ActiveGame` state.
+The `FreezeGame` class is what pauses the game. This is done by turning the `timeScale` to 0 and putting the `_playerInput` off. Other than that, it also ignores the listener pause of the `musicScource so that it still can play when paused. The ignore gets put off in `ActiveGame` state.
 
 ### Flow of how the GameManager is set up:
 ```mermaid
@@ -552,7 +552,7 @@ flowchart TD
 
 This script is mostly used by buttons as a navigator to change scenes, with an example being the `PauseScreen` prefab.
 
-It works by calling the `SceneManager` and give it the number of the build. To make it easier to navigate, we made an int `sceneNumber` which is serializeField so we can change the number in the scene.
+It works by calling the `SceneManager` and give it the number of the build index. To make it easier to navigate, we made an int `sceneNumber` which is serializeField so we can change the number in the Inspector.
 
 #### Functions
 
