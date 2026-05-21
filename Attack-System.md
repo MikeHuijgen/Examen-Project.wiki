@@ -32,9 +32,9 @@ When the object are assigned they can be added to the Attack System queue by cal
 ## Private Variables
 
 ### Class Reverences
-_chargeTimer
-_attackTimer
-_timer
+_chargeTimer: Reverence to timer class to manage charge duration time
+_attackTimer: Reverence to count down timer class to manage attack duration time
+_timer: 
 _currentAttack
 
 ### Enum State
@@ -60,5 +60,5 @@ _isIdle
 
 ## Functions
 
-###Update
+### Update
 Mostly manages the enum state machine. This machine takes items out of the attack queue when Idle 
