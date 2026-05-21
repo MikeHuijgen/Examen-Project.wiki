@@ -138,5 +138,11 @@ This action will create a new random match 3 block profile and let the block vis
 ***
 
 ### ReshuffleAction
+This action is used to reshuffle the whole grid. It deletes all the grid data and disable all visual blocks on the grid. It creates for every grid position a new tile action. It add the new tile tween to the `_tweens` and let all the tweens play to make the effect of the whole board falling from the top.
 
+#### `CreateTileAction.cs code explanation`
+| Variable name | Type | Access modifier | Explanation |
+|------ |------|------|------|
+| | | |
+| _tweens | List<Tween> | Public |  |
 
