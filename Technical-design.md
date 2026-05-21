@@ -384,7 +384,7 @@ flowchart TD
     E[Queues attack in attackSystem] --> F[Disables attack indicators when attack finishes by calling ResetAllAttackWarningDirections from an Invoke in the attackSystem]
    F[Disables attack indicators when attack finishes by calling ResetAllAttackWarningDirections from an Invoke in the attackSystem] --> A[Sets a random delay between a minimum and maximum value] --> B[Starts timer with random delay output]
 ```
-<img width="621" height="1171" alt="OpponentBehaviourVisualSheet" src="https://github.com/user-attachments/assets/86227559-9961-43a6-830e-d7b401672945"/>
+![opponent attack visual sheet](img/OpponentBehaviourVisualSheet.png)
 
 ## Combo Counter
 We wanted a bit more visually interesting feedback when you succesfully matched so we came up with the idea of adding a combo counter. Apart from being visually cool it now also has an effect on gameplay as you gain more energy for your attack energy per match if you have a higher combo.
