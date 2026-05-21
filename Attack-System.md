@@ -4,7 +4,7 @@ The attack system has a lot of required setups. This is because this is the back
 
 ### playerDodgeSystem
 This should be assigned by using a player object with a PlayerDodgeSystem class on it
-#### playerHealth
+### playerHealth
 This should be assigned by using a health bar object with a HealthComponent class on it
 ### opponentHealth
 This should be assigned by using another health bar object with a HealthComponent class on it
@@ -31,7 +31,32 @@ When the object are assigned they can be added to the Attack System queue by cal
 
 ## Private Variables
 
-###
+### Class Reverences
+_chargeTimer
+_attackTimer
+_timer
+_currentAttack
+
+### Enum State
+_state
+
+### Animation Controllers
+_playerOverrideController
+_enemyOverrideController
+
+### Queues
+_attackQueue
+
+### Strings
+_attackTriggerKeyString
+_windUpAttackTriggerKeyString
+_mainAttackTriggerKeyString
+_playerAttackKeyString
+_enemyMainAttackKeyString
+_enemyWindUpAttackKeyString
+
+### Bools
+_isIdle
 
 ## Functions
 
