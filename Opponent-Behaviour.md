@@ -59,3 +59,5 @@ Resets the idle timer and generates a new random attack delay.
 
 ### SetAllowAttack()
 Enables or disables the opponent’s ability to attack.
+
+[Opponentbehaviour.cs](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/CombatSegment/Input/OpponentBhaviour/OpponentBehaviour.cs)
