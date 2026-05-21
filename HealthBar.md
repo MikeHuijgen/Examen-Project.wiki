@@ -20,4 +20,4 @@ The `healthBar` is a visual UI surporter to show the health and the `damage` the
 | SetSliderMaxValue(maxHealth, float) | Givi the sliders there `maxHealth` value and make sure the `delaySlider` has the same value ass `healthSlider`. Beside that it also giving a color in there `Gradiant` |
 | UpdateHealthUI(currentHealth, float) | Give the Sliders there `currentHealth` value and make sure the `delayTimer` is the same ass the `_currentDelayTime`. Beside that it also make sure the `Gradiant` given fits in the sliders |
 
-[ActionDebuggerWindow.cs](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/UI/HealthBar.cs)
+[HealthBar.cs](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/UI/HealthBar.cs)

@@ -4,9 +4,13 @@ The match detector is mostly a helper class that is use to see if there is a mat
 #### `MatchDetector.cs code explanation`
 | Variable name | Type | Access modifier | Explanation |
 |------ |------|------|------|
-| Directions | Readonly vector2Int[] | Private | A variable were we can easily store the direction to go up and to the right | 
+| Directions | Readonly vector2Int[] | Private | A variable were we can store the direction to go up and to the right | 
 
 | Method name | Parameters | Return type | Access modifier | Explanation |
 |------ |------|------|------|------|
 | GetRandomValidMatch3Profile() | Match3BlockProfile[], GridObject[,], Int, Int | Match3BlockProfile | Public | This method is used to return a random match 3 profile without making a direct match on the given x and y grid position |
-| CheckForAllMatches() |  | | | | 
+| CheckForAllMatches() | GridObject[,], Int, Int | HashSet<Match> | Public | It returns all matches on the board at the given moment |
+| HasMatchAt() | GridObject[,], Int, Int | Bool | Public | Returns true or false depending if it has a match at the given x and y grid position |
+| PlayerHasPossibleMoves() | GridObject[,], Action<GridObject, GridObject> | Bool | Public | Returns true or false depending on if there is any possible match left on the board |
+
+[MatchDetector.cs script link](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/MatchDetector/MatchDetector.cs)
