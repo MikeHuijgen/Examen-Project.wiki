@@ -152,4 +152,8 @@ This action is used to reshuffle the whole grid. It deletes all the grid data an
 |------ |------|------|------|------|
 | ReshuffleAction() | ReshuffleActionParameters | None | Public | The constructor of the reshuffle grid action |
 | Execute() | Action<BaseAction> | Void | Public | The override method of the base action. Cache all the data we need then invokes the `ReshuffleGrid` method |
-| ReshuffleGrid() |  | | |
+| ReshuffleGrid() | None | Void | Private | Disable all the visuals through the block visual manager. Set the match 3 block profile on the grid object to null. It then creates the new tiles for each grid ovject with the `CreateTileAction`. After all tiles are created it invokes the `CheckForPossibleMoves` method |
+| CheckForPossibleMoves() | None | Void | Private | Use the methods on the match detector class to see if the newly shuffled board as possible matches. If This is true it will let all the tweens play. If there are no possible moves it reshuffles the board again |
+| Cancel() | None | Void | Public | The override method of the cancel method from the base class. This method kills all the tweens in the `_sequence` when the action is canceled |
+
+[ReshuffleAction.cs script link](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/GridActions/ReshuffleAction.cs)
