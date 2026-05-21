@@ -1,0 +1,18 @@
+## General
+The `GameOver.cs` is .
+
+#### `ActionDebuggerWindow code explanation`
+| Variable name | Explanation |
+|------ |------|
+| gameOverChanel(OnGameOverChanel) | scriptble object that gets called here |  
+| _gameOverScreen(GameObject) | UI off when the enemy wins |
+| _victoryScreen(GameObject) |  UI off when the player wins |
+| putOff(Action) | when action is invoked it will put off the player/enemy inputs |
+
+| Method name | Explanation |
+|------ |------|
+| PlayerDead() | calls on the `RaceEvent` and put the `_gameOverScreen` Active |
+| EnemyDead() | alls on the `RaceEvent` and put the `_victoryScreen` Active |
+| OnDead() | Invokes a action to `puttOff` the `CharacterInput.cs` and the `OpponentBehaviour.cs` inputs |
+
+[GameOver.cs](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/UI/GameOver.cs)
