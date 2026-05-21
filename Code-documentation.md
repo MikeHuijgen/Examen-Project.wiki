@@ -6,7 +6,7 @@
 - [GridActionProcessor and GridActions](https://github.com/MikeHuijgen/Examen-Project/wiki/GridActionProcessor-and-GridActions) 
 - [LevelGrid](https://github.com/MikeHuijgen/Examen-Project/wiki/LevelGrid)
 - [BlockVisualManager](Link naar page)
-- [MatchDetector](Link naar page)
+- [MatchDetector](https://github.com/MikeHuijgen/Examen-Project/wiki/MatchDetector)
 - [HealthComponent](https://github.com/MikeHuijgen/Examen-Project/wiki/HealthComponent) 
 - [GameManager](https://github.com/MikeHuijgen/Examen-Project/wiki/GameManager) 
 
