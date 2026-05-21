@@ -80,5 +80,15 @@ takes out the first item from the attack queue and checks if the attack is an op
 ### HandleChargeExecution()
 Starts the charge animation
 
-### 
+### HandleAttackExecution()
+Manages opponent attacks, animations, and getting hit by/ dodging the enemy.
+
+### HandleChargeOutput()
+Waits for Charge timer to end and changes to attack state when timer finished
+
+### HandleAttackOutput()
+Waits for attack timer to run out and deals damage to the opponent with either double damage or normal damage
+
+### HandleDoubleDamageEffect()
+Enables double damage indicator and enabled double damage output.
 
