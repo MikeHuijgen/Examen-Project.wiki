@@ -15,4 +15,4 @@ The `PauseMenu` works by by giving a button 2 states `ReasumeGame` and `PauseGam
 | PauseGame() | Set the `pauzeMenu` active in the scene and the `isPaused` true. Other than that invoke the `OnPauseStart` |
 | ResumeGame() | Set the `pauzeMenu` off in the scene and the `isPaused` false. Other than that invoke the `OnPauseFinished` |
 
-[ActionDebuggerWindow.cs](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/UI/HealthBar.cs)
+[PauseMenu.cs](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/UI/HealthBar.cs)
