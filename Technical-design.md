@@ -399,6 +399,36 @@ flowchart TD
    F[Disables attack indicators when attack finishes by calling ResetAllAttackWarningDirections from an Invoke in the attackSystem] --> A[Sets a random delay between a minimum and maximum value] --> B[Starts timer with random delay output]
 ```
 
+
+## Combo Counter
+We wanted a bit more visually interesting feedback when you succesfully matched so we came up with the idea of adding a combo counter. Apart from being visually cool it now also has an effect on gameplay as you gain more energy for your attack energy per match if you have a higher combo.
+
+The combo counter tracks how many successful matches the player has made in a row and exposes the current count to the `AttackEnergy` system to scale energy gain.
+
+### Timing
+The combo does not stay forever. A depletion timer starts on the first successful match and resets back to full every time the player makes another match. If the timer fully depletes before the player makes a new match the combo is lost.
+
+### Connection to Attack Energy
+`OnSuccessfulHit()` is called from `AttackEnergy.cs` whenever a match successfully adds energy, making the combo counter a shared dependency between the two systems. The current combo count is then read back by `AttackEnergy.cs` in `GetScaledGain()` to determine how much energy that match awards.
+
+### Flow
+
+```mermaid
+flowchart TD
+    A[Player makes a successful match] --> B[OnSuccessfulHit is called from AttackEnergy]
+    B --> C[Combo count increments and timer resets]
+    C --> D[Visual feedback plays punch scale animation]
+    D --> E{Combo above 5?}
+    E -- Yes --> F[Shake effect plays and scales with combo count]
+    E -- No --> G[Timer counts down]
+    F --> G
+    G --> H{New match before timer depletes?}
+    H -- Yes --> B
+    H -- No --> I[Combo lost — spin and shrink animation plays]
+    I --> J[Counter hides and resets to zero]
+```
+
+
 ## Audio System
 We acknowledged the need for an easy to use audio system early on in development as using audiosources on every object that makes a sound can be very tedious. Our goal was to be able to easily activate sound effects from within a script using minimal code.
 
