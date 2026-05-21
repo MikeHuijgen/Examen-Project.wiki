@@ -560,15 +560,15 @@ It works by calling the `SceneManager` and give it the number of the build index
 ***
 ## GameOver systeem
 
-### `GameOver`
+###GameOver
 
-Add to the start of the script the `_gameOverScreen` and the `_VictoryScreen` are turned off. It turns it on when the `Ondeath` event gets invoked in the `HealthComponent.cs`.
+At the start of the script, `gameOverScreen` and  `victoryScreen` are turned off. They are turned on when the `OnDeath` event is invoked in `HealthComponent.cs`.
 
-### `OnGameOverChanel.cs`
+###OnGameOverChannel.cs
 
-It is a scriptable object that was made to turn off things when the player/enemy dies in `GameOver`. This is done by invoking an action event.
+This is a ScriptableObject that was created to turn off certain things when the player/enemy dies in `GameOver`. This is done by invoking an action event.
 
-How it is done in other scripts is by making a reference to the `OnGameOverChanel.cs`, and calling the class `RaceEvent` in the script. In other scripts there are also references made to `OnGameOverChanel.cs` called `channel`. You add this to the `OnEnable` and `OnDisable` and make a call to `OngameOver` and turn `HandleGameOver`  on/off when the event is called. You can also see this done in the same method in the `CharacterInput.cs`.
+In other scripts, this is done by creating a reference to `OnGameOverChannel.cs` and calling the class `RaceEvent` in the script. There are also references to `OnGameOverChannel.cs` called `channel` in other scripts. You add this to `OnEnable` and `OnDisable`, and make a call to `OnGameOver` to turn `HandleGameOver` on and off when the event is triggered. You can also see this implemented in the same way in the `CharacterInput.cs` script.
 
 ### Flow of how the GameOver is set up:
 ```mermaid
