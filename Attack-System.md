@@ -92,3 +92,4 @@ Waits for attack timer to run out and deals damage to the opponent with either d
 ### HandleDoubleDamageEffect()
 Enables double damage indicator and enabled double damage output.
 
+[AttackSystem.cs](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/CombatSegment/AttackSystem/AttackSystem.cs)
