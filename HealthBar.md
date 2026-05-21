@@ -1,5 +1,5 @@
 ## General
-The `healthBar` is a visual UI surporter to show the health and the `damage` the player/nenemy get.
+The `healthBar` is a visual UI surporter to show the health and the `damage` the player/nenemy gets in the game.
 
 #### `ActionDebuggerWindow code explanation`
 | Variable name | Explanation |
