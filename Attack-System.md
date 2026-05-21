@@ -28,3 +28,8 @@ Scriptable object are used to store attack data per attack. This way you can ass
 There are 2 type of scriptable object attacks: BaseAttack and OpponentAttack. One of these is for player attacks and the other for opponent attacks. Just assign a BaseAttack to a scriptable object to create a new player attack or a OpponentAttack to make an new opponent attack. all the variables in BaseAttack need to be asigned. I'd recommend keeping the duration times and animations short (about .5 seconds) to prevent the attack queue from getting too full too quickly.
 
 When the object are assigned they can be added to the Attack System queue by calling the QueueAttack function from the AttackSystem class.
+
+## Functions
+
+###Update
+Mostly manages the enum state machine. This machine takes items out of the attack queue when Idle 
