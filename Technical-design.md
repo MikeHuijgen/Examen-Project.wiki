@@ -341,6 +341,8 @@ flowchart TD
     L --> C[Update detects a queued attack item while Idle and takes the first item out]
 ```
 
+![opponent attack visual sheet](img/AttackSystemVisualSheet.png)
+
 [AttackSystem.cs](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/CombatSegment/AttackSystem/AttackSystem.cs)
 
 ## Attack Energy
