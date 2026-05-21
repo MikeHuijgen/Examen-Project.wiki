@@ -636,10 +636,10 @@
 - Jonas: Fixed some bugs with Mike on the tutorial feature. Fixed and implemented the pause screen. Updates Trello.
 - Gerben: Made some documentation for the attack system. Started with some small polish.
 - Keith: Worked on the pause screen with Jonas. Made flowchart with mermaid in the pause screen documentation.
-- Lin: Worked on the usertest on the wiki and uploaded the usertest footage to youtube.
+- Lin: Worked on the user test on the wiki and uploaded the user test footage to YouTube.
 - Nica: Updated Trello. Worked on her own documentation. Helped with the tutorial screen as we missed some sprites.
 - Raphael: Worked with the game sound for the match and the swap with Mike. 
-- Joshua: Worked on the documenation. Fixed some issues with his own github. Helped with the tutorial sprites.
+- Joshua: Worked on the documentation. Fixed some issues with his own GitHub. Helped with the tutorial sprites.
 </details>
 
 <details>
@@ -656,14 +656,14 @@
 - Joshua: Working on personal documentation and working on the presentation.
 
 #### Stand-down Documentation:
-- Mike: Helped with the last polish. Created some code documenation for the grid system, grid object, grid position and grid hit.
-- Jonas: Helepd with the last polish. Implemented extra SFX. Made a beginning on the techincal design of the attack bar system and the dodge suystem. Also made one visual sheet.
-- Gerben: Helped with the last polish. Made the last build and put it on Github. Updated the attack system.
-- Keith: Fixed the mermaid on the documenation of the healt hsystem. Started on the code documentation of the health component.
-- Lin: Updated her own documenation for exames and pose the chatracters to make some fun 3D print variants.
-- Nica: Updated her personal documentation for exames. Made some mp4 of the game. 
-- Raphael: Helped Gerben with the last SFX for a bit of balancing with the volume. Worked on his Dutch exames.
-- Joshua: Worked on the powerpoint and on his personal documentation for the exames.
+- Mike: Helped with the last polish. Created some code documentation for the grid system, grid object, grid position and grid hit.
+- Jonas: Helped with the last polish. Implemented extra SFX. Made a beginning on the technical design of the attack bar system and the dodge system. Also made one visual sheet.
+- Gerben: Helped with the last polish. Made the last build and put it on GitHub. Updated the attack system.
+- Keith: Fixed the mermaid on the documentation of the health system. Started on the code documentation of the health component.
+- Lin: Updated her own documentation for exams and pose the characters to make some fun 3D print variants.
+- Nica: Updated her personal documentation for exams. Made some mp4 of the game. 
+- Raphael: Helped Gerben with the last SFX for a bit of balancing with the volume. Worked on his Dutch exams.
+- Joshua: Worked on the PowerPoint and on his personal documentation for the exams.
 </details>
 
 <details>
@@ -672,9 +672,9 @@
 #### Stand-up Documentation:
 - Mike: Going to finish the rest of the code documentation and starting on the visual sheets.
 - Jonas: Going to finish his combo counter technical and functional design. Looking at the documentation and updating where needed. 
-- Gerben: Creating visual sheets for the attatck system and apponent behaviour. Also updating the documentation of the two systems.
+- Gerben: Creating visual sheets for the attack system and opponent behaviour. Also updating the documentation of the two systems.
 - Keith: Looking at his code and updating the text.
-- Lin: Checking the grammer of the Github and is on stand-by for any art problems. 
+- Lin: Checking the grammar of the GitHub and is on stand-by for any art problems. 
 - Nica: Helping with the last visual update with the dodge buttons. Working on a video for the documentation.
 - Raphael: Working on documentation
 - Joshua: Working on the presentation for tomorrow. Trying to finish his personal documentation.
