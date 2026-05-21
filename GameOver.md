@@ -1,5 +1,5 @@
 ## General
-The `GameOver.cs` is .
+The `GameOver.cs` UI trigger for when the player/enemy lose. If lose it will activate the corisponding UI `GameOver` screen will making sure that the game stop.
 
 #### `ActionDebuggerWindow code explanation`
 | Variable name | Explanation |
@@ -12,7 +12,7 @@ The `GameOver.cs` is .
 | Method name | Explanation |
 |------ |------|
 | PlayerDead() | calls on the `RaceEvent` and put the `_gameOverScreen` Active |
-| EnemyDead() | alls on the `RaceEvent` and put the `_victoryScreen` Active |
+| EnemyDead() | Calls on the `RaceEvent` and put the `_victoryScreen` Active |
 | OnDead() | Invokes a action to `puttOff` the `CharacterInput.cs` and the `OpponentBehaviour.cs` inputs |
 
 [GameOver.cs](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/UI/GameOver.cs)
