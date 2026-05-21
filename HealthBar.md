@@ -1,5 +1,5 @@
 ## General
-The action debugger window is a self made tool that we use to see what type of actions are triggerend and if those create new chanined actions. The debugger shows the name of the action and the status the action is currently in. You can open up every action to see if they have any chained child actions.
+The `healthBar` is a visual UI surporter to show the health and the `damage` the player/nenemy get.
 
 #### `ActionDebuggerWindow code explanation`
 | Variable name | Explanation |
