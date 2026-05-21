@@ -1,4 +1,4 @@
-The attack system has a lot of required setups. This is because this is the backend system of the game and pretty much manages everything to the combat segment. I’d recommend using this script on an empty object. This script is a game manager type script meaning it doesn’t need to be put on any object like the player or opponent to function.
+The attack system has a lot of required setups. This is because this is the back-end system of the game and pretty much manages everything to the combat segment. I’d recommend using this script on an empty object. This script is a game manager type script meaning it doesn’t need to be put on any object like the player or opponent to function.
 
 ## Assigning Variables in Unity
 
@@ -20,12 +20,12 @@ This should be assigned by using an object with a particle object on it. I’d r
 This should be assigned by using an object with a particle object on it. I’d recommend making this object a child of the opponent object because the particle should be played at the position of the player when it’s being hit
 
 ### doubleDamageIndicator
-This should be assigned by using an indicator object that displays the player is doing double damage on the next attack. This can be any object you want but I’d recommend using a ui object.  The script will just enable/disable the object visuals when the double damage is active.
+This should be assigned by using an indicator object that displays the player is doing double damage on the next attack. This can be any object you want but I’d recommend using a UI object.  The script will just enable/disable the object visuals when the double damage is active.
 
 ## Scriptable Objects
 Scriptable object are used to store attack data per attack. This way you can assign different animations, damage values, and attack/charge duration per attack object. 
 
-There are 2 type of scriptable object attacks: BaseAttack and OpponentAttack. One of these is for player attacks and the other for opponent attacks. Just assign a BaseAttack to a scriptable object to create a new player attack or a OpponentAttack to make an new opponent attack. all the variables in BaseAttack need to be asigned. I'd recommend keeping the duration times and animations short (about .5 seconds) to prevent the attack queue from getting too full too quickly.
+There are 2 type of scriptable object attacks: BaseAttack and OpponentAttack. One of these is for player attacks and the other for opponent attacks. Just assign a BaseAttack to a scriptable object to create a new player attack or a OpponentAttack to make an new opponent attack. all the variables in BaseAttack need to be assigned. I'd recommend keeping the duration times and animations short (about .5 seconds) to prevent the attack queue from getting too full too quickly.
 
 When the object are assigned they can be added to the Attack System queue by calling the QueueAttack function from the AttackSystem class.
 
@@ -62,8 +62,23 @@ When the object are assigned they can be added to the Attack System queue by cal
 
 ### Floats
 - _multiplier: for when the player does double damage when having double damage active
+
 ## Functions
 
+### Update()
+Mostly manages the enum state machine. This enum state machine calls most other functions in this script like taking attacks out of the queue, starting a charge, or starting an attack.
 
-### Update
-Mostly manages the enum state machine. This machine takes items out of the attack queue when Idle 
+### QueueAttack()
+Adds an scriptable object attack to the queue
+
+### CheckQueue()
+Checks if the queue has an item
+
+### TriggerAttack()
+takes out the first item from the attack queue and checks if the attack is an opponent attack or a player attack
+
+### HandleChargeExecution()
+Starts the charge animation
+
+### 
+
