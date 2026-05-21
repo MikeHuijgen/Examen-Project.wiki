@@ -10,7 +10,7 @@ The HealthComponent is a self made tool that we use to give a Health value to th
 
 | Method name | Explanation |
 |------ |------|
-| FreezeGame(IEnumerator) | When this gets called it turns the  |
+| FreezeGame(IEnumerator) | When this gets called it turns `the TimeScale` to 0 and make sure that the `_playerInput` are off |
 | ActiveGame() | When This gets called the scene `timeScale` becomes 1 and makes sure the `_playerInput` and the audio works normal|
 | ChancheGameStates(enemValue, int) | This is where the states get chanched from start to pause|
 
