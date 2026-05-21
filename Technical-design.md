@@ -341,6 +341,8 @@ flowchart TD
     L --> C[Update detects a queued attack item while Idle and takes the first item out]
 ```
 
+[AttackSystem.cs](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/CombatSegment/AttackSystem/AttackSystem.cs)
+
 ## Attack Energy
 Before the attack energy system was introduced the game felt very simple and easy, you just needed to get a match causing you to immediatly attack. After feedback from several testers and our customer we decided to add a bit more intricacy to our gameplay loop.
 
@@ -371,6 +373,8 @@ The opponent behaviour manages which opponent attacks are getting triggered and 
 
 ### Warning Indicators
 The Warning Indicators are UI objects that warn the player of the attack direction on the screen. These objects get enabled/ disabled based on the active attack. The correct indicator gets enabled in HandleAttackDelay() which is done by reading the direction int from the randomly selected OpponentAttack scriptable object. The indicators also get disabled on an Invoke when the opponent finished its attack in the attack system. This means that dodging late while the indicators are still visible still hurts the player (as intended).
+
+[OpponentBehaviour.cs](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/CombatSegment/Input/OpponentBhaviour/OpponentBehaviour.cs)
 
 ### Visual Process
 
