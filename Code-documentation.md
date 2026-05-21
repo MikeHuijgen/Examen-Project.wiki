@@ -5,7 +5,7 @@
 - [GridSystem, GridPosition, GridObject and GridHit](https://github.com/MikeHuijgen/Examen-Project/wiki/GridSystem,-GridPosition,-GridObject-and-GridHit)
 - [GridActionProcessor and GridActions](https://github.com/MikeHuijgen/Examen-Project/wiki/GridActionProcessor-and-GridActions) 
 - [LevelGrid](https://github.com/MikeHuijgen/Examen-Project/wiki/LevelGrid)
-- [BlockVisualManager](Link naar page)
+- [BlockVisualManager](https://github.com/MikeHuijgen/Examen-Project/wiki/BlockVisualManager)
 - [MatchDetector](https://github.com/MikeHuijgen/Examen-Project/wiki/MatchDetector)
 - [HealthComponent](https://github.com/MikeHuijgen/Examen-Project/wiki/HealthComponent) 
 - [GameManager](https://github.com/MikeHuijgen/Examen-Project/wiki/GameManager) 
