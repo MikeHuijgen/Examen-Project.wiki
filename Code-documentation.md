@@ -18,4 +18,4 @@
 - [HealthBar](https://github.com/MikeHuijgen/Examen-Project/wiki/HealthBar) 
 - [PauseMenu](https://github.com/MikeHuijgen/Examen-Project/wiki/PauseMenu) 
 - [GameOver](https://github.com/MikeHuijgen/Examen-Project/wiki/GameOver) 
-- [SceneLoader](Link naar page) 
+- [SceneLoader](https://github.com/MikeHuijgen/Examen-Project/wiki/SceneLoader) 
