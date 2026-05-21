@@ -667,7 +667,7 @@
 </details>
 
 <details>
-  <summary>21//2026</summary>
+  <summary>21/05/2026</summary>
 
 #### Stand-up Documentation:
 - Mike: Going to finish the rest of the code documentation and starting on the visual sheets.
