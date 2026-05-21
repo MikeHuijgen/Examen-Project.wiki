@@ -11,7 +11,7 @@
 - [GameManager](https://github.com/MikeHuijgen/Examen-Project/wiki/GameManager) 
 
 ## Data: 
-- [OnGameOverChanel](Link naar page) 
+- [OnGameOverChanel](https://github.com/MikeHuijgen/Examen-Project/wiki/OnGameOver) 
 
 ## UI:
 - [HealthBar](Link naar page) 
