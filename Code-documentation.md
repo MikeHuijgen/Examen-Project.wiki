@@ -14,7 +14,7 @@
 - [OnGameOverChanel](https://github.com/MikeHuijgen/Examen-Project/wiki/OnGameOver) 
 
 ## UI:
-- [HealthBar](Link naar page) 
+- [HealthBar](https://github.com/MikeHuijgen/Examen-Project/wiki/HealthBar) 
 - [PauseScreen](Link naar page) 
 - [PauseMenu](Link naar page) 
 - [GameOver](Link naar page) 
