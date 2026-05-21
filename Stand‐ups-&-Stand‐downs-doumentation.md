@@ -665,3 +665,27 @@
 - Raphael: Helped Gerben with the last SFX for a bit of balancing with the volume. Worked on his Dutch exames.
 - Joshua: Worked on the powerpoint and on his personal documentation for the exames.
 </details>
+
+<details>
+  <summary>21//2026</summary>
+
+#### Stand-up Documentation:
+- Mike: Going to finish the rest of the code documentation and starting on the visual sheets.
+- Jonas: Going to finish his combo counter technical and functional design. Looking at the documentation and updating where needed. 
+- Gerben: Creating visual sheets for the attatck system and apponent behaviour. Also updating the documentation of the two systems.
+- Keith: Looking at his code and updating the text.
+- Lin: Checking the grammer of the Github and is on stand-by for any art problems. 
+- Nica: Helping with the last visual update with the dodge buttons. Working on a video for the documentation.
+- Raphael: 
+- Joshua: Working on the presentation for tomorrow. Trying to finish his personal documentation.
+
+#### Stand-down Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+</details>
