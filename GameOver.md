@@ -1,5 +1,5 @@
 ## General
-The `GameOver.cs` UI trigger for when the player/enemy lose. If lose it will activate the corisponding UI `GameOver` screen will making sure that the game stop.
+The `GameOver.cs` UI trigger for when the player/enemy loses. If lost, it will activate the corresponding UI `GameOver` screen will be making sure that the game stops.
 
 #### `ActionDebuggerWindow code explanation`
 | Variable name | Explanation |
