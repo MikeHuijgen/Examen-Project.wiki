@@ -374,8 +374,6 @@ The opponent behaviour manages which opponent attacks are getting triggered and 
 ### Warning Indicators
 The Warning Indicators are UI objects that warn the player of the attack direction on the screen. These objects get enabled/ disabled based on the active attack. The correct indicator gets enabled in HandleAttackDelay() which is done by reading the direction int from the randomly selected OpponentAttack scriptable object. The indicators also get disabled on an Invoke when the opponent finished its attack in the attack system. This means that dodging late while the indicators are still visible still hurts the player (as intended).
 
-[OpponentBehaviour.cs](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/CombatSegment/Input/OpponentBhaviour/OpponentBehaviour.cs)
-
 ### Visual Process
 
 ```mermaid
@@ -388,6 +386,9 @@ flowchart TD
     E[Queues attack in attackSystem] --> F[Disables attack indicators when attack finishes by calling ResetAllAttackWarningDirections from an Invoke in the attackSystem]
    F[Disables attack indicators when attack finishes by calling ResetAllAttackWarningDirections from an Invoke in the attackSystem] --> A[Sets a random delay between a minimum and maximum value] --> B[Starts timer with random delay output]
 ```
+
+[OpponentBehaviour.cs](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/CombatSegment/Input/OpponentBhaviour/OpponentBehaviour.cs)
+
 ![opponent attack visual sheet](img/OpponentBehaviourVisualSheet.png)
 
 ## Combo Counter
