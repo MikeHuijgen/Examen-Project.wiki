@@ -560,11 +560,11 @@ It works by calling the `SceneManager` and give it the number of the build index
 ***
 ## GameOver systeem
 
-###GameOver
+### GameOver
 
 At the start of the script, `gameOverScreen` and  `victoryScreen` are turned off. They are turned on when the `OnDeath` event is invoked in `HealthComponent.cs`.
 
-###OnGameOverChannel.cs
+### OnGameOverChannel.cs
 
 This is a ScriptableObject that was created to turn off certain things when the player/enemy dies in `GameOver`. This is done by invoking an action event.
 
