@@ -676,7 +676,7 @@
 - Keith: Looking at his code and updating the text.
 - Lin: Checking the grammer of the Github and is on stand-by for any art problems. 
 - Nica: Helping with the last visual update with the dodge buttons. Working on a video for the documentation.
-- Raphael: 
+- Raphael: Working on documentation
 - Joshua: Working on the presentation for tomorrow. Trying to finish his personal documentation.
 
 #### Stand-down Documentation:
