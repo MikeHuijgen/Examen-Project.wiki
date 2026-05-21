@@ -15,7 +15,6 @@
 
 ## UI:
 - [HealthBar](https://github.com/MikeHuijgen/Examen-Project/wiki/HealthBar) 
-- [PauseScreen](Link naar page) 
 - [PauseMenu](https://github.com/MikeHuijgen/Examen-Project/wiki/PauseMenu) 
 - [GameOver](Link naar page) 
 - [SceneLoader](Link naar page) 
