@@ -1,5 +1,5 @@
 ## General
-The HealthComponent is a self made component that we use to give a Health value to the the player/enemy, and to keep track on it whan taken `damage`.
+The HealthComponent is a  component that we use to give a Health value to the the player/enemy, and to keep track on it whan taken `damage`.
 
 #### `ActionDebuggerWindow code explanation`
 | Variable name | Explanation |
