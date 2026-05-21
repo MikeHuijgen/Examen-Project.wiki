@@ -21,7 +21,7 @@ Controls whether the opponent is currently allowed to attack. This can be enable
 
 ## Private Variables
 
-###C lass Reverences
+### Class Reverences
 - _idleTimer: Reverence to the countdown timer used for delaying opponent attacks.
 - _timer: Reverence to the timer manager class that updates and manages timers using delta time.
 
