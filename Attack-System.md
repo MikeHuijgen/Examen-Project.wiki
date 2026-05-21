@@ -29,6 +29,10 @@ There are 2 type of scriptable object attacks: BaseAttack and OpponentAttack. On
 
 When the object are assigned they can be added to the Attack System queue by calling the QueueAttack function from the AttackSystem class.
 
+## Private Variables
+
+###
+
 ## Functions
 
 ###Update
