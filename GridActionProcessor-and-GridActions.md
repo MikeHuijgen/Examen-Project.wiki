@@ -131,7 +131,7 @@ This action will create a new random match 3 block profile and let the block vis
 | Method name | Parameters | Return type | Access modifier | Explanation |
 |------ |------|------|------|------|
 | CreateTileAction() | CreateTileActionParameters | None | Public | The constructor of the create tile action |
-| Execute() | Action<BaseAction> | Void | Public | The override method of the base action. This action use no other methods the nthe execute. It will get a random profile that does not create a instant match. Next it will ask the block visual manager to enable the visual that is linked with the new profile. At last, the new profile is set up and creates a new tween for the visual block |
+| Execute() | Action<BaseAction> | Void | Public | The override method of the base action. This action use no other methods then the execute. It will get a random profile that does not create a instant match. Next it will ask the block visual manager to enable the visual that is linked with the new profile. At last, the new profile is set up and creates a new tween for the visual block |
 
 [CreateTileAction.cs script link](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/GridActions/CreateTileAction.cs)
 
@@ -140,9 +140,16 @@ This action will create a new random match 3 block profile and let the block vis
 ### ReshuffleAction
 This action is used to reshuffle the whole grid. It deletes all the grid data and disable all visual blocks on the grid. It creates for every grid position a new tile action. It add the new tile tween to the `_tweens` and let all the tweens play to make the effect of the whole board falling from the top.
 
-#### `CreateTileAction.cs code explanation`
+#### `ReshuffleAction.cs code explanation`
 | Variable name | Type | Access modifier | Explanation |
 |------ |------|------|------|
-| | | |
-| _tweens | List<Tween> | Public |  |
+| _grid | GridObject[,] | Private | The variable were we store the 2D grid cache|
+| _spawnOffset | Float | Private | The spawn offset on the Y asix for the new visuals |
+| _sequence | Sequence | Private | The sequence that handles all the tweens |
+| _tweens | List<Tween> | Private | The list of tweens that holds every new tile tween |
 
+| Method name | Parameters | Return type | Access modifier | Explanation |
+|------ |------|------|------|------|
+| ReshuffleAction() | ReshuffleActionParameters | None | Public | The constructor of the reshuffle grid action |
+| Execute() | Action<BaseAction> | Void | Public | The override method of the base action. Cache all the data we need then invokes the `ReshuffleGrid` method |
+| ReshuffleGrid() |  | | |
