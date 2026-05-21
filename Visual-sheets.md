@@ -9,3 +9,6 @@
 ## Audio System
 
 ![Audio system visual sheet](img/AudioSystemVisualSheet.png)
+
+## Grid system
+<img width="1666" height="937" alt="GridSystemVisualSheet" src="https://github.com/user-attachments/assets/d45c7dd3-3a54-455e-a560-28fb08000061" />
