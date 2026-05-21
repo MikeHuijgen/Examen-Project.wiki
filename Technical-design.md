@@ -381,8 +381,22 @@ flowchart TD
     B[Starts timer with random delay output] --> C[Picks random directional attack when Timer finishes]
     C[Picks random directional attack scriptable object when Timer finishes] --> D[Activates directional attack indicator based on scriptable object data]
     D[ctivates directional attack indicator based on scriptable object data] --> E[Queues attack in attackSystem]
+    E[Queues attack in attackSystem] --> F[Disables attack indicators when attack finishes by calling ResetAllAttackWarningDirections from an Invoke in the attackSystem]
+    F[Disables attack indicators when attack finishes (by calling ResetAllAttackWarningDirections from an Invoke in the attackSystem)] --> A[Sets a random delay between a minimum and maximum value] --> B[Starts timer with random delay output]
+
+```
+
+###Visual Process
+
+```mermaid
+flowchart TD
+
+    A[Sets a random delay between a minimum and maximum value] --> B[Starts timer with random delay output]
+    B[Starts timer with random delay output] --> C[Picks random directional attack when Timer finishes]
+    C[Picks random directional attack scriptable object when Timer finishes] --> D[Activates directional attack indicator based on scriptable object data]
+    D[ctivates directional attack indicator based on scriptable object data] --> E[Queues attack in attackSystem]
     E[Queues attack in attackSystem] --> F[Disables attack indicators when attack finishes (by calling ResetAllAttackWarningDirections from an Invoke in the attackSystem)]
-   F[Disables attack indicators when attack finishes (by calling ResetAllAttackWarningDirections from an Invoke in the attackSystem)] --> A[Sets a random delay between a minimum and maximum value] --> B[Starts timer with random delay output]
+   F[Disables attack indicators when attack finishes by calling ResetAllAttackWarningDirections from an Invoke in the attackSystem] --> A[Sets a random delay between a minimum and maximum value] --> B[Starts timer with random delay output]
 ```
 
 ## Audio System
