@@ -15,4 +15,7 @@
 ![Audio system visual sheet](img/AudioSystemVisualSheet.png)
 
 ## Grid system
-![Grid system visual sheet](img/GridSystemVisualSheet.png)
+![Grid system visual sheet](img/GridSystem.png)
+
+## Grid action system
+![Grid system visual sheet](img/GridActionSystem.png)
