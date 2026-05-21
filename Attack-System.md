@@ -32,31 +32,31 @@ When the object are assigned they can be added to the Attack System queue by cal
 ## Private Variables
 
 ### Class Reverences
-_chargeTimer: Reverence to timer class to manage charge duration time
-_attackTimer: Reverence to count down timer class to manage attack duration time
-_timer: 
-_currentAttack
+- _chargeTimer: Reverence to timer class to manage charge duration time
+- _attackTimer: Reverence to count down timer class to manage attack duration time
+- _timer: 
+- _currentAttack
 
 ### Enum State
-_state
+- _state
 
 ### Animation Controllers
-_playerOverrideController
-_enemyOverrideController
+- _playerOverrideController
+- _enemyOverrideController
 
 ### Queues
-_attackQueue
+- _attackQueue
 
 ### Strings
-_attackTriggerKeyString
-_windUpAttackTriggerKeyString
-_mainAttackTriggerKeyString
-_playerAttackKeyString
-_enemyMainAttackKeyString
-_enemyWindUpAttackKeyString
+- _attackTriggerKeyString
+- _windUpAttackTriggerKeyString
+- _mainAttackTriggerKeyString
+- _playerAttackKeyString
+- _enemyMainAttackKeyString
+- _enemyWindUpAttackKeyString
 
 ### Bools
-_isIdle
+- _isIdle
 
 ## Functions
 
