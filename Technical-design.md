@@ -496,11 +496,13 @@ flowchart TD
 ***
 ### `PauseMenu.cs`
 
-In here the `PauseMenu.cs` gets put active and inactive. This gets done by checking the game `IsPaused` with a button. 
+In this system, the `PauseMenu.cs` is set active and inactive depending on the game state. This is handled by checking when the `IsPaused` button is pressed.
 
-If the game is `IsPaused` than an event `OnPauseStart` is invoked, which in turn calls for a state in the `GameManager.cs` called `FreezeGame`. This state sets the `_playerInput` Inactive and the timeScale = 0 while the `musicScource` gets ignored, other than that, the `pauzeMenu` gets setActive.
+If the game is `IsPaused`, the event `OnPauseStart` is invoked. This event then calls a state in `GameManager.cs` called `FreezeGame`.
 
-But if it is not `IsPaused` the `pauzeMenu` is not active, while the event `OnPauseFinished` is called, which in turn calls again for a state from the `GameManager.cs`. The state that gets called is `ActiveGame` which is the normal state for `PauseMenu.cs`. What this state does is put the timeScale = 1, set the `_playerInput` active, and set the `musicScource` ignore to false.
+In this state, `_playerInput` is set to inactive and `Time.timeScale` is set to 0, effectively pausing the game. At the same time, musicSource is set to ignore the listener `pauseMenu` so the audio behavior is not affected by the time scale. Additionally, the `PauseMenu` is set to active, allowing the `pauseMenu` to be displayed.
+
+But if it is not `IsPaused`, the `PauseMenu` is not active, while the event `OnPauseFinished` is called, which in turn calls again for a state from `GameManager.cs`. The state that gets called is `ActiveGame`, which is the normal state for `PauseMenu.cs`. What this state does is set `Time.timeScale` = `1, set` _playerInput` active, and set the `musicSource`, `ignoreListenerPause` to false.
 
 ### Flow of how the PauseMenu is set up:
 ```mermaid
