@@ -45,7 +45,7 @@ Lose: Player health reaches zero
 # Game Systems #
 
 ## Grid system
-We will use a 2d grid that will hold tiles that makes the basics grid of the match 3 gameplay. In every tile will be a block with a specific color and effect. The player can interact with the grid and try to make matches and preform attacks or other effects. 
+We will use a 2d grid that will hold tiles that makes the basics grid of the match 3 gameplay. In every tile will be a block with a specific color and effect. The player can interact with the grid and try to make matches and perform attacks or other effects. 
 
 Grid properties:
 - The grid is 7x7.
