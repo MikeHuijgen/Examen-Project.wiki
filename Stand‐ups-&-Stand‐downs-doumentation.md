@@ -681,11 +681,11 @@
 
 #### Stand-down Documentation:
 - Mike: Finished the code documentation of the grid actions, block visual manager, level grid and the match detector. Also created one visual sheet for the grid system.
-- Jonas: 
-- Gerben:
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Jonas: Working on the technical design for the combo counter. Worked on visual sheet for the combo counter. Worked on the presentation for tomorrow.
+- Gerben: Created visual sheets opponent behaviour and the attack system. Worked on the techincal and code documentation for the attack and opponent.
+- Keith: Made code documentation for the healthbar, the pause menu and the game over. Created a visual sheet for the pause menu.
+- Lin: Updated her documentation and fixed grammer issues in the wiki.
+- Nica: Try to fix the dodge buttons Mike helped her. Updated her own documentation and made some gifs of the game. 
+- Raphael: Did his Dutch exam. Updated his personal documentation.
+- Joshua: Updated his personal documentation and worked on the powerpoint.
 </details>
