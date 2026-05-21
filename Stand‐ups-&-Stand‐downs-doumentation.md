@@ -680,8 +680,8 @@
 - Joshua: Working on the presentation for tomorrow. Trying to finish his personal documentation.
 
 #### Stand-down Documentation:
-- Mike: 
-- Jonas:
+- Mike: Finished the code documentation of the grid actions, block visual manager, level grid and the match detector. Also created one visual sheet for the grid system.
+- Jonas: 
 - Gerben:
 - Keith:
 - Lin:
