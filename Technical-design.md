@@ -367,12 +367,23 @@ When energy changes the bar tweens to its new value using DOTween instead of sna
 Every time energy is gained from a match a floating text popup appears showing how much energy was gained and for which attack. The text color matches the `DisplayColor` value set on that `EnergyType` so the player can see which bar was affected. The popup has a custom DOTween sequence to make it feel nice and smooth. If a new match happens before the popup finishes, the sequence is killed and restarted from the beginning so popups wont act wierd when interrupting eachother.
 
 ## Opponent Behaviour
-The opponent behaviour manages which opponent attacks are getting triggered and when these attacks are getting added to the Attack System Queue. Different attacks exist out of 'Left Punch', 'Right Punch', and 'Up Punch'. These attacks are all OpponentAttack scriptable objects and are picked at random by this system. This happens when the _idleTimer runs out which is decided by a random length time value (MinAttackDelayTime, MaxAttackDelayTime). This process will keep repeating itself until either the player looses, the player wins, or when the player pauses the game.
+The opponent behaviour manages which opponent attacks are getting triggered and when these attacks are getting added to the Attack System Queue. Different attacks exist out of 'Left Punch', 'Right Punch', and 'Up Punch'. These attacks are all OpponentAttack scriptable objects and are picked at random by this system. This happens when the _idleTimer runs out which is decided by a random length time value (MinAttackDelayTime, MaxAttackDelayTime). This process will keep repeating itself until either the player loses, the player wins, or when the player pauses the game.
 
 ### Warning Indicators
-The Warning Indicators are UI objects that warn the player of the attack direction on the screen. These object get enabled/ disabled based on the active attack. The correct indicator gets enabled in HandleAttackDelay() which is done by reading the direction int from the randomly selected OpponentAttack scriptable object. The indicators also get disabled on an Invoke when the opponent finished it's attack in the attack system. This means that dodging late while the indicators are still visible still hurts the player (as intended).
+The Warning Indicators are UI objects that warn the player of the attack direction on the screen. These objects get enabled/ disabled based on the active attack. The correct indicator gets enabled in HandleAttackDelay() which is done by reading the direction int from the randomly selected OpponentAttack scriptable object. The indicators also get disabled on an Invoke when the opponent finished its attack in the attack system. This means that dodging late while the indicators are still visible still hurts the player (as intended).
 
-*WIP*
+###Visual Process
+
+```mermaid
+flowchart TD
+
+    A[Sets a random delay between a minimum and maximum value] --> B[Starts timer with random delay output]
+    B[Starts timer with random delay output] --> C[Picks random directional attack when Timer finishes]
+    C[Picks random directional attack scriptable object when Timer finishes] --> D[Activates directional attack indicator based on scriptable object data]
+    D[ctivates directional attack indicator based on scriptable object data] --> E[Queues attack in attackSystem]
+    E[Queues attack in attackSystem] --> F[Disables attack indicators when attack finishes (by calling ResetAllAttackWarningDirections from an Invoke in the attackSystem)]
+   F[Disables attack indicators when attack finishes (by calling ResetAllAttackWarningDirections from an Invoke in the attackSystem)] --> A[Sets a random delay between a minimum and maximum value] --> B[Starts timer with random delay output]
+```
 
 ## Audio System
 We acknowledged the need for an easy to use audio system early on in development as using audiosources on every object that makes a sound can be very tedious. Our goal was to be able to easily activate sound effects from within a script using minimal code.
