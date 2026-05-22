@@ -1,7 +1,7 @@
 ## General
 The HealthComponent is a component that we use to give a Health value to the the player/enemy, and to keep track on it.
 
-#### `ActionDebuggerWindow code explanation`
+#### `GameManager code explanation`
 | Variable name | Explanation |
 |------ |------|
 | CurrentGameStates (GameStates) | It holds the health of the player/enemy as a `SerializeField` so that it change easily. However the max value will never get subtracted |
