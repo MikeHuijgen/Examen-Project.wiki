@@ -607,7 +607,7 @@ This is a ScriptableObject that was created to turn off certain things when the 
 
 In other scripts, this is done by creating a reference to `OnGameOverChannel.cs` and calling the class `RaceEvent` in the script. There are also references to `OnGameOverChannel.cs` called `channel` in other scripts. You add this to `OnEnable` and `OnDisable`, and make a call to `OnGameOver` to turn `HandleGameOver` on and off when the event is triggered. You can also see this implemented in the same way in the `CharacterInput.cs` script.
 
-### Visual Sheet of the `PauseMenu`
+### Visual Sheet of the `GameOver`
 
 ![Grid system visual sheet](img/GameOver.png)
 
