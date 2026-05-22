@@ -7,8 +7,11 @@
 - [LevelGrid](https://github.com/MikeHuijgen/Examen-Project/wiki/LevelGrid)
 - [BlockVisualManager](https://github.com/MikeHuijgen/Examen-Project/wiki/BlockVisualManager)
 - [MatchDetector](https://github.com/MikeHuijgen/Examen-Project/wiki/MatchDetector)
-- [Attack System](https://github.com/MikeHuijgen/Examen-Project/wiki/Attack-System)
-- [Opponent Behaviour](https://github.com/MikeHuijgen/Examen-Project/wiki/Opponent-Behaviour)
+- [AttackSystem](https://github.com/MikeHuijgen/Examen-Project/wiki/Attack-System)
+- [AttackEnergy](AttackEnergy.md)
+- [AttackEnergyVisuals](AttackEnergyVisuals.md)
+- [EnergyType](EnergyType.md)
+- [OpponentBehaviour](https://github.com/MikeHuijgen/Examen-Project/wiki/Opponent-Behaviour)
 - [HealthComponent](https://github.com/MikeHuijgen/Examen-Project/wiki/HealthComponent) 
 - [GameManager](https://github.com/MikeHuijgen/Examen-Project/wiki/GameManager) 
 
