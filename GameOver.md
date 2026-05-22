@@ -11,8 +11,8 @@ The `GameOver.cs` UI trigger for when the player/enemy loses. If lost, it will a
 
 | Method name | Explanation |
 |------ |------|
-| PlayerDead() | calls on the `RaceEvent` and put the `_gameOverScreen` Active |
-| EnemyDead() | Calls on the `RaceEvent` and put the `_victoryScreen` Active |
-| OnDead() | Invokes a action to `puttOff` the `CharacterInput.cs` and the `OpponentBehaviour.cs` inputs |
+| PlayerDead() | calls on the `RaceEvent` and put the `_gameOverScreen` Actives |
+| EnemyDead() | Calls on the `RaceEvent` and put the `_victoryScreen` Actives |
+| OnDead() | Invokes an action to `puttOff` the `CharacterInput.cs` and the `OpponentBehaviour.cs` inputs |
 
 [GameOver.cs](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/UI/GameOver.cs)
