@@ -1,72 +1,109 @@
 ## Sprint 1
-### User test sprint 1 | 09/04/2026 
-For the first User test we have only the grid and want to test if the grid feels nice and if it’s responsive
-#### Feedback:
-- Missing effects for when you create a match and when you have a chain match.
-- The yellow block icon is hard to see.
-- One thinks the green block does not work for the kicking, as she thinks green is more for healing.
-- Other two testers think the match tiles colours are fine except the contrast on the yellow tile.
-- The gameplay feels very smooth.
-- The gameplay response as expected when you try to move the blocks.
-- When you make a match it chain reacts.
-- Red and green icons are very clear and the UI looks very pleasing.
-- The top game play will make the attacks clearer.
-- Theme is very clear.
-- Having both the swipe and click system is good so you have choice.
-- Can’t stop playing.
-- The game play is still a bit empty.
-- An ability would be nice if you get 5 block matches.
-- It’s good that you can’t do multiple matches at a time.
+### User Tests | 09/04/2026 | Feedback collected from 3 testers
 
+For the first user test we only had the grid. We wanted to see if it felt good to play and whether it was responsive enough.
 
+**Video:** https://youtu.be/SGLfeMAvem8
 
-#### User video: https://youtu.be/SGLfeMAvem8
+#### Feedback
+
+Positives:
+- Gameplay feels smooth and responds as expected
+- Chain reactions work when you make a match
+- Red and green icons are clear, UI looks pleasing
+- Having both swipe and click input is a nice touch
+- Theme is clear
+- Hard to stop playing
+
+Things to improve:
+- No effects for matches or chain matches yet
+- Yellow block icon is hard to see due to low contrast
+- Green block feels like it should be a heal, not a kick (one tester)
+- Gameplay still feels a bit empty
+- An ability for 5-block matches would be a nice reward
+
+#### How we are going to use this feedback
+
+Overall the feedback was pretty positive for such an early build. Poeple reacted positively to the match-3 tiles but a recurring issue was that some tiles weren't easy to read, either the icon wasn't clear or the colours were blending together. We're going to focus on improving readability across the grid by adjusting icons and colours for better contrast.
+
 
 ***
 
 
 ## Sprint 2
-### User test Sprint 2 | 20/04/2026
-Is it clear what the dodge indicator needs to show?
-#### Feedback:
-- Most of the testers didn’t know what the dodge indicator was. They didn’t understand why there was a large red rectangle on the side of their screen.
-Is it clear what the 2x multiplier does?
-- It’s not clear what it does. Most people thought it was related to the combo counter. Only one tester realized it doubled your damage.
-Do you confuse the 2x multiplier with the combo counter?
-- All testers thought that those elements were related to each other.
-Is the combo counter not too distracting and does it fit in the game?
-- It is not too distracting. They find it a cool feature. Some people want the combo counter to have an effect.
-Is it clear that you need to swipe to dodge?
-- It is not clear that you need to swipe to dodge. Most people did not find out how to dodge on their own.
-- The icon on the purple stone needs to be clearer.
-- The wall in the back of the scene needs to be less empty.
-- Do something more with the lighting in the scene.
-- The blocks switch to fast.
-- A point system for the combo counter.
-- Make the blocks on the grit bigger.
-- An arrow that shows which direction you need to dodge.
-- Fun concept
-- The art fits well together.
-- The theme of the game is clear.
-- The dodge mechanic is fun.
+### User Tests | 20/04/2026 | Feedback collected from 3 testers
 
+This round focused on a few things: whether the dodge indicator was clear enough, how the combo counter felt in the game, whether the purpose of the new "2X multiplier" tile was understandable, if testers confused the 2X multiplier with the combo counter, and whether swiping to dodge felt intuitive.
 
+**Video:** https://youtu.be/5Hom4fMfbfM
 
-#### User video: https://youtu.be/5Hom4fMfbfM
+#### Feedback
+
+**Is the dodge indicator clear?**
+
+Most testers didn't understand it they just saw a large red rectangle on the side of the screen with no idea what it meant.
+
+**Is it clear what the 2X multiplier does?**
+
+Not really. Most people assumed it was related to the combo counter. Only one tester figured out it doubled damage.
+
+**Do testers confuse the 2X multiplier with the combo counter?**
+
+Almost all testers assumed the two were connected.
+
+**Is the combo counter too distracting?**
+
+No, testers generally liked it and thought it fit the game well.
+
+**Is it clear that you need to swipe to dodge?**
+
+No. Most testers didn't figure out how to dodge on their own.
+
+Other notes:
+- The icon on the purple stone needs to be clearer
+- The back wall feels too empty
+- Lighting could use more work
+- Blocks switch too fast
+- Add a point system for the combo counter
+- Make the grid blocks bigger
+- Add a directional arrow showing which way to dodge
+- Fun concept overall; art and theme feel cohesive, dodge mechanic is enjoyable
+
+#### How we are going to use this feedback
+
+Since almost nobody understood the attack indicator, we need to make incoming attacks much more obvious. We're going to design several warnings and effects to clearly signal when the enemy is about to attack.
+
+For the 2X multiplier, we're tweaking the tile icon to make "2X" stand out more and scaling up the grid with fewer tiles so each one is readable on mobile.
+
+The combo counter confusion should resolve with the icon fix above. Testers were generally positive about the combo counter on its own, so we're planning to fix some bugs and develop it further.
+
+The swipe-to-dodge mechanic didn't end up being as intuitive as we hoped. We're looking at replacing it with buttons or another input method.
+
 
 ***
 
 ## Sprint 3
-### User tests sprint 3 | 13/05/2026
-For the last sprint before the deadline we have implemented 99% of all the art and want to see how everything works together. We switched the swipe dodge mechanic for 3 buttons and instead of instantly doing attacks we added bottles that you have to fill to do attacks. We want to test how these new mechanics work for our target audience.
-#### Feedback:
-- Tutorial is missing which can make it confusing in the beginning.
-- Between our tests we found out that one half does know what the bottles are for but some people don’t full understand yet.
-- The buttons for the dodge feels way better for most but some have the instinct to swipe.
-- The combination of matching blocks and having to dodge makes the game very interesting and gives it a nice challenge.
-- It’s a bit difficult to fill the bottles. Maybe reduce the amount of matches that need to be made to fill the bottle.
-- The indicator that the enemy is going to attack is very clear and so is the direction he’s going to attack.
-- Players are motivated to keep the combo score going.
-- Very positive responses to the art of the game, grid icons are nice and readable. Only the purple tile icon is not very readable and the yellow tile is slightly less readable.
+### User Tests | 13/05/2026 |  Feedback collected from 2 testers
 
-#### User test video: https://youtu.be/vwWW7zpYZ4M
+For the last sprint before the deadline we had 99% of the art in and wanted to see how everything came together. We switched swipe dodging out for 3 directional buttons, and replaced instant attacks with the new attack energy system the energy bars that you fill up to do attacks (testers often called these "bottles").
+
+**Video:** https://youtu.be/vwWW7zpYZ4M
+
+#### Feedback
+
+- The tutorial wasnt implemented yet, which made the start confusing for most testers.
+- About half understood what the energy bars were for, the other half didn't fully understand them.
+- Dodge buttons felt much better than swiping for most, though some still had the instinct to swipe.
+- Combining block matching with dodging makes the game feel interesting and gives it a good challenge.
+- Filling the energy bars felt a bit slow testers suggested reducing the matches needed to fill one.
+- The enemy attack indicator is clear, including the attack direction.
+- Players felt motivated to keep their combo going.
+- Art was very well received overall; grid icons are readable, though the purple tile icon and yellow tile are still a bit hard to read.
+
+#### How we are going to use this feedback
+
+Getting a tutorial in is the priority. Without it the core loop matching to fill energy bars to attack isn't obvious to first-time players.
+
+The dodge buttons are staying. Players got comfortable with them noticeably faster than they ever did with swiping so that's a win.
+
+The energy system still needs some balancing tweaks, and we'll include a tutorial slide explaining how the bars work. Hopefully that clears up most of the remaining confusion around it.
