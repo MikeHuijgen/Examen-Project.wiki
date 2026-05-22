@@ -1,7 +1,7 @@
 ## General
 The `healthBar` is a visual UI surporter to show the health and the `damage` the player/nenemy gets in the game.
 
-#### `ActionDebuggerWindow code explanation`
+#### `HealthBarcode explanation`
 | Variable name | Explanation |
 |------ |------|
 | healthSlider(Slider) | It displays`_currentHealth` value in the slider, to visually help see and keep track of it |
