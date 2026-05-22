@@ -37,6 +37,7 @@ We want to work on the following feedback:
 - Changing the contrast of the stones
   - Some stones like the yellow one are hard to see so Nica is going to change the contrast to make them more visible.
 
+Sprint Presentation: https://www.youtube.com/watch?v=wjmGDuyPMmI
 ***
 
 ## Sprint 2 - 24-04-2026 review
@@ -58,3 +59,5 @@ We discussed the feedback with the team and made a new planning with the given f
 - With the redesign of the dodge we want to also add some time pressure to make the game a bit more challenging 
 - The artist going to implement all the art that is still missing
 - We going to polsih the game in sprint 3
+
+Sprint Presentation: https://www.youtube.com/watch?v=bapZIpytFvo&feature=youtu.be
