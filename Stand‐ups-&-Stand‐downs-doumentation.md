@@ -1,29 +1,4 @@
 ## Sprint 1
-### Week 0
-<details>
-  <summary>--/--/2026</summary>
-
-#### Stand-up Documentation:
-- Mike: 
-- Jonas:
-- Gerben:
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
-- Joshua:
-
-#### Stand-down Documentation:
-- Mike: 
-- Jonas:
-- Gerben:
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
-- Joshua:
-</details>
-
 ### Week 1
 <details>
   <summary>19/03/2026</summary>
@@ -428,7 +403,7 @@
 #### Stand-down Documentation:
 - Mike: Made the match 3 system work with the actions. Now only had to link some sub actions and make the match action and fall action.
 - Jonas: Did some user test with Raphael. Finished and merged the combo counter with develop. 
-- Gerben:
+- Gerben: Worked on the attack documentation.
 - Keith: Finished the UI. Updated the documentation.
 - Lin: Did animations and made some documentations. Implemented the player character in the Unity.
 - Nica: Finished the start screen and pause screen. Worked on the Dutch exam presentation. 
@@ -704,12 +679,5 @@
 - Joshua: Working on his last personal documentation.
 
 #### Stand-down Documentation:
-- Mike: 
-- Jonas:
-- Gerben:
-- Keith:
-- Lin:
-- Nica:
-- Raphael:
-- Joshua:
+- Everyone: We held the final retrospective and sprint review, and celebrated finishing our game.
 </details>
