@@ -3,7 +3,7 @@
 
 For the first user test we only had the grid. We wanted to see if it felt good to play and whether it was responsive enough.
 
-**Video:** https://youtu.be/SGLfeMAvem8
+**Video:** https://youtu.be/4F5gDTeJYm0
 
 #### Feedback
 
@@ -24,7 +24,7 @@ Things to improve:
 
 #### How we are going to use this feedback
 
-Overall the feedback was pretty positive for such an early build. Poeple reacted positively to the match-3 tiles but a recurring issue was that some tiles weren't easy to read, either the icon wasn't clear or the colours were blending together. We're going to focus on improving readability across the grid by adjusting icons and colours for better contrast.
+Overall the feedback was pretty positive for such an early build. People reacted positively to the match-3 tiles but a recurring issue was that some tiles weren't easy to read, either the icon wasn't clear or the colours were blending together. We're going to focus on improving readability across the grid by adjusting icons and colours for better contrast.
 
 
 ***
@@ -35,7 +35,7 @@ Overall the feedback was pretty positive for such an early build. Poeple reacted
 
 This round focused on a few things: whether the dodge indicator was clear enough, how the combo counter felt in the game, whether the purpose of the new "2X multiplier" tile was understandable, if testers confused the 2X multiplier with the combo counter, and whether swiping to dodge felt intuitive.
 
-**Video:** https://youtu.be/5Hom4fMfbfM
+**Video:** https://youtu.be/uKMAhz8AQYs
 
 #### Feedback
 
@@ -87,11 +87,11 @@ The swipe-to-dodge mechanic didn't end up being as intuitive as we hoped. We're 
 
 For the last sprint before the deadline we had 99% of the art in and wanted to see how everything came together. We switched swipe dodging out for 3 directional buttons, and replaced instant attacks with the new attack energy system the energy bars that you fill up to do attacks (testers often called these "bottles").
 
-**Video:** https://youtu.be/vwWW7zpYZ4M
+**Video:** https://youtu.be/mz0eZJ2vJLI
 
 #### Feedback
 
-- The tutorial wasnt implemented yet, which made the start confusing for most testers.
+- The tutorial wasn't implemented yet, which made the start confusing for most testers.
 - About half understood what the energy bars were for, the other half didn't fully understand them.
 - Dodge buttons felt much better than swiping for most, though some still had the instinct to swipe.
 - Combining block matching with dodging makes the game feel interesting and gives it a good challenge.
