@@ -61,3 +61,9 @@ We discussed the feedback with the team and made a new planning with the given f
 - We going to polsih the game in sprint 3
 
 Sprint Presentation: https://www.youtube.com/watch?v=bapZIpytFvo&feature=youtu.be
+
+## Sprint 3 - 22-05-2026 review
+### Feedback during the presentation Ramses:
+
+
+### Feedback during the presentation:
