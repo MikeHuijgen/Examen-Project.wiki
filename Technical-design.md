@@ -71,6 +71,7 @@ flowchart TD
     L -- Yes --> M[Grid is game ready]
 
 ```
+![Grid system visual sheet](img/GridSystem.png)
 
 The `LevelGrid` is more of a grid controller. It controls the flow of the match 3 system using the grid system.
 
