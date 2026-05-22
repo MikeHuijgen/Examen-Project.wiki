@@ -226,6 +226,8 @@ The other method returns a tween. It need the grid object grabs the linked visua
 
 In the beginning we had the `LevelGrid` control the flow of the board. It waited for a swap then activated the swap action, then check for a match and activate the match action and at last it will trigger the collapse and fall action. This worked with async. It worked, however we wanted to shuffle the board on command. With the current system we could not achieve this, so we changed how the actions worked. With a some tips from Ramsas and his thought on the problem, we decided to make a system were the action can chain on each other. 
 
+![Grid system visual sheet](img/GridActionSystem.png)
+
 #### GridActions:
 The grid actions are the main part of the system. We have a `base action` that has some methods and variables that every action need. This include some important methods like the `Execute`, `Cancel` and the `Completion`. It also include a list of chained actions and what kind of state the action is currently in. Every action has to inherit from this class. At this moment we have five different action. 
 
