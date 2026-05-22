@@ -1,7 +1,7 @@
 ## General
 `OnGameOverChanel.cs` is a scriptble object meant to handel the event when the player dies and inform other scripts.
 
-#### `ActionDebuggerWindow code explanation`
+#### `OnGameOver code explanation`
 | Variable name | Explanation |
 |------ |------|
 | OnGameOver (Action, event) | Event that gets called when the player/enemy health reaches zero |  
