@@ -4,7 +4,7 @@
 #### `ActionDebuggerWindow code explanation`
 | Variable name | Explanation |
 |------ |------|
-| OnGameOver (Action, event) | Event that gets called when the player/enemy lose |  
+| OnGameOver (Action, event) | Event that gets called when the player/enemy health reaches zero |  
 
 | Method name | Explanation |
 |------ |------|
