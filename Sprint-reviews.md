@@ -64,6 +64,25 @@ Sprint Presentation: https://www.youtube.com/watch?v=bapZIpytFvo&feature=youtu.b
 
 ## Sprint 3 - 22-05-2026 review
 ### Feedback during the presentation Ramses:
+- stimulating
+- super!
+- combo counter & attack energy works really well
+- music and sound effects are amazing!
+- Board shuffle works well
+- dodge is better but indications can be unclear
+- dodge iteration was good to see
+- it feels like a real brawl
+- fall animations of the stones falling could be less intense
 
 
 ### Feedback during the presentation:
+- animations are amazing
+- the combo didnt go away when you're hit
+- due too the real time gameplay events the game feels a lot less slow and boring then the usual match 3 games 
+
+### Feedback during the demo:
+- audio effects fit very well together
+- positive animation feedback
+- satisfying match 3 gameplay mechanics
+- they didn't want to stop playing
+- very polished art 
