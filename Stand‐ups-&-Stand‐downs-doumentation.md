@@ -689,3 +689,27 @@
 - Raphael: Did his Dutch exam. Updated his personal documentation.
 - Joshua: Updated his personal documentation and worked on the powerpoint.
 </details>
+
+<details>
+  <summary>22/05/2026</summary>
+
+#### Stand-up Documentation:
+- Mike: Going through the codebase to check for any incorrect usage of code conventions. Going through the technical design for grammer mistakes. 
+- Jonas: Updating the sprint 3 presentation and practicing for the presentation.
+- Gerben: Looking through his documentation in the wiki for grammer mistakes and if he missed any documentation.
+- Keith: Creating some last visual sheet for the win and lose condicion. Looking through his wiki documentation for grammer mistakes.
+- Lin: Final edit for the usertest video's. Looking through the wiki for grammer mistakes. Working on her last personal documentation.
+- Nica: Almost done with the discord screenshots. Working on her last personal documentation. 
+- Raphael: Working on his last personal documentation.
+- Joshua: Working on his last personal documentation.
+
+#### Stand-down Documentation:
+- Mike: 
+- Jonas:
+- Gerben:
+- Keith:
+- Lin:
+- Nica:
+- Raphael:
+- Joshua:
+</details>
