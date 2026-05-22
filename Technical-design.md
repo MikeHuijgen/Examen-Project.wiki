@@ -369,9 +369,9 @@ flowchart TD
    F[Disables attack indicators when attack finishes by calling ResetAllAttackWarningDirections from an Invoke in the attackSystem] --> A[Sets a random delay between a minimum and maximum value] --> B[Starts timer with random delay output]
 ```
 
-[OpponentBehaviour.cs](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/CombatSegment/Input/OpponentBhaviour/OpponentBehaviour.cs)
-
 ![opponent attack visual sheet](img/OpponentBehaviourVisualSheet.png)
+
+[OpponentBehaviour.cs](https://github.com/MikeHuijgen/Examen-Project/blob/develop/Assets/Scripts/Framework/CombatSegment/Input/OpponentBhaviour/OpponentBehaviour.cs)
 
 ## Attack Energy
 Before the attack energy system was introduced the game felt very simple and easy, you just needed to get a match causing you to immediatly attack. After feedback from several testers and our customer we decided to add a bit more intricacy to our gameplay loop.
