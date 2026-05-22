@@ -421,6 +421,10 @@ flowchart TD
     I --> J[Counter hides and resets to zero]
 ```
 
+### Visual Sheet of the combo counter visuals
+
+![Combo Counter Visual Sheet](img/ComboCounterVisualSheet.png) 
+
 
 ## Audio System
 We acknowledged the need for an easy to use audio system early on in development as using audiosources on every object that makes a sound can be very tedious. Our goal was to be able to easily activate sound effects from within a script using minimal code.

@@ -10,6 +10,10 @@
 
 ![attack energy visual sheet](img/AttackEnergyVisualSheet.png)
 
+## Combo Counter
+
+![combo counter visual sheet](img/ComboCounterVisualSheet.png)
+
 ## Audio System
 
 ![Audio system visual sheet](img/AudioSystemVisualSheet.png)
