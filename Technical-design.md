@@ -2,23 +2,23 @@
 
 ### The design behind the grid system:
 
-We had a little discussion with the dev team on how we wanted to tackle the grid system, as this will be the underlying system that we use for the match 3 system later. Normally we would just have gameobjects that represent the grid. Because we make a mobile game we wanted to make sure we don't get any issues with the performance. This is why we chose to make the grid system with data-oriented design `(DOD)` in mind. This will help us with have amazing performance on mobile and it's super flexible.
+We had a little discussion with the dev team on how we wanted to tackle the grid system, as this will be the underlying system that we use for the match 3 system later. Normally we would just have gameobjects that represent the grid. Because we make a mobile game we wanted to make sure we don't get any issues with the performance. This is why we chose to make the grid system with data-oriented design `(DOD)` in mind. This will help us achieve amazing performance on mobile and it's super flexible.
 
 ### GridPosition and GridObject:
 
 We have two very important structs called `GridPosition` and `GridObject`.
 
-The `GridPosition` is just a struct that hold two values. One `int` for the X and an `Int` for the Y. The GridPosition is used to locate the GridObjects inside the 2D grid array. We can use this struct to calculate from grid position to world position.
+The `GridPosition` is a struct that hold two values. One `int` for the x and an `int` for the y. The GridPosition is used to locate the GridObjects inside the 2D grid array. We can use this struct to calculate from grid position to world position.
 
-The `GridObject` is the base data. This will hold a `GridPosition` and a `Match3BlockProfile`. Every grid position is linked to a grid object. Every grid object can also Get and set their `GridPosition` and the `Match3BlockProfile` To make this easier to understand here will be a little example.
+The `GridObject` is the base data. This will hold a `GridPosition` and a `Match3BlockProfile`. Every grid position is linked to a grid object. Every grid object can also Get and set their `GridPosition` and the `Match3BlockProfile` To make this easier to understand here, is a small example.
 
 #### Example:
 
-Imagine you have a grid of 2x2. This means you have the following locations `[0,0]`, `[0,1]`, `[1,0]` and `[1,1]`. Every position in the 2D grid has a grid object. The `[0,0]` grid object holds the `GridPosition` of `X = 0` and `Y = 0` and it also hold a reference to the Match3BlockProfile.
+Imagine you have a grid of 2x2. This means you have the following locations `[0,0]`, `[0,1]`, `[1,0]` and `[1,1]`. Every position in the 2D grid contains a grid object. The `[0,0]` grid object holds the `GridPosition` of `X = 0` and `Y = 0` and it also hold a reference to the Match3BlockProfile.
 
 ### GridHit:
 
-The `GridHit` is a struct we use to store information for when we click on the grid and calculate the screen touch position to a grid position. With the information we can do for example look if the given grid position is outside the bounce of the grid or if the player clicked on a new position and it is just in the click tolerance calculated with the `rawX` and `rawY`.
+The `GridHit` is a struct we use to store information for when we click on the grid and calculate the screen touch position to a grid position. With the information we can do for example look if the given grid position is outside the bounds of the grid or if the player clicked on a nearby position that falls within the click tolerance calculated with the `rawX` and `rawY`.
 
 It holds the following values:
 
@@ -31,13 +31,13 @@ It holds the following values:
 
 #### General explanation:
 
-The `LevelGrid` and the `GridSystem` are the main two script that make the grid system.
+The `LevelGrid` and the `GridSystem` are the two main script that make the grid system.
 
 The `LevelGridData` is a scriptable object that holds certain data that is used for calculations in the grid and setup for the grid.
 
 <img width="475" height="442" alt="image" src="https://github.com/user-attachments/assets/df2b91f7-8bef-405b-bab3-721fde37bd8c" />
 
-The `GridSystem` is a normal C# class that holds all the logic and truth for the internal system. This class holds the 2D grid array that holds all the `GridObjects`. The grid system also has many helper methods that the `LevelGrid` uses like:
+The `GridSystem` is a standard C# class that contains all core logic and state for the internal system. This class holds the 2D grid array that holds all the `GridObjects`. The grid system also has many helper methods that the `LevelGrid` uses like:
 
 - `IsValidGridPosition`
 - `GetGridObjectByGridPosition`
@@ -64,7 +64,7 @@ flowchart TD
 
     H -- Direct match --> I[Remove from list of possible profiles]
 
-    H -- No direct match --> J[Enable a visual block that correspond with the random profile]
+    H -- No direct match --> J[Enable a visual block that corresponds with the random profile]
     J --> K[Set the profile block to the gridobject]
     K --> L[Check if the board has any possible moves]
     L -- No --> F
@@ -120,15 +120,15 @@ As we descripted in the `Functional design` we have two options on how the playe
 
 **When the player use the click option**
 
-If the two grid hits are the same and if the `CurrentSelectedGridPosition` is equal to null. We know the player just wanted to select a grid position. In this case we store the `BeginTouchGridPosition` into the `CurrentSelectedGridPosition` and we ask the grid system to change the border color of the selected grid position. 
+If both GridHits are the same and `CurrentSelectedGridPosition` is null. We know the player just wanted to select a grid position. In this case we store the `BeginTouchGridPosition` into the `CurrentSelectedGridPosition` and we ask the grid system to change the border color of the selected grid position. 
 
 If the player now clicks on a different grid position it will look again if the two grid hits are the same and if the `CurrentSelectedGridPosition` is equal to null. This will now be false as the current selected grid position is now not null as it was we saved the last begin position hit in this variable. It now will calculate the new end position. 
 
-We calculate the new end position because we only allow the player to swap with a neighbor grid position. However because we make a phone game it will be hard for the player to be 100% precise. We gave the player some small tolerance within the end position calculations. This make sure that the player has a better experience. 
+We calculate the new end position because we only allow the player to swap with a neighbor grid position. However because we make a phone game it will be hard for the player to be 100% precise. We gave the player some small tolerance within the end position calculations. This ensures a better player experience.
 
 #### Example end position calculation on click:
 
-As a small example imagine that you have `[0,0]` selected and want to move to `[0,1]`. The calculation will get the distance between the two grid positions. Lets say the value of the rawX (the finger screen touch x) is 2,1293f it will use `FloorToInt(rawX)` - `BeginGridPosition.x` so it returns 1. This will also be done for the y. if x and y are both above 1 it will counts as a diagonal move and this will be blocked. If one of the two is just one it just gives the begin grid position + the distance of the x or y depending on which one is 1. 
+As a small example imagine that you have `[0,0]` selected and want to move to `[0,1]`. The calculation will get the distance between the two grid positions. Lets say the value of the rawX (the finger screen touch x) is 2,1293f it will use `FloorToInt(rawX)` - `BeginGridPosition.x` so it returns 1. This will also be done for the y. If both X and Y are greater than 1, the move is considered diagonal and this will be blocked. If one of the two is just one it just gives the begin grid position + the distance of the x or y depending on which one is 1. 
 
 Lets say that the `rawX = 3.263f` and the `tolerance = 0,4f`. This means the distance is 2. It will calculates the direction. This is done by doing `Mathf.Abs(deltaX) > Mathf.Abs(deltaY)` if this is true the rawY is set to the same value of begin grid position y and if false the x does this.
 
