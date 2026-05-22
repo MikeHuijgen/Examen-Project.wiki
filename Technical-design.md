@@ -130,7 +130,7 @@ We calculate the new end position because we only allow the player to swap with 
 
 As a small example imagine that you have `[0,0]` selected and want to move to `[0,1]`. The calculation will get the distance between the two grid positions. Lets say the value of the rawX (the finger screen touch x) is 2,1293f it will use `FloorToInt(rawX)` - `BeginGridPosition.x` so it returns 1. This will also be done for the y. If both X and Y are greater than 1, the move is considered diagonal and this will be blocked. If one of the two is just one it just gives the begin grid position + the distance of the x or y depending on which one is 1. 
 
-Lets say that the `rawX = 3.263f` and the `tolerance = 0,4f`. This means the distance is 2. It will calculates the direction. This is done by doing `Mathf.Abs(deltaX) > Mathf.Abs(deltaY)` if this is true the rawY is set to the same value of begin grid position y and if false the x does this.
+Lets say that the `rawX = 3.263f` and the `tolerance = 0,4f`. This means the calculated grid distance becomes 2. It will calculates the direction. This is done by doing `Mathf.Abs(deltaX) > Mathf.Abs(deltaY)` if this is true the rawY is set to the same value of begin grid position y and if false the x does this.
 
 When we have a direction for this example we use the `x`. Next the calculation checks if the rawX is smaller or bigger then the begin grid position x. 
 
@@ -140,7 +140,7 @@ If we change the `rawX = 3.573f` it will end up with a new rawX of 3.173f after 
 
 If the value is smaller it will add the tolerance to the rawX. It will do almost the same calculation however we want to look in the - as we go to the left of the grid. So we don't look if the distance is 1 but -1. The rest is the same.
 
-If the distance is ever above 3 it will also be blocked as it will always be bigger then 1 even with the tolerance added or subtracted. 
+If the distance ever exceeds 1, the move is blocked as it will always be bigger then 1 even with the tolerance added or subtracted. 
 
 **When the player use the swipe option**
 
@@ -148,9 +148,9 @@ If the two grid hits are not the same we know that the player just try to swap t
 
 The calculation is similar to the calculation with the click, however it's a much easier calculation. With swiping we give the player some tolerance just like with the click. We calculate the delta between `EndTouchGridPosition` and `BeginTouchGridPosition` by doing the `end.localPos - begin.localPos`. 
 
-We calculate the ratio by putting the delta x and y in a `Mathf.Abs()` and see if the ratio is bigger then the tolerance or bigger then the max tolerance. If this is the case we block the move as it is to diagonal. If not we calculate if we are swiping horizontal or vertical by looking if the `absX` is bigger then the `absY`. If this is true we know the player swiped horizontal.
+We calculate the ratio by putting the delta x and y in a `Mathf.Abs()` and see if the ratio is bigger then the tolerance or bigger then the max tolerance. If this is the case we block the move as it is to diagonal. If not we calculate if we are swiping horizontal or vertical by looking if the `absX` is bigger then the `absY`. If this is true, we know the player swiped horizontally.
 
-We then just see if de delta is above 0 and then we add this value to the begin grid position x or y and make a new grid position.
+We then just see if the delta is above 0 and then we add this value to the begin grid position x or y and make a new grid position.
 
 #### After the swap
 
@@ -160,9 +160,9 @@ After the swap is validated and is done the `LevelGrid` ask the grid system to d
 
 ### Design behind it:
 
-As we made the grid system with DOD we also decided to make the match 3 system follow the same design. We also wanted to separate the visuals from the logic. This means that we needed to made the visuals follow the logic. This makes it flexible to add new blocks later on in development. 
+As we made the grid system with DOD we also decided to make the match 3 system follow the same design. This means we needed to make the visuals follow the logic. This means that we needed to made the visuals follow the logic. This makes it flexible to add new blocks later on in development. 
 
-We also want the match 3 have rules. As example the match rule. If a block profile does not have the rule it's never be able to match. This makes it so we can decide what block profile can do what.
+We also want the match 3 have rules. As example the match rule. If a block profile does not have the required rule, it can never be matched. This makes it so we can decide what block profile can do what.
 
 ### Match3BlockProfile and Match3BlockProfileContainer
 
@@ -174,9 +174,9 @@ The `Match3BlockContainer` is scriptable object that has an array of `Match3Bloc
 
 Every block profile can have a `MatchEffect`. We have a `base abstract class` that contains a method to activate the effect. All match effects need to inherit from this base class. At the moment we have two effects the attack effect and the double damage effect. 
 
-In the `MatchAttackEffect` scriptable objects we have a reference to a `BaseAttack` that will be given to the attack effect channel that will fire of a event. The `MatchDoubleDamageEffect` is almost the same as the attack the only difference is that has a multiplier float and a different effect channel reference.        
+In the `MatchAttackEffect` scriptable objects we have a reference to a `BaseAttack` that will be given to the attack effect channel that will fire an event. The `MatchDoubleDamageEffect` is almost the same as the attack the only difference is that has a multiplier float and a different effect channel reference.        
 
-We did not want other script to have access to all the public variables in the match effects directly, so we chose to use to use an `event channel design`. This is why we use a scriptable object that contains an event were other scripts can subscribe to. For example the `AttackListener` has a reference to the `MatchAttackEffectChannel` and subscribe to the `OnEventRaised` event. This event is called in a method called `Raise` and this is called by the match effect. By using this design pattern to make it much easier and cleaner to decouple systems.  
+We did not want other script to have access to all the public variables in the match effects directly, so we chose to use an `event channel design`. This is why we use a ScriptableObject that contains an event to which other scripts can subscribe. For example the `AttackListener` has a reference to the `MatchAttackEffectChannel` and subscribe to the `OnEventRaised` event. This event is called in a method called `Raise` and this is called by the match effect. By using this design pattern to make it much easier and cleaner to decouple systems.  
 
 ### Flow of the channels
 ```mermaid
@@ -194,26 +194,26 @@ flowchart TD
 The `RuleFlag` is a scriptable object that just holds a string that we compare in the level grid when we try to certain actions.
 
 ### MatchDetector and Match
-We use the `MatchDetector` to sperate the match detection logic. This class will be used by the `LevelGrid` to use the helper methods to see if a swap makes a match and to get a random `Match3BlockProfile` that does not make an instant match.
+We use the `MatchDetector` to seperate the match detection logic. This class will be used by the `LevelGrid` to use the helper methods to see if a swap makes a match and to get a random `Match3BlockProfile` that does not make an instant match.
 
 We can look if there a match in two ways. One is to scan the whole board and the other is to look from a certain grid position.
 
 To check for all matches in the grid we get the grid and loop through it. It starts at [0,0] and firstly check upwards on the y in the grid after that looks at the right on the x in the grid. If the `Match3BlockProfiles` are the same and both have the match rule flag it will look at the next right neighbor and add to the `MatchLength` int. When the match length is bigger then 3 after in one of the loops comes to a point the next neighbor was not the same as the start grid position. We loop through a for loop and collect the matched grid positions. We add them to a `new matches` together with the first matched profile it's match effect. If we looped through all of the grid positions in the grid we return all the matches in a `HashSet`.
 
-For the match detection on a specific it works mostly the same. The only difference is that we just look left, right, up and down from the starting grid position. When there is more then 3 of the same profiles it returns true otherwise false. We use this to see if the player still has a possible match on the board.      
+For the match detection on a specific it works mostly the same. The only difference is that we just look left, right, up and down from the starting grid position. When there are more than 3 matching profiles it returns true otherwise false. We use this to see if the player still has a possible match on the board.      
 
 ### BlockVisualManager
-Because we use a DOD approach we wanted to also separate the visuals from the logic. The `BlockVisualManager` is the class that handles all the visuals inside the grid. 
+Because we use a DOD approach, we also wanted to separate the visuals from the logic. The `BlockVisualManager` is the class that handles all the visuals inside the grid. 
 
-We make use of a object pool to have better performance when we handle the visuals. In the `Awake` we initialize the pool. We instantiate 25 of every type of block. This number is maybe bigger then we need per block, however this way we never have to add or remove blocks during runtime.
+We make use of an object pool to have better performance when we handle the visuals. In the `Awake` we initialize the pool. We instantiate 25 of every type of block. This number is maybe bigger then we need per block, however this way we never have to add or remove blocks during runtime.
 
 The block visual manager can be ask to enable a new block or disable a current active block. We use 3 different `dictionaries` that we use to handle the visuals. 
 
 We have a dictionary that holds as the key a `Match3BlockVisual` and as value a `gameobject`. The gameobject is just a reference to the match3block prefab. This is used to see what type of block is connected to a specific match 3 block profile. 
 
-The second dictionary is the pool itself. The key is a `Match3BlockProfile` and then as the value we have a list of the visual blocks that are corresponded to that certain profile. It's a list because we always spawn 25 of them.
+The second dictionary is the pool itself. The key is a `Match3BlockProfile` and then as the value we have a list of the visual blocks that correspond to that profile. It's a list because we always spawn 25 of them.
 
-The last dictionary is used to track all the active visual blocks on a specific `GridObject`. This is one of the more important dictionaries. When we try to move visuals on the grid we need to know which visual is linked to a specific grid object. Let say we swap [0,0] green block and [0,1] red block. The system can now know what instantiated block is on the given positions. We can just swap the data in de dictionary and also know where both of the visuals need to go in the world position.
+The last dictionary is used to track all the active visual blocks on a specific `GridObject`. This is one of the more important dictionaries. When we try to move visuals on the grid we need to know which visual is linked to a specific grid object. Let say we swap [0,0] green block and [0,1] red block. The system can now know what instantiated block is on the given positions. We can simply swap the data in de dictionary and also know where both of the visuals need to go in the world position.
 
 To move the visuals we use the [DoTween](https://dotween.demigiant.com/documentation.php) library. We could have made the moving logic ourself, however it would take extra time. With the DoTween we can have little effects not only on the blocks, but also on all the other game objects inside the game including UI.
 
@@ -225,7 +225,7 @@ The other method returns a tween. It need the grid object grabs the linked visua
  
 ### Grid action system:
 
-In the beginning we had the `LevelGrid` control the flow of the board. It waited for a swap then activated the swap action, then check for a match and activate the match action and at last it will trigger the collapse and fall action. This worked with async. It worked, however we wanted to shuffle the board on command. With the current system we could not achieve this, so we changed how the actions worked. With a some tips from Ramsas and his thought on the problem, we decided to make a system were the action can chain on each other. 
+In the beginning we had the `LevelGrid` control the flow of the board. It waited for a swap then activated the swap action, then check for a match and activate the match action and at last it will trigger the collapse and fall action. This worked with async. It worked, however because of the async, tweens and data tranfers begin to to the wrong locations. With the current system we could not achieve this, so we changed how the actions worked. With a some tips from Ramsas and his thought on the problem, we decided to create a system where actions can chain into one another. 
 
 **Grid action system visual sheet**
 ![Grid Action system visual sheet](img/GridActionSystem.png)
@@ -240,7 +240,7 @@ The five actions include:
 - `Create tile action`
 - `Reshuffle action`
 
-The actions can create new actions. Here is the part that we let the actions chain. For example we have a `SwapAction` it first swap the data and then make the visuals swap. After that it will check if the swap made a match if so, then it will create a new `MatchAction` and calls top the `GridActionProcessor` to execute the match action and chain it to the last action. The processor add it to the stack and gives a `OnActionComplete` callback method. 
+The actions can create new actions. Here is the part that we let the actions chain. For example we have a `SwapAction` it first swap the data and then make the visuals swap. After that it will check if the swap made a match if so, then it will create a new `MatchAction` and calls the `GridActionProcessor` to execute the match action and chain it to the last action. The processor add it to the stack and gives a `OnActionComplete` callback method. 
 
 Now the `MatchAction` is doing it's logic and will make a new `CollapseAndFallAction`. It also gives this action to the processor and let it execute. Now if a action is done with it's logic and there is no new action that is made the action will invoke the given `OnActionComplete`. When a action is completed the action above it so the parent will continue with it's own logic. After that action is done it does the exact same. The Processor pop the action from the stack. 
 
@@ -286,10 +286,10 @@ After it looked if it was a parent action it will push the requested action to t
 
 The processor also has the cancel method. Every class that has a reference to the processor can call the cancel method. When it's called it will call the cancel function on all the actions in the stack and clears the stack. The actions itself as descripted in the action section above this text it cancels all the action logic and set the state to canceled.
 
-At this time we only use this when the player gets hit. The `Levelgrid` It will call the cancel method on the processor. After that, it created a new `ReshuffleAction` and let that action reshuffle the board.
+Currently, we only use this when the player gets hit. The `Levelgrid` It will call the cancel method on the processor. After that, it created a new `ReshuffleAction` and let that action reshuffle the board.
 
 #### ActionDebugWindow
-The actions are not normal monobehaviour that's why we created a simple tool. This tool is build for debug purpose and so we can see what the action are doing and what status they have. The actions will be show in a collapsible list that will placet he parant action on top and all the chained actions with a small indentation beneath them.
+The actions are not regular MonoBehaviours that's why we created a simple tool. This tool is build for debug purpose and so we can see what the action are doing and what status they have. The actions will be show in a collapsible list that places the parent action on top and all the chained actions with a small indentation beneath them.
 
 **Picture of the debug window**
 
