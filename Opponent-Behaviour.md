@@ -52,7 +52,7 @@ Creates a new random delay between the minimum and maximum attack delay values.
 Selects and returns a random OpponentAttack from the attack list.
 
 ### ResetAllAttackWarningDirections()
-Disables all attack warning direction objects and creates a new attack delay. This is called after an attack is finished in Attack Sysytem.
+Disables all attack warning direction objects and creates a new attack delay. This is called after an attack is finished in Attack Sytem.
 
 ### ResetTimer()
 Resets the idle timer and generates a new random attack delay.
