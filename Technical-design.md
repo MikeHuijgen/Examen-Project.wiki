@@ -1,6 +1,6 @@
 ## Grid system
 
-### Design behind it:
+### The design behind the grid system:
 
 We had a little discussion with the dev team on how we wanted to tackle the grid system, as this will be the underlying system that we use for the match 3 system later. Normally we would just have gameobjects that represent the grid. Because we make a mobile game we wanted to make sure we don't get any issues with the performance. This is why we chose to make the grid system with data-oriented design `(DOD)` in mind. This will help us with have amazing performance on mobile and it's super flexible.
 
@@ -8,7 +8,7 @@ We had a little discussion with the dev team on how we wanted to tackle the grid
 
 We have two very important structs called `GridPosition` and `GridObject`.
 
-The `GridPosition` is just a struct that hold two values. One `int` for the X and an `Int` for the Y. The GridPosition is used to locate the GridObjects inside the 2D grid array. We also can use this struct to calculate from grid position to world position.
+The `GridPosition` is just a struct that hold two values. One `int` for the X and an `Int` for the Y. The GridPosition is used to locate the GridObjects inside the 2D grid array. We can use this struct to calculate from grid position to world position.
 
 The `GridObject` is the base data. This will hold a `GridPosition` and a `Match3BlockProfile`. Every grid position is linked to a grid object. Every grid object can also Get and set their `GridPosition` and the `Match3BlockProfile` To make this easier to understand here will be a little example.
 
@@ -71,6 +71,7 @@ flowchart TD
     L -- Yes --> M[Grid is game ready]
 
 ```
+**Grid system visual sheet**
 ![Grid system visual sheet](img/GridSystem.png)
 
 The `LevelGrid` is more of a grid controller. It controls the flow of the match 3 system using the grid system.
@@ -226,7 +227,8 @@ The other method returns a tween. It need the grid object grabs the linked visua
 
 In the beginning we had the `LevelGrid` control the flow of the board. It waited for a swap then activated the swap action, then check for a match and activate the match action and at last it will trigger the collapse and fall action. This worked with async. It worked, however we wanted to shuffle the board on command. With the current system we could not achieve this, so we changed how the actions worked. With a some tips from Ramsas and his thought on the problem, we decided to make a system were the action can chain on each other. 
 
-![Grid system visual sheet](img/GridActionSystem.png)
+**Grid action system visual sheet**
+![Grid Action system visual sheet](img/GridActionSystem.png)
 
 #### GridActions:
 The grid actions are the main part of the system. We have a `base action` that has some methods and variables that every action need. This include some important methods like the `Execute`, `Cancel` and the `Completion`. It also include a list of chained actions and what kind of state the action is currently in. Every action has to inherit from this class. At this moment we have five different action. 
