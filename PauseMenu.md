@@ -1,7 +1,7 @@
 ## General
 The `PauseMenu` works by by giving a button 2 states `ReasumeGame` and `PauseGame` depending witch it pause the game by invoking a event.
 
-#### `ActionDebuggerWindow code explanation`
+#### `PauseMenu code explanation`
 | Variable name | Explanation |
 |------ |------|
 | pauzeMenu(GameObject) | Where the menu is placed in the scene.|
