@@ -1,15 +1,15 @@
 ## General
-`OnGameOverChanel.cs` is a navigation script that use build index to chanche scene.
+`OnGameOverChanel.cs` is a navigation script that uses build indexes to change scene.
 
-#### `ActionDebuggerWindow code explanation`
+#### `SceneLoader code explanation`
 | Variable name | Explanation |
 |------ |------|
-| sceneNumber(int) | Write the `build` number in the scene so the navigation gose easy |  
+| sceneNumber(int) | Stores the build index of the scene to allow easy navigation. |  
 
 | Method name | Explanation |
 |------ |------|
-| LoadScene() | Take the `sceneNumber and go to that scene |
-| HomeScene() | Go to the build scene that it 0 the start scene |
+| LoadScene() | Loads the scene based on `sceneNumber` and switches to that scene. |
+| HomeScene() | Loads the scene with build index 0 (the start scene). |
 | QuitScene() | Close the build/game when activated |
 | ReloadLevel() | Reload the current build and start the scene up again |
 
