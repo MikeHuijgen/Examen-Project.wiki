@@ -23,3 +23,9 @@
 
 ## Grid action system
 ![Grid system visual sheet](img/GridActionSystem.png)
+
+## Game Over
+![Grid system visual sheet](img/GameOver.png)
+
+## Pause Menu
+![Grid system visual sheet](img/PauseMenu.png)
