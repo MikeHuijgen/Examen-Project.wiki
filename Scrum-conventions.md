@@ -41,3 +41,5 @@ We link the userstory and the tasks with each other. We do this by hovering over
 ### Done userstory
 When we are done with a userstory we'll first put it in the `On pull request` list to let others know that we can look at that in Github. When we are done and the userstory is merged with develop we will set the userstory in the `Done` list with all the connected tasks underneath.
 
+### Absence
+If you’re sick or later due to personal reasons you have to state the reason in the Discord. That way we can know as a team where someone is and there will be no stress.
