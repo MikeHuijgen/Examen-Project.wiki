@@ -1,7 +1,7 @@
 ## General
 The HealthComponent is a  component that we use to give a Health value to the the player/enemy, and to keep track on it whan taken `damage`. If the `_currentHealth` become zero the player/enemy is dead.
 
-#### `ActionDebuggerWindow code explanation`
+#### `HealthComponent code explanation`
 | Variable name | Explanation |
 |------ |------|
 | maxHealth (Int) | It stores the maximum health of the player/enemy as a `SerializeField` so that it can be easily changed in Unity Inspector. The max value will never get subtracted |
