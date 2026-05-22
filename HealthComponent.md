@@ -5,11 +5,11 @@ The HealthComponent is a  component that we use to give a Health value to the th
 | Variable name | Explanation |
 |------ |------|
 | maxHealth (Int) | It stores the maximum health of the player/enemy as a `SerializeField` so that it can be easily changed in Unity Inspector. The max value will never get subtracted |
-| _currentHealth (int) | It inherent the max value of `maxHealth` and get used to keep the health by after some get subtracted |
-| damage (float) | Reverence to the `damage` and that value will get subtracted from `_currentHealth` |  
-| healthBar(UnityEvent) | Reverence to the `HealtBar.cs` |
-| OnDeath(UnityEvent) | This event gets called when `_currentHealth` reaches 0 and gets inVoke | 
-| OnTakeDamage(UnityEvent) | this event gets called when player gets damage and gets inVoke |  
+| _currentHealth (int) | It inherits the max value of `maxHealth` and is used to keep track of the _currentHealth` after `damage` get subtracted |
+| damage (float) | Reference to the `damage` and that value will be subtracted from `_currentHealth` |  
+| healthBar(UnityEvent) | Reference to the `HealtBar.cs` |
+| OnDeath(UnityEvent) | This event gets called when `_currentHealth` reaches 0 and gets inVoked | 
+| OnTakeDamage(UnityEvent) | this event gets called when the player takes damage and gets inVoked |  
 
 | Method name | Explanation |
 |------ |------|
