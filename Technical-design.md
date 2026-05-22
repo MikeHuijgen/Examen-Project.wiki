@@ -551,6 +551,10 @@ In this state, `_playerInput` is set to inactive and `Time.timeScale` is set to 
 
 But if it is not `IsPaused`, the `PauseMenu` is not active, while the event `OnPauseFinished` is called, which in turn calls again for a state from `GameManager.cs`. The state that gets called is `ActiveGame`, which is the normal state for `PauseMenu.cs`. What this state does is set `Time.timeScale` = `1, set` _playerInput` active, and set the `musicSource`, `ignoreListenerPause` to false.
 
+### Visual Sheet of the `PauseMenu`
+
+![Grid system visual sheet](img/PauseMenu.png)
+
 ### Flow of how the PauseMenu is set up:
 ```mermaid
 flowchart TD
@@ -602,6 +606,10 @@ At the start of the script, `gameOverScreen` and  `victoryScreen` are turned off
 This is a ScriptableObject that was created to turn off certain things when the player/enemy dies in `GameOver`. This is done by invoking an action event.
 
 In other scripts, this is done by creating a reference to `OnGameOverChannel.cs` and calling the class `RaceEvent` in the script. There are also references to `OnGameOverChannel.cs` called `channel` in other scripts. You add this to `OnEnable` and `OnDisable`, and make a call to `OnGameOver` to turn `HandleGameOver` on and off when the event is triggered. You can also see this implemented in the same way in the `CharacterInput.cs` script.
+
+### Visual Sheet of the `PauseMenu`
+
+![Grid system visual sheet](img/GameOver.png)
 
 ### Flow of how the GameOver is set up:
 ```mermaid
