@@ -1,36 +1,32 @@
 ## General
-The attackEnergy script manages energy bars for the player's attacks. The energy bars fill up everytime you do a succesfull match by an amount stated in that attacks energytype class. When an energy bar is full it triggers an attack in the attack system.
+The AttackEnergyVisuals script is reponsible for handling visuals of the attack energy such as; tweening the energy bar smoothly, punch scale on fill and the text pop up.
 
-#### `AttackEnergy.cs code explanation`
-
+#### `AttackEnergyVisuals.cs code explanation`
+ 
 | Variable name | Type | Access modifier | Explanation |
 |------ |------|------|------|
-| energyTypes | List\<EnergyType\> | SerializeField private | The list of all energy types that this component manages. Each entry holds its own bar, gain values and match effect reference |
-| decayRate | Float | SerializeField private | The amount of energy that is drained from every active energy type per second |
-| comboCounter | ComboCounter | SerializeField private | A reference to the combo counter. This is used to read the current combo count for scaling the energy gain |
-| maxIncrease | Float | SerializeField private | The maximum extra energy gain that can be added on top of the base gain when the player is at max combo |
-| maxComboForScaling | Int | SerializeField private | The combo count at which the gain scaling reaches its maximum. Combos above this value are clamped to the maximum gain |
-| matchAttackEffectChannel | MatchAttackEffectChannel | SerializeField private | The event channel that broadcasts when a match attack effect is triggered. `AttackEnergy` subscribes to this to know which energy type to fill |
-| matchDoubleDamageEffectChannel | MatchDoubleDamageEffectChannel | SerializeField private | The event channel that broadcasts when a double damage effect is triggered. `AttackEnergy` subscribes to this to know which energy type to fill |
-| _energyByEffect | Dictionary\<BaseMatchEffect, EnergyType\> | Private | A lookup dictionary that maps each `BaseMatchEffect` to its corresponding `EnergyType`. It is built in `Awake` from the `energyTypes` list |
-
-| Event name | Signature | Access modifier | Explanation |
-|------ |------|------|------|
-| OnEnergyChanged | Action\<EnergyType, float, float\> | Public | Raised whenever the energy value of an energy type changes. Passes the energy type, the previous value and the new value |
-| OnMatchGained | Action\<EnergyType, float\> | Public | Raised whenever energy is gained from a match. Passes the energy type and the amount of energy that was gained |
-| OnAttackTriggered | Action\<BaseAttack\> | Public | Raised when an attack energy type reaches full charge. Passes the attack that should be executed |
-| OnDoubleDamageTriggered | Action\<float\> | Public | Raised when a double damage energy type reaches full charge. Passes the damage multiplier |
-
+| attackEnergy | AttackEnergy | SerializeField private | A reference to the `AttackEnergy` component. This is used to subscribe to energy events |
+| barTweenDuration | Float | SerializeField private | The duration in seconds of the tween that moves the energy bar to its new value |
+| barTweenEase | Ease | SerializeField private | The easing curve that is applied to the bar fill tween |
+| barPunchDuration | Float | SerializeField private | The duration in seconds of the punch scale tween that plays when an energy bar reaches full charge |
+| barPunchScale | Float | SerializeField private | The scale amount added during the punch scale tween on full charge |
+| barPunchVibrato | Int | SerializeField private | The number of oscillations the punch scale tween performs before settling |
+| popupText | TextMeshProUGUI | SerializeField private | The text element used to display the energy gain popup |
+| popupRect | RectTransform | SerializeField private | The rect transform of the popup. Used to animate its anchored position during the popup sequence |
+| popupFadeDelay | Float | SerializeField private | The delay in seconds between the popup becoming fully visible and starting to fade out |
+| popupFadeDuration | Float | SerializeField private | The duration in seconds of the popup fade out |
+| popupMoveDistance | Float | SerializeField private | The number of pixels the popup moves upward during its animation |
+| _barTweens | Dictionary\<Slider, Tween\> | Private | Tracks the active fill tween for each slider so that a running tween can be killed before starting a new one |
+| _pendingFullReset | Dictionary\<Slider, bool\> | Private | Tracks whether a slider has reached full charge and is waiting for the reset to zero to be animated separately |
+| _popupSequence | Sequence | Private | The active DOTween sequence for the popup animation. Killed and restarted each time a new match gain event is received |
+| _popupStartAnchoredPos | Vector2 | Private | The cached starting anchored position of the popup rect. Stored after layout so the popup always resets to the correct position |
+ 
 | Method name | Parameters | Return type | Access modifier | Explanation |
 |------ |------|------|------|------|
-| Awake() | None | Void | Private | Clears and rebuilds the `_energyByEffect` dictionary by looping over all entries in `energyTypes` and mapping each `MatchEffect` to its `EnergyType` |
-| OnEnable() | None | Void | Private | Subscribes `HandleMatchAttack` to the `matchAttackEffectChannel` and `HandleDoubleDamage` to the `matchDoubleDamageEffectChannel` |
-| OnDisable() | None | Void | Private | Unsubscribes `HandleMatchAttack` and `HandleDoubleDamage` from their channels to prevent memory leaks |
-| Start() | None | Void | Private | Loops over all energy types, clamps their current energy between zero and max, updates the bar max value and raises `OnEnergyChanged` for each |
-| Update() | None | Void | Private | Runs every frame. Calculates the decay amount using `decayRate` and `Time.deltaTime` and applies it to every energy type that has energy above zero. Raises `OnEnergyChanged` after each change |
-| HandleMatchAttack() | BaseAttack | Void | Private | Receives an attack from the `matchAttackEffectChannel`. It loops over `_energyByEffect` to find the entry whose `MatchAttackEffect` matches the given attack and then calls `OnMatch` for that effect |
-| HandleDoubleDamage() | Float | Void | Private | Receives a multiplier from the `matchDoubleDamageEffectChannel`. It loops over `_energyByEffect` to find the entry with a `MatchDoubleDamageEffect` and then calls `OnMatch` for that effect |
-| OnMatch() | BaseMatchEffect | Void | Public | The main method for granting energy. It looks up the energy type for the given effect, calculates the scaled gain, adds it to the current energy and raises `OnEnergyChanged` and `OnMatchGained`. If the energy type reaches max it calls `OnFullEnergy`, then resets the energy back to zero and raises `OnEnergyChanged` again |
-| GetScaledGain() | EnergyType | Float | Private | Reads the current combo count from `comboCounter` and uses `Mathf.InverseLerp` to calculate a value between zero and one based on `maxComboForScaling`. It then lerps between `BaseGain` and `BaseGain + maxIncrease` and returns the result |
-| OnFullEnergy() | BaseMatchEffect | Void | Private | Checks the type of the given match effect. If it is a `MatchAttackEffect` it raises `OnAttackTriggered` with the attack. If it is a `MatchDoubleDamageEffect` it raises `OnDoubleDamageTriggered` with the multiplier |
-| UpdateBarMax() | EnergyType | Void | Private | Checks if the energy type has a bar assigned. If so it sets the bar's `maxValue` to the energy type's `MaxEnergy` |
+| Awake() | None | Void | Private | Sets the popup text alpha to zero so it is hidden before the first match gain event |
+| OnEnable() | None | Void | Private | Subscribes `HandleEnergyChanged` to `OnEnergyChanged` and `HandleMatchGained` to `OnMatchGained` on the `attackEnergy`. Also starts the `CachePopupPositionAfterLayout` coroutine |
+| OnDisable() | None | Void | Private | Unsubscribes `HandleEnergyChanged` and `HandleMatchGained` from their respective events to prevent memory leaks |
+| CachePopupPositionAfterLayout() | None | IEnumerator | Private | Waits until the end of the frame and forces the canvas to update before caching the anchored position of the popup rect into `_popupStartAnchoredPos` |
+| HandleEnergyChanged() | EnergyType, Float, Float | Void | Private | Called when an energy value changes. It kills any active bar tween for the slider, then checks if the bar is full or resetting to zero. On full it tweens to max and calls `PunchBar`. On a pending reset it tweens to zero. Otherwise it tweens to the new current value |
+| PunchBar() | Slider | Void | Private | Kills any active tweens on the slider transform and plays a punch scale tween using the configured scale, duration and vibrato values |
+| HandleMatchGained() | EnergyType, Float | Void | Private | Called when energy is gained from a match. It builds the popup label from the energy type's display name and color, kills any running popup sequence, resets the popup position and alpha, then starts a new DOTween sequence that fades in, moves up and fades out the popup text |

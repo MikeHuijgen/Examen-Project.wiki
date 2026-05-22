@@ -1,5 +1,5 @@
 ## General
-A serializable class that holds data about a spefic attack energy type, meant to be used with the attack energy system.
+A serializable class that holds data about a specific attack energy type, meant to be used with the attack energy system.
 
 | Variable name | Type | Access modifier | Explanation |
 |------ |------|------|------|

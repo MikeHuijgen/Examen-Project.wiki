@@ -14,6 +14,7 @@
 - [AudioManager](AudioManager.md)
 - [AudioPool](AudioPool.md)
 - [SoundData](SoundData.md)
+- [ComboCounter](ComboCounter.md)
 - [OpponentBehaviour](https://github.com/MikeHuijgen/Examen-Project/wiki/Opponent-Behaviour)
 - [HealthComponent](https://github.com/MikeHuijgen/Examen-Project/wiki/HealthComponent) 
 - [GameManager](https://github.com/MikeHuijgen/Examen-Project/wiki/GameManager) 
