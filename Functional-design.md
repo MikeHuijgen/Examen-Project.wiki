@@ -103,7 +103,7 @@ There are a couple steps that will take place after the player has matched block
 - It will check if the board still has at least one possible move left. If this is not the case the board will reshuffle
 - If there are no matches left and there are still possible matches the player can interact again with the board
 
-Attack System
+## Attack System
 The attack system manages eight different attacks/ moves. Five of these are player attacks: Jab, Uppercut, Kick, Down smash, and Multiplier (doubles damage on next player attack). The other 3 attacks are from the opponent: Left punch, Right punch, and Up punch. The opponent attacks are directional to give the player a chance of dodging/moving out of the way.
 Purpose:
 - Manages how the player and opponent attacks are timed visually and technically.
@@ -118,66 +118,10 @@ Outcome:
 - Enemy loses health when hit by player attacks
 - Player loses health when unsuccessfully dodging opponent attack
 - Combat continues until one health bar reaches zero
-Opponent Behaviour
+## Opponent Behaviour
 The Opponent behaviour system manages the opponent attack timings and it's 3 directional attacks: Left punch, Right punch, and Up punch. The system will start random time intervals between two given values. The opponent will then start a random selected attack out of the three directional attacks every time the timer ends. This system keeps repeating until the player either wins or loses (or pauses the game).
 Purpose:
 - Adds danger and a possibility of losing. This causes the player to stay focused and on edge while trying to beat the opponent at the same time.
-Input/Trigger:
-- Random time intervals into random selected attacks
-- Sends selected attack to the Attack System queue
-Behaviour:
-- Random time between two values gets selected
-- Random directional attack gets selected when timer runs out
-Outcome:
-- Opponent will damage the player when the player dodges his attack unsuccessfully.
-
-##Attack System
-The attack system manages eight different attacks/ moves. Five of these are player attacks: Jab, Uppercut, Kick, Down smash, and Multiplier (doubles damage on next player attack). The other 3 attacks are from the opponent: Left punch, Right punch, and Up punch. The opponent attacks are directional to give the player a chance of dodging/moving out of the way.
-Purpose:
-- Manages how the player and opponent attacks are timed visually and technically.
-Input/Trigger:
-- A player attack energy bar is filled up causing it to trigger an attack
-- Enemy attacks at random time intervals
-Behaviour:
-- Either a player or enemy attack get activated
-- Attacks are added to a queue (to prevent animations and attacks to be interrupted)
-- Queue gets emptied slowly (first in first out)
-Outcome:
-- Enemy loses health when hit by player attacks
-- Player loses health when unsuccessfully dodging opponent attack
-- Combat continues until one health bar reaches zero
-Opponent Behaviour
-The Opponent behaviour system manages the opponent attack timings and it's 3 directional attacks: Left punch, Right punch, and Up punch. The system will start random time intervals between two given values. The opponent will then start a random selected attack out of the three directional attacks every time the timer ends. This system keeps repeating until the player either wins or loses (or pauses the game).
-Purpose:
-- Adds danger and a possibility of losing. This causes the player to stay focussed and on edge while trying to beat the opponent at the same time.
-Input/Trigger:
-- Random time intervals into random selected attacks
-- Sends selected attack to the Attack System queue
-Behaviour:
-- Random time between two values gets selected
-- Random directional attack gets selected when timer runs out
-Outcome:
-- Opponent will damage the player when the player dodges his attack unsuccessfully.
-
-##Attack System
-The attack system manages eight different attacks/ moves. Five of these are player attacks: Jab, Uppercut, Kick, Down smash, and Multiplier (doubles damage on next player attack). The other 3 attacks are from the opponent: Left punch, Right punch, and Up punch. The opponent attacks are directional to give the player a chance of dodging/moving out of the way.
-Purpose:
-- Manages how the player and opponent attacks are timed visually and technically.
-Input/Trigger:
-- A player attack energy bar is filled up causing it to trigger an attack
-- Enemy attacks at random time intervals
-Behaviour:
-Either a player or enemy attack get activated
-- Attacks are added to a queue (to prevent animations and attacks to be interrupted)
-- Queue gets emptied slowly (first in first out)
-Outcome:
-- Enemy loses health when hit by player attacks
-- Player loses health when unsuccessfully dodging opponent attack
-- Combat continues until one health bar reaches zero
-Opponent Behaviour
-The Opponent behaviour system manages the opponent attack timings and it's 3 directional attacks: Left punch, Right punch, and Up punch. The system will start random time intervals between two given values. The opponent will then start a random selected attack out of the three directional attacks every time the timer ends. This system keeps repeating until the player either wins or loses (or pauses the game).
-Purpose:
-- Adds danger and a possibility of losing. This causes the player to stay focussed and on edge while trying to beat the opponent at the same time.
 Input/Trigger:
 - Random time intervals into random selected attacks
 - Sends selected attack to the Attack System queue
